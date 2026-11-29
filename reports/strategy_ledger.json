@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T06:04:36+09:00",
+  "updated_at": "2026-11-30T06:27:00+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -23896,9 +23896,15 @@
           "evaluated_at": "2026-11-29T12:26:39+09:00",
           "price": 650.99,
           "return_pct": 0.0
+        },
+        "24h": {
+          "evaluated_at": "2026-11-30T06:27:00+09:00",
+          "price": 650.99,
+          "return_pct": 0.0
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-11-30T06:27:00+09:00"
     },
     {
       "id": "98ab2e899e7397c6",
@@ -23956,9 +23962,15 @@
           "evaluated_at": "2026-11-29T12:26:39+09:00",
           "price": 135.86,
           "return_pct": 0.0
+        },
+        "24h": {
+          "evaluated_at": "2026-11-30T06:27:00+09:00",
+          "price": 135.86,
+          "return_pct": 0.0
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-11-30T06:27:00+09:00"
     },
     {
       "id": "58c812dab2076f5c",
@@ -24079,6 +24091,116 @@
           "return_pct": 0.0
         }
       },
+      "learned_24h": false
+    },
+    {
+      "id": "63331759de83c2bb",
+      "created_at": "2026-11-30T06:27:00+09:00",
+      "slot": "evening",
+      "ticker": "QQQ",
+      "asset": "나스닥100",
+      "direction": "LONG",
+      "entry_price": 650.99,
+      "entry_zone": [
+        647.73505,
+        654.24495
+      ],
+      "stop_price": 618.842088,
+      "target_price": 715.285824,
+      "score": 3.583,
+      "components": {
+        "momentum": -0.22107601875088856,
+        "regime": 2.0,
+        "news": 1.850795425673669,
+        "defensive": -0.5
+      },
+      "component_text": "momentum -0.22, regime +2.00, news +1.85, defensive -0.50",
+      "weights": {
+        "momentum": 1.1082,
+        "regime": 0.7709,
+        "news": 1.4857,
+        "defensive": 0.9263
+      },
+      "reason": "글로벌 레짐 +2.00, 모멘텀 -0.22, 뉴스 +1.85 / 연결 뉴스: 🔔 “구조대는 옵니다” 낙관한 대신증권…내년 증시 ‘상고하저’라는데 📈 #삼성SDI #KT #세아베스틸지주 #셀트리온 #SK하이…; 닛케이 2.11% 상승…AI·반도체주 매수세 집중 10월 홍콩 수출 130조원·65.6% 증가…AI 전자제품 수요 견인 美 커넥티드차량보안법 추진…중국산 BMS 규제에 현대차 명암\n출처: TNB | 시각: 2026-",
+      "news_evidence": [
+        {
+          "title": "🔔 “구조대는 옵니다” 낙관한 대신증권…내년 증시 ‘상고하저’라는데 📈 #삼성SDI #KT #세아베스틸지주 #셀트리온 #SK하이…",
+          "urls": [
+            "https://dreago.kr/n/f9e310",
+            "https://t.me/dreago_news_ch/330524"
+          ],
+          "last_seen": "2026-11-29T21:05:25+00:00"
+        },
+        {
+          "title": "닛케이 2.11% 상승…AI·반도체주 매수세 집중 10월 홍콩 수출 130조원·65.6% 증가…AI 전자제품 수요 견인 美 커넥티드차량보안법 추진…중국산 BMS 규제에 현대차 명암\n출처: TNB | 시각: 2026-",
+          "urls": [
+            "https://naver.me/GvWwLsIx",
+            "https://t.me/TNBfolio/72168"
+          ],
+          "last_seen": "2026-11-29T14:01:30+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "f0247b9b1a5ad91c",
+      "created_at": "2026-11-30T06:27:00+09:00",
+      "slot": "evening",
+      "ticker": "EWY",
+      "asset": "한국 주식",
+      "direction": "LONG",
+      "entry_price": 135.86,
+      "entry_zone": [
+        135.1807,
+        136.5393
+      ],
+      "stop_price": 124.9912,
+      "target_price": 157.5976,
+      "score": 2.409,
+      "components": {
+        "momentum": -0.48894437213957254,
+        "regime": 2.0,
+        "news": 1.2603740153750347,
+        "defensive": -0.5
+      },
+      "component_text": "momentum -0.49, regime +2.00, news +1.26, defensive -0.50",
+      "weights": {
+        "momentum": 1.1082,
+        "regime": 0.7709,
+        "news": 1.4857,
+        "defensive": 0.9263
+      },
+      "reason": "글로벌 레짐 +2.00, 모멘텀 -0.49, 뉴스 +1.26 / 연결 뉴스: 🔔 “구조대는 옵니다” 낙관한 대신증권…내년 증시 ‘상고하저’라는데 📈 #삼성SDI #KT #세아베스틸지주 #셀트리온 #SK하이…; 닛케이 2.11% 상승…AI·반도체주 매수세 집중 10월 홍콩 수출 130조원·65.6% 증가…AI 전자제품 수요 견인 美 커넥티드차량보안법 추진…중국산 BMS 규제에 현대차 명암\n출처: TNB | 시각: 2026-",
+      "news_evidence": [
+        {
+          "title": "🔔 “구조대는 옵니다” 낙관한 대신증권…내년 증시 ‘상고하저’라는데 📈 #삼성SDI #KT #세아베스틸지주 #셀트리온 #SK하이…",
+          "urls": [
+            "https://dreago.kr/n/f9e310",
+            "https://t.me/dreago_news_ch/330524"
+          ],
+          "last_seen": "2026-11-29T21:05:25+00:00"
+        },
+        {
+          "title": "닛케이 2.11% 상승…AI·반도체주 매수세 집중 10월 홍콩 수출 130조원·65.6% 증가…AI 전자제품 수요 견인 美 커넥티드차량보안법 추진…중국산 BMS 규제에 현대차 명암\n출처: TNB | 시각: 2026-",
+          "urls": [
+            "https://naver.me/GvWwLsIx",
+            "https://t.me/TNBfolio/72168"
+          ],
+          "last_seen": "2026-11-29T14:01:30+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
       "learned_24h": false
     }
   ]
