@@ -1,7 +1,238 @@
 {
   "version": 2,
-  "updated_at": "2026-11-30T06:27:00+09:00",
+  "updated_at": "2026-11-30T06:40:49+09:00",
   "events": [
+    {
+      "signature": "2aa2606dba147587bf995fea31e7eb3a033d4670",
+      "title": "트럼프 발언 및 미국 정치 관련 정리",
+      "sectors": [
+        "AI인프라"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "tickers": [
+        "NNBR"
+      ],
+      "source_urls": [
+        "https://t.me/insidertracking",
+        "https://t.me/insidertracking/70487"
+      ],
+      "materiality": 5,
+      "sentiment": -1,
+      "first_seen": "2026-11-29T21:38:10+00:00",
+      "last_seen": "2026-11-29T21:38:10+00:00",
+      "count": 1
+    },
+    {
+      "signature": "1aa87c9833e50819e55b353d9e96ae2e154dbb63",
+      "title": "🌎 글로벌 뉴스 브리핑",
+      "sectors": [
+        "AI인프라",
+        "거시/정책",
+        "반도체",
+        "전력기기",
+        "조선"
+      ],
+      "keywords": [
+        "관세",
+        "규제",
+        "데이터센터",
+        "반도체",
+        "전선",
+        "조선"
+      ],
+      "tickers": [
+        "GCAP",
+        "IRGC"
+      ],
+      "source_urls": [
+        "https://t.me/insidertracking/70486",
+        "https://t.me/rafikiresearch/27200"
+      ],
+      "materiality": 18,
+      "sentiment": -2,
+      "first_seen": "2026-11-29T21:36:33+00:00",
+      "last_seen": "2026-11-29T21:37:17+00:00",
+      "count": 2
+    },
+    {
+      "signature": "29f5856db84dfde9e6601b28d04cbfbca33f6e6b",
+      "title": "12월 9일 FOMC 추가 인상 리스크입니다. AI 컴퓨팅 단가 상승 리스크입니다. 이번 주 젠슨 황의 의회 비공개 면담과 상원 청문회 결과에 따라 반도체 섹터 전반의 변동성이 확대될 수 있습니다.\n출처: rafik",
+      "sectors": [
+        "AI인프라",
+        "거시/정책",
+        "미국빅테크",
+        "반도체"
+      ],
+      "keywords": [
+        "ai",
+        "ai 인프라",
+        "fomc",
+        "nvidia",
+        "반도체",
+        "엔비디아"
+      ],
+      "tickers": [
+        "NVDA",
+        "TSLA"
+      ],
+      "source_urls": [
+        "https://t.me/rafikiresearch/27207"
+      ],
+      "materiality": 20,
+      "sentiment": 2,
+      "first_seen": "2026-11-29T21:36:49+00:00",
+      "last_seen": "2026-11-29T21:36:49+00:00",
+      "count": 1
+    },
+    {
+      "signature": "14229d7f94c78f23017f57dcc70163fb168db24d",
+      "title": "Ashish Vaswani (NVIDIA, 前 Essential AI) Niki Parmar (Anthropic, 前 Essential AI) Llion Jones (Sakana AI)\n출처: rafiki | 시각:",
+      "sectors": [
+        "AI인프라",
+        "미국빅테크",
+        "반도체",
+        "방산/항공"
+      ],
+      "keywords": [
+        "ai",
+        "googl",
+        "kai",
+        "nvidia"
+      ],
+      "tickers": [
+        "NNBR",
+        "NVDA"
+      ],
+      "source_urls": [
+        "https://t.me/rafikiresearch/27206"
+      ],
+      "materiality": 10,
+      "sentiment": 0,
+      "first_seen": "2026-11-29T21:36:47+00:00",
+      "last_seen": "2026-11-29T21:36:47+00:00",
+      "count": 1
+    },
+    {
+      "signature": "23ee53bb2299b2873eacb2448afdb95ac2e54c0d",
+      "title": "[기업가/테크 리더] Jamie Dimon (JPMorgan) 금일 발언 없음 Elon Musk (Tesla",
+      "sectors": [
+        "AI인프라",
+        "반도체"
+      ],
+      "keywords": [
+        "ai",
+        "gpu",
+        "mu",
+        "nvidia"
+      ],
+      "tickers": [
+        "NVDA",
+        "NVIDIA",
+        "TSLA"
+      ],
+      "source_urls": [
+        "https://t.me/rafikiresearch/27205"
+      ],
+      "materiality": 22,
+      "sentiment": 2,
+      "first_seen": "2026-11-29T21:36:45+00:00",
+      "last_seen": "2026-11-29T21:36:45+00:00",
+      "count": 1
+    },
+    {
+      "signature": "ced2aad016ec509e5904a348068a85137f49b30b",
+      "title": "[테크/성장주 전문가] Cathie Wood (ARK Invest) 금일 발언 없음 (참고: 추수감사절 직전 ARK가 3iQ 이…",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "ANT",
+        "FTEC",
+        "HPQ",
+        "ZZZTT"
+      ],
+      "source_urls": [
+        "https://t.me/rafikiresearch/27204"
+      ],
+      "materiality": 12,
+      "sentiment": 0,
+      "first_seen": "2026-11-29T21:36:42+00:00",
+      "last_seen": "2026-11-29T21:36:42+00:00",
+      "count": 1
+    },
+    {
+      "signature": "5501b0ad0400024f61ea7f3908e9f2d94524c3a9",
+      "title": "[가치투자/행동주의] Bill Ackman (Pershing Square) 금일 발언 없음 (참고: 11월 22일 X에서 연준 …",
+      "sectors": [
+        "AI인프라",
+        "거시/정책",
+        "미국빅테크"
+      ],
+      "keywords": [
+        "ai",
+        "fomc",
+        "마이크로소프트",
+        "연준"
+      ],
+      "tickers": [
+        "LASR",
+        "PS"
+      ],
+      "source_urls": [
+        "https://t.me/rafikiresearch/27203"
+      ],
+      "materiality": 12,
+      "sentiment": -1,
+      "first_seen": "2026-11-29T21:36:40+00:00",
+      "last_seen": "2026-11-29T21:36:40+00:00",
+      "count": 1
+    },
+    {
+      "signature": "35cfc196092314d654d53888c8c74880dac9ea08",
+      "title": "[모멘텀특징주] 오후장 나노팀(29.9%), 타임X AI(21.8%) 등 강세\n출처: 씽크풀 | 시각: 2026-11-26T06:10:25+00:00",
+      "sectors": [
+        "AI인프라"
+      ],
+      "keywords": [
+        "ai",
+        "데이터센터",
+        "ai 인프라"
+      ],
+      "tickers": [],
+      "source_urls": [
+        "http://spot.thinkpool.com/rd/20261126/1003067",
+        "https://t.me/rassiro_channel/313342",
+        "https://t.me/FastStockNewsUSA/24874",
+        "https://t.me/rafikiresearch/27202"
+      ],
+      "materiality": 11,
+      "sentiment": 1,
+      "first_seen": "2026-11-26T06:10:25+00:00",
+      "last_seen": "2026-11-29T21:36:38+00:00",
+      "count": 3
+    },
+    {
+      "signature": "857c1fc3d69adaa0b4df0c2020ea65d0d3733169",
+      "title": "(참고: 최근 팟캐스트에서 AI를 '변동성이 크고 매우 위험한' 투자로 규정하고 부채 이슈가 곧 재부각될 것이라고 언급했습니다. Steven Cohen (Point72) (참고: 11월 17일 TomorrowX 컨퍼",
+      "sectors": [
+        "AI인프라"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "tickers": [
+        "NNBR"
+      ],
+      "source_urls": [
+        "https://t.me/rafikiresearch/27201"
+      ],
+      "materiality": 5,
+      "sentiment": 0,
+      "first_seen": "2026-11-29T21:36:35+00:00",
+      "last_seen": "2026-11-29T21:36:35+00:00",
+      "count": 1
+    },
     {
       "signature": "e2bd1a54383db5349f6d9c8e39b3a7184a9dc8a4",
       "title": "1 AI 관련주들을 중심으로 미 증시가 반등했습니다. 3 바이낸스가 12월1일부터 홍콩 상장주식과 ETF로 거래범위를 넓힙니다. 1개월 NDF 환율 1,334.04원 (-0.51원)\n출처: rafiki | 시각: 2",
@@ -21,7 +252,7 @@
       "sentiment": 1,
       "first_seen": "2026-11-29T21:23:52+00:00",
       "last_seen": "2026-11-29T21:23:52+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "6bfd2e2bc315f47dbe28ea9b94579b85e13a7e06",
@@ -42,7 +273,7 @@
       "sentiment": 1,
       "first_seen": "2026-11-29T21:23:42+00:00",
       "last_seen": "2026-11-29T21:23:42+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "0fa338972f9283ccf46ea4fe50093eca2cd6abe7",
@@ -73,7 +304,7 @@
       "sentiment": 0,
       "first_seen": "2026-11-29T21:19:15+00:00",
       "last_seen": "2026-11-29T21:19:15+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "6373ed5bb1ccfd1bbe7729395710405f2e09f37f",
@@ -89,7 +320,7 @@
       "sentiment": 0,
       "first_seen": "2026-11-29T21:15:29+00:00",
       "last_seen": "2026-11-29T21:15:29+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "3a1802e7a8cf5ab3b6a2b561992e030ba48edc66",
@@ -108,7 +339,7 @@
       "sentiment": 0,
       "first_seen": "2026-11-29T21:15:29+00:00",
       "last_seen": "2026-11-29T21:15:29+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "661708f1c299102ba992ce3b56bd123c4cdae796",
@@ -126,7 +357,7 @@
       "sentiment": 0,
       "first_seen": "2026-11-29T21:10:22+00:00",
       "last_seen": "2026-11-29T21:10:22+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "cc7eaf9d453ebfebe8f48d589058156f6e0794ae",
@@ -159,7 +390,7 @@
       "sentiment": 2,
       "first_seen": "2026-11-29T21:05:25+00:00",
       "last_seen": "2026-11-29T21:05:25+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "75274d239cbdd155e5a1fb30b5e116c0d0f9561c",
@@ -179,7 +410,7 @@
       "sentiment": 0,
       "first_seen": "2026-11-29T21:05:24+00:00",
       "last_seen": "2026-11-29T21:05:24+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "522127450e6c24dba0e9dd682b7a13c6988fa544",
@@ -199,7 +430,7 @@
       "sentiment": 2,
       "first_seen": "2026-11-29T21:04:48+00:00",
       "last_seen": "2026-11-29T21:04:48+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "1e31e28979b14d6394db55a7cd1dd718aabb64a6",
@@ -222,7 +453,7 @@
       "sentiment": 2,
       "first_seen": "2026-11-29T20:48:16+00:00",
       "last_seen": "2026-11-29T20:48:16+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "622629426f48a02b03a59c49197a5910df83efec",
@@ -243,7 +474,7 @@
       "sentiment": 0,
       "first_seen": "2026-11-29T20:45:07+00:00",
       "last_seen": "2026-11-29T20:45:07+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "eb234d38f8aeb8d6c9fe604248c83390eec79e9c",
@@ -271,7 +502,7 @@
       "sentiment": 1,
       "first_seen": "2026-11-29T20:42:11+00:00",
       "last_seen": "2026-11-29T20:42:11+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "c6271377ed0536c75077a7ac97e0b4506e78a61f",
@@ -290,7 +521,7 @@
       "sentiment": 0,
       "first_seen": "2026-11-29T20:41:37+00:00",
       "last_seen": "2026-11-29T20:41:37+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "e86dc5371f7821dfa45b2e34c941e63446bb5384",
@@ -309,7 +540,7 @@
       "sentiment": 0,
       "first_seen": "2026-11-29T20:39:38+00:00",
       "last_seen": "2026-11-29T20:39:38+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "dbe4cc69dddef0a88cb81d0541a974fa60c6abd6",
@@ -6462,28 +6693,6 @@
       "count": 1
     },
     {
-      "signature": "35cfc196092314d654d53888c8c74880dac9ea08",
-      "title": "[모멘텀특징주] 오후장 나노팀(29.9%), 타임X AI(21.8%) 등 강세\n출처: 씽크풀 | 시각: 2026-11-26T06:10:25+00:00",
-      "sectors": [
-        "AI인프라"
-      ],
-      "keywords": [
-        "ai",
-        "데이터센터"
-      ],
-      "tickers": [],
-      "source_urls": [
-        "http://spot.thinkpool.com/rd/20261126/1003067",
-        "https://t.me/rassiro_channel/313342",
-        "https://t.me/FastStockNewsUSA/24874"
-      ],
-      "materiality": 11,
-      "sentiment": 1,
-      "first_seen": "2026-11-26T06:10:25+00:00",
-      "last_seen": "2026-11-27T12:20:39+00:00",
-      "count": 2
-    },
-    {
       "signature": "343a7fa044b99cc759a66c815fa62914954dddc6",
       "title": "🔔 IBK투자증권 \"공포지수 34% 떨어졌다\"…한미반도체·HPSP 반등 가능성 커... 📈 #한미반도체 #HPSP #원익IPS …",
       "sectors": [
@@ -10105,153 +10314,6 @@
       "sentiment": 3,
       "first_seen": "2026-11-27T02:35:18+00:00",
       "last_seen": "2026-11-27T02:35:18+00:00",
-      "count": 1
-    },
-    {
-      "signature": "76ee977b0644aeb5191ac2d68151011323fe039a",
-      "title": "한신공영 수주공시",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "http://spot.thinkpool.com/rd/20261127/1005566",
-        "https://t.me/rassiro_channel/313412",
-        "https://t.me/rassiro_channel/313437"
-      ],
-      "materiality": 17,
-      "sentiment": 1,
-      "first_seen": "2026-11-27T01:05:15+00:00",
-      "last_seen": "2026-11-27T02:35:17+00:00",
-      "count": 2
-    },
-    {
-      "signature": "1bf583e612d0c085ee1d452b944bea6058086df8",
-      "title": "코스피 4,837.0P",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "http://spot.thinkpool.com/rd/20261127/1005348",
-        "https://t.me/rassiro_channel/313436"
-      ],
-      "materiality": 2,
-      "sentiment": 1,
-      "first_seen": "2026-11-27T02:31:20+00:00",
-      "last_seen": "2026-11-27T02:31:20+00:00",
-      "count": 1
-    },
-    {
-      "signature": "0814d546528f76542ca7f00a25fa7df769bf82eb",
-      "title": "코스닥 692.88P",
-      "sectors": [
-        "2차전지"
-      ],
-      "keywords": [
-        "에코프로"
-      ],
-      "tickers": [
-        "086520.KQ"
-      ],
-      "source_urls": [
-        "http://spot.thinkpool.com/rd/20261127/1005255",
-        "https://t.me/rassiro_channel/313434"
-      ],
-      "materiality": 5,
-      "sentiment": 1,
-      "first_seen": "2026-11-27T02:30:21+00:00",
-      "last_seen": "2026-11-27T02:30:21+00:00",
-      "count": 1
-    },
-    {
-      "signature": "5166bd251ee85ba0a22f613da79e274b2914eb15",
-      "title": "🔔 현대차, 중국 전기차 라인업 확대…광저우서 ‘머큐리 콘셉트’ 공개 📈 #현대차 📝 #전기차 #중국전기차 중국 전기차 라인업 …",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "005380.KS"
-      ],
-      "source_urls": [
-        "https://dreago.kr/n/3a8cb3",
-        "https://t.me/dreago_news_ch/329951"
-      ],
-      "materiality": 9,
-      "sentiment": 1,
-      "first_seen": "2026-11-27T02:29:21+00:00",
-      "last_seen": "2026-11-27T02:29:21+00:00",
-      "count": 1
-    },
-    {
-      "signature": "16805784824eea407a621d3061c2620e831118fb",
-      "title": "한미약품, '기술이전으로 증명한 R&D 경쟁력' 증권사 발표에 강세 http://spot.thinkpool.com/rd/2026…",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "http://spot.thinkpool.com/rd/20261127/1004219",
-        "https://t.me/rassiro_channel/313433"
-      ],
-      "materiality": 2,
-      "sentiment": 1,
-      "first_seen": "2026-11-27T02:26:36+00:00",
-      "last_seen": "2026-11-27T02:26:36+00:00",
-      "count": 1
-    },
-    {
-      "signature": "7163877218ed03a0f7f335ad86c4cc4b4f4bda42",
-      "title": "삼성중공업, '변동성이 커질 수록 빛나는 조선사' 증권사 발표에 강세 http://spot.thinkpool.com/rd/202…",
-      "sectors": [
-        "조선"
-      ],
-      "keywords": [
-        "조선"
-      ],
-      "tickers": [],
-      "source_urls": [
-        "http://spot.thinkpool.com/rd/20261127/1004672",
-        "https://t.me/rassiro_channel/313432"
-      ],
-      "materiality": 4,
-      "sentiment": 1,
-      "first_seen": "2026-11-27T02:26:30+00:00",
-      "last_seen": "2026-11-27T02:26:30+00:00",
-      "count": 1
-    },
-    {
-      "signature": "7589009d53ed7cc44fa322f096821f6259f76f0a",
-      "title": "🔔 큐리언트, 유상증자 흥행에도 관리종목 리스크 여전 📈 #큐리언트 청약 흥행으로 자금 유동성은 보강되지만, 조달액 축소와 높은…",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "https://dreago.kr/n/318427",
-        "https://t.me/dreago_news_ch/329950"
-      ],
-      "materiality": 2,
-      "sentiment": -1,
-      "first_seen": "2026-11-27T02:25:01+00:00",
-      "last_seen": "2026-11-27T02:25:01+00:00",
-      "count": 1
-    },
-    {
-      "signature": "fe9037b84440dc6a5d5f7582eb2bb3348f95b3ae",
-      "title": "🔔 주가는 반토막, 배당은 12배…삼성전자 100주면 39만원 들어온다 📈 #삼성전자 #삼성전자우 📝 #배당주 배당 지급은 주주…",
-      "sectors": [
-        "반도체"
-      ],
-      "keywords": [
-        "삼성전자"
-      ],
-      "tickers": [
-        "005930.KS"
-      ],
-      "source_urls": [
-        "https://dreago.kr/n/d22d7f",
-        "https://t.me/dreago_news_ch/329949"
-      ],
-      "materiality": 11,
-      "sentiment": 2,
-      "first_seen": "2026-11-27T02:21:32+00:00",
-      "last_seen": "2026-11-27T02:21:32+00:00",
       "count": 1
     }
   ]
