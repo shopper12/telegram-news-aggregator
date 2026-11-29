@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T12:26:39+09:00",
+  "updated_at": "2026-11-29T14:21:56+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -23763,9 +23763,15 @@
           "evaluated_at": "2026-11-29T00:46:14+09:00",
           "price": 650.99,
           "return_pct": 0.0
+        },
+        "24h": {
+          "evaluated_at": "2026-11-29T14:21:56+09:00",
+          "price": 650.99,
+          "return_pct": 0.0
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-11-29T14:21:56+09:00"
     },
     {
       "id": "6486531d009feeff",
@@ -23824,9 +23830,15 @@
           "evaluated_at": "2026-11-29T00:46:14+09:00",
           "price": 135.86,
           "return_pct": 0.0
+        },
+        "24h": {
+          "evaluated_at": "2026-11-29T14:21:56+09:00",
+          "price": 135.86,
+          "return_pct": 0.0
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-11-29T14:21:56+09:00"
     },
     {
       "id": "e36fedd1a31ffde1",
