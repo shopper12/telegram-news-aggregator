@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T12:54:45+09:00",
+  "updated_at": "2026-11-30T14:59:11+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -23394,7 +23394,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-11-28T01:55:36+09:00",
@@ -23405,10 +23405,18 @@
           "evaluated_at": "2026-11-28T13:28:17+09:00",
           "price": 650.99,
           "return_pct": 2.6911
+        },
+        "72h": {
+          "evaluated_at": "2026-11-30T14:59:11+09:00",
+          "price": 650.99,
+          "return_pct": 2.6911
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-11-28T13:28:17+09:00"
+      "learned_at": "2026-11-28T13:28:17+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-11-30T14:59:11+09:00",
+      "final_return_pct": 2.6911
     },
     {
       "id": "532562d12662211e",
@@ -23444,7 +23452,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-11-28T01:55:36+09:00",
@@ -23455,10 +23463,18 @@
           "evaluated_at": "2026-11-28T13:28:17+09:00",
           "price": 81.27,
           "return_pct": -1.1795
+        },
+        "72h": {
+          "evaluated_at": "2026-11-30T14:59:11+09:00",
+          "price": 81.27,
+          "return_pct": -1.1795
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-11-28T13:28:17+09:00"
+      "learned_at": "2026-11-28T13:28:17+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-11-30T14:59:11+09:00",
+      "final_return_pct": -1.1795
     },
     {
       "id": "0bb2fbc292f20135",
@@ -23510,7 +23526,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-11-28T01:55:36+09:00",
@@ -23521,10 +23537,18 @@
           "evaluated_at": "2026-11-28T13:28:17+09:00",
           "price": 135.86,
           "return_pct": 5.1629
+        },
+        "72h": {
+          "evaluated_at": "2026-11-30T14:59:11+09:00",
+          "price": 135.86,
+          "return_pct": 5.1629
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-11-28T13:28:17+09:00"
+      "learned_at": "2026-11-28T13:28:17+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-11-30T14:59:11+09:00",
+      "final_return_pct": 5.1629
     },
     {
       "id": "f94e1b2dacc0b458",
