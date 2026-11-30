@@ -1,18 +1,18 @@
 {
   "version": 2,
-  "updated_at": "2026-11-30T06:40:49+09:00",
+  "updated_at": "2026-11-30T12:54:45+09:00",
   "weights": {
-    "momentum": 1.1082,
-    "regime": 0.7709,
-    "news": 1.4857,
-    "defensive": 0.9263
+    "momentum": 1.1087,
+    "regime": 0.7681,
+    "news": 1.4926,
+    "defensive": 0.9252
   },
   "stats": {
-    "evaluated_24h": 335,
+    "evaluated_24h": 337,
     "wins_24h": 123,
     "losses_24h": 90,
-    "flat_24h": 122,
-    "average_return_24h_pct": 0.239,
+    "flat_24h": 124,
+    "average_return_24h_pct": 0.2376,
     "average_win_24h_pct": 1.7472,
     "average_loss_24h_pct": -1.4974,
     "payoff_ratio_24h": 1.1668,
@@ -23,9 +23,9 @@
   },
   "asset_stats": {
     "QQQ": {
-      "evaluated": 56,
+      "evaluated": 57,
       "wins": 21,
-      "average_return_pct": 0.1956
+      "average_return_pct": 0.1922
     },
     "SOXX": {
       "evaluated": 68,
@@ -38,9 +38,9 @@
       "average_return_pct": 0.2524
     },
     "EWY": {
-      "evaluated": 78,
+      "evaluated": 79,
       "wins": 28,
-      "average_return_pct": 0.2167
+      "average_return_pct": 0.214
     },
     "USO": {
       "evaluated": 42,
@@ -64,7 +64,7 @@
     }
   },
   "last_run": {
-    "timestamp": "2026-11-30T06:40:49+09:00",
+    "timestamp": "2026-11-30T12:54:45+09:00",
     "kind": "regular",
     "slot": null,
     "regime": "risk_on",
