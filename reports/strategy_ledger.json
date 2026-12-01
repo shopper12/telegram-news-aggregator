@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T12:24:38+09:00",
+  "updated_at": "2026-12-01T13:07:08+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -23821,7 +23821,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-11-29T00:46:14+09:00",
@@ -23832,10 +23832,18 @@
           "evaluated_at": "2026-11-29T14:21:56+09:00",
           "price": 650.99,
           "return_pct": 0.0
+        },
+        "72h": {
+          "evaluated_at": "2026-12-01T13:07:08+09:00",
+          "price": 658.15,
+          "return_pct": 1.0999
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-11-29T14:21:56+09:00"
+      "learned_at": "2026-11-29T14:21:56+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-01T13:07:08+09:00",
+      "final_return_pct": 1.0999
     },
     {
       "id": "6486531d009feeff",
@@ -23888,7 +23896,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-11-29T00:46:14+09:00",
@@ -23899,10 +23907,18 @@
           "evaluated_at": "2026-11-29T14:21:56+09:00",
           "price": 135.86,
           "return_pct": 0.0
+        },
+        "72h": {
+          "evaluated_at": "2026-12-01T13:07:08+09:00",
+          "price": 144.75,
+          "return_pct": 6.5435
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-11-29T14:21:56+09:00"
+      "learned_at": "2026-11-29T14:21:56+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-01T13:07:08+09:00",
+      "final_return_pct": 6.5435
     },
     {
       "id": "e36fedd1a31ffde1",
@@ -24302,6 +24318,116 @@
       },
       "learned_24h": true,
       "learned_at": "2026-12-01T12:24:38+09:00"
+    },
+    {
+      "id": "0f484c9ccbf5c07e",
+      "created_at": "2026-12-01T13:07:08+09:00",
+      "slot": "evening",
+      "ticker": "EWY",
+      "asset": "한국 주식",
+      "direction": "LONG",
+      "entry_price": 144.75,
+      "entry_zone": [
+        144.02625,
+        145.47375
+      ],
+      "stop_price": 133.17,
+      "target_price": 167.91,
+      "score": 9.597,
+      "components": {
+        "momentum": 4.0,
+        "regime": 2.0,
+        "news": 2.420035891492176,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +4.00, regime +2.00, news +2.42, defensive +0.00",
+      "weights": {
+        "momentum": 1.1091,
+        "regime": 0.7658,
+        "news": 1.4997,
+        "defensive": 0.9239
+      },
+      "reason": "글로벌 레짐 +2.00, 모멘텀 +4.00, 뉴스 +2.42 / 연결 뉴스: 한국콜마가 화장품 제조자개발생산(ODM) 수주 증가에 대응하기 위해 세종 생산기지 확충에 속도를 낸다. 이번 증설로 콜마의 세종 생산기지의 연간 생산능력(CAPA)은 기존 8억 9000만 개에서 약 20% 늘어난 1; 안녕하세요 키움 이차전지 권준수입니다. 대주전자재료 (TP 19만원) 다양한 모멘텀으로 실적 개선 기대감 확대 투자 포인트 1)…",
+      "news_evidence": [
+        {
+          "title": "한국콜마가 화장품 제조자개발생산(ODM) 수주 증가에 대응하기 위해 세종 생산기지 확충에 속도를 낸다. 이번 증설로 콜마의 세종 생산기지의 연간 생산능력(CAPA)은 기존 8억 9000만 개에서 약 20% 늘어난 1",
+          "urls": [
+            "https://m.sedaily.com/article/20121175",
+            "https://t.me/c/1208429502/128762"
+          ],
+          "last_seen": "2026-12-01T03:43:52+00:00"
+        },
+        {
+          "title": "안녕하세요 키움 이차전지 권준수입니다. 대주전자재료 (TP 19만원) 다양한 모멘텀으로 실적 개선 기대감 확대 투자 포인트 1)…",
+          "urls": [
+            "https://bbn.kiwoom.com/rfCI5758",
+            "https://t.me/chel3337/36637"
+          ],
+          "last_seen": "2026-12-01T02:56:29+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "28bce415b690e740",
+      "created_at": "2026-12-01T13:07:08+09:00",
+      "slot": "evening",
+      "ticker": "SOXX",
+      "asset": "미국 반도체",
+      "direction": "LONG",
+      "entry_price": 137.91,
+      "entry_zone": [
+        137.22045,
+        138.59955
+      ],
+      "stop_price": 126.8772,
+      "target_price": 159.9756,
+      "score": 9.561,
+      "components": {
+        "momentum": 3.146895057452769,
+        "regime": 2.0,
+        "news": 3.0265211297101846,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +3.15, regime +2.00, news +3.03, defensive +0.00",
+      "weights": {
+        "momentum": 1.1091,
+        "regime": 0.7658,
+        "news": 1.4997,
+        "defensive": 0.9239
+      },
+      "reason": "글로벌 레짐 +2.00, 모멘텀 +3.15, 뉴스 +3.03 / 연결 뉴스: 한국콜마가 화장품 제조자개발생산(ODM) 수주 증가에 대응하기 위해 세종 생산기지 확충에 속도를 낸다. 이번 증설로 콜마의 세종 생산기지의 연간 생산능력(CAPA)은 기존 8억 9000만 개에서 약 20% 늘어난 1; 🔔 11분기만에 최저…4분기 환율 '1330원대 안착', 남은 변수는 📝 #원달러환율 #수출 무역흑자에 따른 달러 공급은 원화 …",
+      "news_evidence": [
+        {
+          "title": "한국콜마가 화장품 제조자개발생산(ODM) 수주 증가에 대응하기 위해 세종 생산기지 확충에 속도를 낸다. 이번 증설로 콜마의 세종 생산기지의 연간 생산능력(CAPA)은 기존 8억 9000만 개에서 약 20% 늘어난 1",
+          "urls": [
+            "https://m.sedaily.com/article/20121175",
+            "https://t.me/c/1208429502/128762"
+          ],
+          "last_seen": "2026-12-01T03:43:52+00:00"
+        },
+        {
+          "title": "🔔 11분기만에 최저…4분기 환율 '1330원대 안착', 남은 변수는 📝 #원달러환율 #수출 무역흑자에 따른 달러 공급은 원화 …",
+          "urls": [
+            "https://dreago.kr/n/9196b4",
+            "https://t.me/dreago_news_ch/331110"
+          ],
+          "last_seen": "2026-12-01T03:00:17+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
     }
   ]
 }
