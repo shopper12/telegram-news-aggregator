@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T00:27:18+09:00",
+  "updated_at": "2026-12-04T01:01:40+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -24681,6 +24681,162 @@
       },
       "learned_24h": true,
       "learned_at": "2026-12-04T00:27:18+09:00"
+    },
+    {
+      "id": "7f364d56c8b568e9",
+      "created_at": "2026-12-04T01:01:40+09:00",
+      "slot": "evening",
+      "ticker": "EWY",
+      "asset": "한국 주식",
+      "direction": "LONG",
+      "entry_price": 154.74,
+      "entry_zone": [
+        153.9663,
+        155.5137
+      ],
+      "stop_price": 142.3608,
+      "target_price": 179.4984,
+      "score": 4.856,
+      "components": {
+        "momentum": 4.0,
+        "regime": 0.0,
+        "news": 0.8888203436587732,
+        "defensive": -1.0
+      },
+      "component_text": "momentum +4.00, regime +0.00, news +0.89, defensive -1.00",
+      "weights": {
+        "momentum": 1.1111,
+        "regime": 0.7628,
+        "news": 1.5,
+        "defensive": 0.9212
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +4.00, 뉴스 +0.89 / 연결 뉴스: 🔔 美 전력 인프라법 하원 통과…삼성전자·SK하이닉스 수혜 전망 📈 #HD현대일렉트릭 #효성중공업 #LS ELECTRIC 📝 #…; 🔔 비트코인 5만달러선 위협에 기술주 약세까지… 美 뉴욕증시, 하락 출발 📝 #AI반도체 #가상자산 #미국증시 미국의 AI 반도…",
+      "news_evidence": [
+        {
+          "title": "🔔 美 전력 인프라법 하원 통과…삼성전자·SK하이닉스 수혜 전망 📈 #HD현대일렉트릭 #효성중공업 #LS ELECTRIC 📝 #…",
+          "urls": [
+            "https://dreago.kr/n/f70351",
+            "https://t.me/dreago_news_ch/332346"
+          ],
+          "last_seen": "2026-12-03T15:28:51+00:00"
+        },
+        {
+          "title": "🔔 비트코인 5만달러선 위협에 기술주 약세까지… 美 뉴욕증시, 하락 출발 📝 #AI반도체 #가상자산 #미국증시 미국의 AI 반도…",
+          "urls": [
+            "https://dreago.kr/n/6c31ec",
+            "https://t.me/dreago_news_ch/332335"
+          ],
+          "last_seen": "2026-12-03T15:02:06+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "27987223d21ffa07",
+      "created_at": "2026-12-04T01:01:40+09:00",
+      "slot": "evening",
+      "ticker": "SOXX",
+      "asset": "미국 반도체",
+      "direction": "LONG",
+      "entry_price": 147.02,
+      "entry_zone": [
+        146.2849,
+        147.7551
+      ],
+      "stop_price": 135.2584,
+      "target_price": 170.5432,
+      "score": 4.746,
+      "components": {
+        "momentum": 3.866289982069525,
+        "regime": 0.0,
+        "news": 0.9142811381986343,
+        "defensive": -1.0
+      },
+      "component_text": "momentum +3.87, regime +0.00, news +0.91, defensive -1.00",
+      "weights": {
+        "momentum": 1.1111,
+        "regime": 0.7628,
+        "news": 1.5,
+        "defensive": 0.9212
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +3.87, 뉴스 +0.91 / 연결 뉴스: 🔔 美 전력 인프라법 하원 통과…삼성전자·SK하이닉스 수혜 전망 📈 #HD현대일렉트릭 #효성중공업 #LS ELECTRIC 📝 #…; 🔔 비트코인 5만달러선 위협에 기술주 약세까지… 美 뉴욕증시, 하락 출발 📝 #AI반도체 #가상자산 #미국증시 미국의 AI 반도…",
+      "news_evidence": [
+        {
+          "title": "🔔 美 전력 인프라법 하원 통과…삼성전자·SK하이닉스 수혜 전망 📈 #HD현대일렉트릭 #효성중공업 #LS ELECTRIC 📝 #…",
+          "urls": [
+            "https://dreago.kr/n/f70351",
+            "https://t.me/dreago_news_ch/332346"
+          ],
+          "last_seen": "2026-12-03T15:28:51+00:00"
+        },
+        {
+          "title": "🔔 비트코인 5만달러선 위협에 기술주 약세까지… 美 뉴욕증시, 하락 출발 📝 #AI반도체 #가상자산 #미국증시 미국의 AI 반도…",
+          "urls": [
+            "https://dreago.kr/n/6c31ec",
+            "https://t.me/dreago_news_ch/332335"
+          ],
+          "last_seen": "2026-12-03T15:02:06+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "43d01debabd03301",
+      "created_at": "2026-12-04T01:01:40+09:00",
+      "slot": "evening",
+      "ticker": "GLD",
+      "asset": "금",
+      "direction": "LONG",
+      "entry_price": 343.7,
+      "entry_zone": [
+        341.9815,
+        345.4185
+      ],
+      "stop_price": 332.812319,
+      "target_price": 365.475363,
+      "score": 1.936,
+      "components": {
+        "momentum": 0.7762073342793689,
+        "regime": 0.2,
+        "news": 0.0,
+        "defensive": 1.0
+      },
+      "component_text": "momentum +0.78, regime +0.20, news +0.00, defensive +1.00",
+      "weights": {
+        "momentum": 1.1111,
+        "regime": 0.7628,
+        "news": 1.5,
+        "defensive": 0.9212
+      },
+      "reason": "글로벌 레짐 +0.20, 모멘텀 +0.78, 뉴스 +0.00 / 연결 뉴스: 아까 -1.4%까지 빠지기도 했는데 본장시작하면서 금새 나스닥 선물 양전했음",
+      "news_evidence": [
+        {
+          "title": "아까 -1.4%까지 빠지기도 했는데 본장시작하면서 금새 나스닥 선물 양전했음",
+          "urls": [
+            "https://t.me/goldilbong/17443"
+          ],
+          "last_seen": "2026-12-03T14:45:08+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
     }
   ]
 }
