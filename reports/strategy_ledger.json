@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T01:25:34+09:00",
+  "updated_at": "2026-12-04T06:43:40+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -24831,6 +24831,116 @@
         }
       ],
       "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "91b9b2fcb02c0c91",
+      "created_at": "2026-12-04T06:43:40+09:00",
+      "slot": "morning",
+      "ticker": "EWY",
+      "asset": "한국 주식",
+      "direction": "LONG",
+      "entry_price": 156.55,
+      "entry_zone": [
+        155.76725,
+        157.33275
+      ],
+      "stop_price": 144.026,
+      "target_price": 181.598,
+      "score": 10.288,
+      "components": {
+        "momentum": 4.0,
+        "regime": 0.0,
+        "news": 3.895981975128854,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +4.00, regime +0.00, news +3.90, defensive +0.00",
+      "weights": {
+        "momentum": 1.1111,
+        "regime": 0.7628,
+        "news": 1.5,
+        "defensive": 0.9212
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +4.00, 뉴스 +3.90 / 연결 뉴스: 미국 기업 섹터별 소식 정리; 🔔 美 전력 인프라법 하원 통과…삼성전자·SK하이닉스 수혜 전망 📈 #HD현대일렉트릭 #효성중공업 #LS ELECTRIC 📝 #…",
+      "news_evidence": [
+        {
+          "title": "미국 기업 섹터별 소식 정리",
+          "urls": [
+            "https://t.me/insidertracking/70864",
+            "https://t.me/insidertracking/70878"
+          ],
+          "last_seen": "2026-12-03T21:12:10+00:00"
+        },
+        {
+          "title": "🔔 美 전력 인프라법 하원 통과…삼성전자·SK하이닉스 수혜 전망 📈 #HD현대일렉트릭 #효성중공업 #LS ELECTRIC 📝 #…",
+          "urls": [
+            "https://dreago.kr/n/f70351",
+            "https://t.me/dreago_news_ch/332346"
+          ],
+          "last_seen": "2026-12-03T15:28:51+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "52ffb85acfa0d250",
+      "created_at": "2026-12-04T06:43:40+09:00",
+      "slot": "morning",
+      "ticker": "SOXX",
+      "asset": "미국 반도체",
+      "direction": "LONG",
+      "entry_price": 147.4,
+      "entry_zone": [
+        146.663,
+        148.137
+      ],
+      "stop_price": 135.608,
+      "target_price": 170.984,
+      "score": 10.187,
+      "components": {
+        "momentum": 4.0,
+        "regime": 0.0,
+        "news": 3.8280837692123484,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +4.00, regime +0.00, news +3.83, defensive +0.00",
+      "weights": {
+        "momentum": 1.1111,
+        "regime": 0.7628,
+        "news": 1.5,
+        "defensive": 0.9212
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +4.00, 뉴스 +3.83 / 연결 뉴스: 미국 기업 섹터별 소식 정리; 🔔 美 전력 인프라법 하원 통과…삼성전자·SK하이닉스 수혜 전망 📈 #HD현대일렉트릭 #효성중공업 #LS ELECTRIC 📝 #…",
+      "news_evidence": [
+        {
+          "title": "미국 기업 섹터별 소식 정리",
+          "urls": [
+            "https://t.me/insidertracking/70864",
+            "https://t.me/insidertracking/70878"
+          ],
+          "last_seen": "2026-12-03T21:12:10+00:00"
+        },
+        {
+          "title": "🔔 美 전력 인프라법 하원 통과…삼성전자·SK하이닉스 수혜 전망 📈 #HD현대일렉트릭 #효성중공업 #LS ELECTRIC 📝 #…",
+          "urls": [
+            "https://dreago.kr/n/f70351",
+            "https://t.me/dreago_news_ch/332346"
+          ],
+          "last_seen": "2026-12-03T15:28:51+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
