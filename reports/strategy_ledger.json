@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T06:18:37+09:00",
+  "updated_at": "2026-12-05T06:35:02+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -25135,6 +25135,171 @@
           "return_pct": 0.5511
         }
       },
+      "learned_24h": false
+    },
+    {
+      "id": "61d1e9d02c60265d",
+      "created_at": "2026-12-05T06:35:02+09:00",
+      "slot": "evening",
+      "ticker": "EWY",
+      "asset": "한국 주식",
+      "direction": "LONG",
+      "entry_price": 147.85,
+      "entry_zone": [
+        147.11075,
+        148.58925
+      ],
+      "stop_price": 136.969098,
+      "target_price": 169.611804,
+      "score": 6.285,
+      "components": {
+        "momentum": 4.0,
+        "regime": 0.0,
+        "news": 1.8391870829083339,
+        "defensive": -1.0
+      },
+      "component_text": "momentum +4.00, regime +0.00, news +1.84, defensive -1.00",
+      "weights": {
+        "momentum": 1.1117,
+        "regime": 0.7615,
+        "news": 1.5,
+        "defensive": 0.9203
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +4.00, 뉴스 +1.84 / 연결 뉴스: ▶️광고. 제휴문의 https://yeouidonews.com/contact/ ▶️전문가를 위한 기업분석서비스 https://y…; 🔔 日 키옥시아, 18조원 자사주 매입…美 ADS 상장도 추진 📈 #삼성전자 #SK하이닉스 📝 #낸드플래시 #AI반도체 키옥시아…",
+      "news_evidence": [
+        {
+          "title": "▶️광고. 제휴문의 https://yeouidonews.com/contact/ ▶️전문가를 위한 기업분석서비스 https://y…",
+          "urls": [
+            "http://seoulsos.com",
+            "https://bbn.kiwoom.com/rfCR12513"
+          ],
+          "last_seen": "2026-12-04T06:40:04+00:00"
+        },
+        {
+          "title": "🔔 日 키옥시아, 18조원 자사주 매입…美 ADS 상장도 추진 📈 #삼성전자 #SK하이닉스 📝 #낸드플래시 #AI반도체 키옥시아…",
+          "urls": [
+            "https://dreago.kr/n/e9e6c8",
+            "https://t.me/dreago_news_ch/332602"
+          ],
+          "last_seen": "2026-12-04T10:10:28+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "9f697c678a7f4077",
+      "created_at": "2026-12-05T06:35:02+09:00",
+      "slot": "evening",
+      "ticker": "SOXX",
+      "asset": "미국 반도체",
+      "direction": "LONG",
+      "entry_price": 137.5,
+      "entry_zone": [
+        136.8125,
+        138.1875
+      ],
+      "stop_price": 126.5,
+      "target_price": 159.5,
+      "score": 5.563,
+      "components": {
+        "momentum": 1.4722745642610182,
+        "regime": 0.0,
+        "news": 3.230804310385592,
+        "defensive": -1.0
+      },
+      "component_text": "momentum +1.47, regime +0.00, news +3.23, defensive -1.00",
+      "weights": {
+        "momentum": 1.1117,
+        "regime": 0.7615,
+        "news": 1.5,
+        "defensive": 0.9203
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +1.47, 뉴스 +3.23 / 연결 뉴스: ▶️광고. 제휴문의 https://yeouidonews.com/contact/ ▶️전문가를 위한 기업분석서비스 https://y…; 🔔 日 키옥시아, 18조원 자사주 매입…美 ADS 상장도 추진 📈 #삼성전자 #SK하이닉스 📝 #낸드플래시 #AI반도체 키옥시아…",
+      "news_evidence": [
+        {
+          "title": "▶️광고. 제휴문의 https://yeouidonews.com/contact/ ▶️전문가를 위한 기업분석서비스 https://y…",
+          "urls": [
+            "http://seoulsos.com",
+            "https://bbn.kiwoom.com/rfCR12513"
+          ],
+          "last_seen": "2026-12-04T06:40:04+00:00"
+        },
+        {
+          "title": "🔔 日 키옥시아, 18조원 자사주 매입…美 ADS 상장도 추진 📈 #삼성전자 #SK하이닉스 📝 #낸드플래시 #AI반도체 키옥시아…",
+          "urls": [
+            "https://dreago.kr/n/e9e6c8",
+            "https://t.me/dreago_news_ch/332602"
+          ],
+          "last_seen": "2026-12-04T10:10:28+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "319de0851de82ea1",
+      "created_at": "2026-12-05T06:35:02+09:00",
+      "slot": "evening",
+      "ticker": "GLD",
+      "asset": "금",
+      "direction": "LONG",
+      "entry_price": 346.92,
+      "entry_zone": [
+        345.1854,
+        348.6546
+      ],
+      "stop_price": 335.956781,
+      "target_price": 368.846438,
+      "score": 2.702,
+      "components": {
+        "momentum": 0.7357970402005459,
+        "regime": 0.2,
+        "news": 0.11136591610277782,
+        "defensive": 1.7
+      },
+      "component_text": "momentum +0.74, regime +0.20, news +0.11, defensive +1.70",
+      "weights": {
+        "momentum": 1.1117,
+        "regime": 0.7615,
+        "news": 1.5,
+        "defensive": 0.9203
+      },
+      "reason": "글로벌 레짐 +0.20, 모멘텀 +0.74, 뉴스 +0.11 / 연결 뉴스: 🔔; 🔔 시장금리 뛰자 리츠도 '긴장'…내년 대출 갈아타기 '비상' 📈 #코람코라이프인프라리츠 #신한알파리츠 #한화리츠 #롯데리츠 #…",
+      "news_evidence": [
+        {
+          "title": "🔔",
+          "urls": [
+            "https://dreago.kr/n/3dc4c1",
+            "https://t.me/dreago_news_ch/328008"
+          ],
+          "last_seen": "2026-12-04T04:28:04+00:00"
+        },
+        {
+          "title": "🔔 시장금리 뛰자 리츠도 '긴장'…내년 대출 갈아타기 '비상' 📈 #코람코라이프인프라리츠 #신한알파리츠 #한화리츠 #롯데리츠 #…",
+          "urls": [
+            "https://dreago.kr/n/2f9e1f",
+            "https://t.me/dreago_news_ch/332603"
+          ],
+          "last_seen": "2026-12-04T10:15:08+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
       "learned_24h": false
     }
   ]
