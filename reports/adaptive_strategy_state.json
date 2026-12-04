@@ -1,22 +1,22 @@
 {
   "version": 2,
-  "updated_at": "2026-12-05T06:35:02+09:00",
+  "updated_at": "2026-12-05T06:56:03+09:00",
   "weights": {
-    "momentum": 1.1117,
-    "regime": 0.7615,
+    "momentum": 1.1119,
+    "regime": 0.7602,
     "news": 1.5,
-    "defensive": 0.9203
+    "defensive": 0.9194
   },
   "stats": {
-    "evaluated_24h": 347,
+    "evaluated_24h": 349,
     "wins_24h": 130,
-    "losses_24h": 93,
+    "losses_24h": 95,
     "flat_24h": 124,
-    "average_return_24h_pct": 0.2439,
+    "average_return_24h_pct": 0.2067,
     "average_win_24h_pct": 1.7972,
-    "average_loss_24h_pct": -1.6014,
-    "payoff_ratio_24h": 1.1223,
-    "max_drawdown_24h_pct": 17.8842,
+    "average_loss_24h_pct": -1.6994,
+    "payoff_ratio_24h": 1.0576,
+    "max_drawdown_24h_pct": 23.3713,
     "weight_adjustment_active": true,
     "weight_min_samples": 200,
     "weight_max_step": 0.05
@@ -28,9 +28,9 @@
       "average_return_pct": 0.2079
     },
     "SOXX": {
-      "evaluated": 71,
+      "evaluated": 72,
       "wins": 27,
-      "average_return_pct": 0.1675
+      "average_return_pct": 0.0689
     },
     "GLD": {
       "evaluated": 50,
@@ -38,9 +38,9 @@
       "average_return_pct": 0.2642
     },
     "EWY": {
-      "evaluated": 83,
+      "evaluated": 84,
       "wins": 31,
-      "average_return_pct": 0.2989
+      "average_return_pct": 0.229
     },
     "USO": {
       "evaluated": 43,
@@ -64,15 +64,11 @@
     }
   },
   "last_run": {
-    "timestamp": "2026-12-05T06:35:02+09:00",
-    "kind": "strategy_evening",
-    "slot": "evening",
+    "timestamp": "2026-12-05T06:56:03+09:00",
+    "kind": "regular",
+    "slot": null,
     "regime": "mixed",
-    "regime_score": 0.126,
-    "recommendation_ids": [
-      "61d1e9d02c60265d",
-      "9f697c678a7f4077",
-      "319de0851de82ea1"
-    ]
+    "regime_score": 0.12,
+    "recommendation_ids": []
   }
 }
