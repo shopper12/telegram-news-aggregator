@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T08:33:36+09:00",
+  "updated_at": "2026-12-04T20:20:15+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -24418,7 +24418,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-01T20:22:39+09:00",
@@ -24429,10 +24429,18 @@
           "evaluated_at": "2026-12-02T20:31:39+09:00",
           "price": 146.47,
           "return_pct": 1.1883
+        },
+        "72h": {
+          "evaluated_at": "2026-12-04T20:20:15+09:00",
+          "price": 146.98,
+          "return_pct": 1.5406
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-02T20:31:39+09:00"
+      "learned_at": "2026-12-02T20:31:39+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-04T20:20:15+09:00",
+      "final_return_pct": 1.5406
     },
     {
       "id": "28bce415b690e740",
@@ -24485,7 +24493,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-01T20:22:39+09:00",
@@ -24496,10 +24504,18 @@
           "evaluated_at": "2026-12-02T20:31:39+09:00",
           "price": 140.1182,
           "return_pct": 1.6012
+        },
+        "72h": {
+          "evaluated_at": "2026-12-04T20:20:15+09:00",
+          "price": 140.16,
+          "return_pct": 1.6315
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-02T20:31:39+09:00"
+      "learned_at": "2026-12-02T20:31:39+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-04T20:20:15+09:00",
+      "final_return_pct": 1.6315
     },
     {
       "id": "105578f5265e9dba",
@@ -24666,7 +24682,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-03T03:02:58+09:00",
@@ -24680,7 +24696,10 @@
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-04T00:27:18+09:00"
+      "learned_at": "2026-12-04T00:27:18+09:00",
+      "outcome": "stop_observed",
+      "closed_at": "2026-12-04T20:20:15+09:00",
+      "final_return_pct": -5.621
     },
     {
       "id": "7f364d56c8b568e9",
@@ -24908,7 +24927,13 @@
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
       "status": "open",
-      "evaluations": {},
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2026-12-04T20:20:15+09:00",
+          "price": 146.98,
+          "return_pct": -6.1131
+        }
+      },
       "learned_24h": false
     },
     {
@@ -24956,6 +24981,122 @@
             "https://t.me/dreago_news_ch/332346"
           ],
           "last_seen": "2026-12-03T15:28:51+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2026-12-04T20:20:15+09:00",
+          "price": 140.16,
+          "return_pct": -4.9118
+        }
+      },
+      "learned_24h": false
+    },
+    {
+      "id": "1144560aa84311f5",
+      "created_at": "2026-12-04T20:20:15+09:00",
+      "slot": "morning",
+      "ticker": "SOXX",
+      "asset": "미국 반도체",
+      "direction": "LONG",
+      "entry_price": 140.16,
+      "entry_zone": [
+        139.4592,
+        140.8608
+      ],
+      "stop_price": 128.9472,
+      "target_price": 162.5856,
+      "score": 11.049,
+      "components": {
+        "momentum": 4.0,
+        "regime": 2.0,
+        "news": 4.0,
+        "defensive": -1.0
+      },
+      "component_text": "momentum +4.00, regime +2.00, news +4.00, defensive -1.00",
+      "weights": {
+        "momentum": 1.1111,
+        "regime": 0.7628,
+        "news": 1.5,
+        "defensive": 0.9212
+      },
+      "reason": "글로벌 레짐 +2.00, 모멘텀 +4.00, 뉴스 +4.00 / 연결 뉴스: ▶️광고. 제휴문의 https://yeouidonews.com/contact/ ▶️전문가를 위한 기업분석서비스 https://y…; 🔔 日 키옥시아, 18조원 자사주 매입…美 ADS 상장도 추진 📈 #삼성전자 #SK하이닉스 📝 #낸드플래시 #AI반도체 키옥시아…",
+      "news_evidence": [
+        {
+          "title": "▶️광고. 제휴문의 https://yeouidonews.com/contact/ ▶️전문가를 위한 기업분석서비스 https://y…",
+          "urls": [
+            "http://seoulsos.com",
+            "https://bbn.kiwoom.com/rfCR12513"
+          ],
+          "last_seen": "2026-12-04T06:40:04+00:00"
+        },
+        {
+          "title": "🔔 日 키옥시아, 18조원 자사주 매입…美 ADS 상장도 추진 📈 #삼성전자 #SK하이닉스 📝 #낸드플래시 #AI반도체 키옥시아…",
+          "urls": [
+            "https://dreago.kr/n/e9e6c8",
+            "https://t.me/dreago_news_ch/332602"
+          ],
+          "last_seen": "2026-12-04T10:10:28+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "6343af958a693cae",
+      "created_at": "2026-12-04T20:20:15+09:00",
+      "slot": "morning",
+      "ticker": "EWY",
+      "asset": "한국 주식",
+      "direction": "LONG",
+      "entry_price": 146.98,
+      "entry_zone": [
+        146.2451,
+        147.7149
+      ],
+      "stop_price": 135.2216,
+      "target_price": 170.4968,
+      "score": 11.049,
+      "components": {
+        "momentum": 4.0,
+        "regime": 2.0,
+        "news": 4.0,
+        "defensive": -1.0
+      },
+      "component_text": "momentum +4.00, regime +2.00, news +4.00, defensive -1.00",
+      "weights": {
+        "momentum": 1.1111,
+        "regime": 0.7628,
+        "news": 1.5,
+        "defensive": 0.9212
+      },
+      "reason": "글로벌 레짐 +2.00, 모멘텀 +4.00, 뉴스 +4.00 / 연결 뉴스: ▶️광고. 제휴문의 https://yeouidonews.com/contact/ ▶️전문가를 위한 기업분석서비스 https://y…; 🔔 日 키옥시아, 18조원 자사주 매입…美 ADS 상장도 추진 📈 #삼성전자 #SK하이닉스 📝 #낸드플래시 #AI반도체 키옥시아…",
+      "news_evidence": [
+        {
+          "title": "▶️광고. 제휴문의 https://yeouidonews.com/contact/ ▶️전문가를 위한 기업분석서비스 https://y…",
+          "urls": [
+            "http://seoulsos.com",
+            "https://bbn.kiwoom.com/rfCR12513"
+          ],
+          "last_seen": "2026-12-04T06:40:04+00:00"
+        },
+        {
+          "title": "🔔 日 키옥시아, 18조원 자사주 매입…美 ADS 상장도 추진 📈 #삼성전자 #SK하이닉스 📝 #낸드플래시 #AI반도체 키옥시아…",
+          "urls": [
+            "https://dreago.kr/n/e9e6c8",
+            "https://t.me/dreago_news_ch/332602"
+          ],
+          "last_seen": "2026-12-04T10:10:28+00:00"
         }
       ],
       "price_source": "Yahoo Finance extended-hours",
