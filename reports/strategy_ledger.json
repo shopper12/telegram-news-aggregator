@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T06:03:07+09:00",
+  "updated_at": "2026-12-06T06:25:53+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -25540,6 +25540,114 @@
           "return_pct": 0.0
         }
       },
+      "learned_24h": false
+    },
+    {
+      "id": "5445bc63ee523604",
+      "created_at": "2026-12-06T06:25:53+09:00",
+      "slot": "evening",
+      "ticker": "EWY",
+      "asset": "한국 주식",
+      "direction": "LONG",
+      "entry_price": 148.08,
+      "entry_zone": [
+        147.3396,
+        148.8204
+      ],
+      "stop_price": 137.182171,
+      "target_price": 169.875657,
+      "score": 2.88,
+      "components": {
+        "momentum": 2.470022213895899,
+        "regime": 0.0,
+        "news": 0.7009503259999998,
+        "defensive": -1.0
+      },
+      "component_text": "momentum +2.47, regime +0.00, news +0.70, defensive -1.00",
+      "weights": {
+        "momentum": 1.1121,
+        "regime": 0.759,
+        "news": 1.5,
+        "defensive": 0.9185
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +2.47, 뉴스 +0.70 / 연결 뉴스: 속보: 오라클의 부도 위험을 보장하는 비용이 사상 최고치로 치솟았고, 여러 달러화 회사채 금리도 일제히 최고치를 새로 썼다. 오…; 🌎 글로벌 뉴스 브리핑",
+      "news_evidence": [
+        {
+          "title": "속보: 오라클의 부도 위험을 보장하는 비용이 사상 최고치로 치솟았고, 여러 달러화 회사채 금리도 일제히 최고치를 새로 썼다. 오…",
+          "urls": [
+            "https://t.me/TNBfolio/72251"
+          ],
+          "last_seen": "2026-12-05T03:45:24+00:00"
+        },
+        {
+          "title": "🌎 글로벌 뉴스 브리핑",
+          "urls": [
+            "https://t.me/insidertracking/70951",
+            "https://t.me/insidertracking/70965"
+          ],
+          "last_seen": "2026-12-04T22:54:32+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "fdb9674369a516a2",
+      "created_at": "2026-12-06T06:25:53+09:00",
+      "slot": "evening",
+      "ticker": "GLD",
+      "asset": "금",
+      "direction": "LONG",
+      "entry_price": 346.91,
+      "entry_zone": [
+        345.17545,
+        348.64455
+      ],
+      "stop_price": 335.947097,
+      "target_price": 368.835805,
+      "score": 2.612,
+      "components": {
+        "momentum": 0.2893765343460365,
+        "regime": 0.2,
+        "news": 0.38440881191851856,
+        "defensive": 1.7
+      },
+      "component_text": "momentum +0.29, regime +0.20, news +0.38, defensive +1.70",
+      "weights": {
+        "momentum": 1.1121,
+        "regime": 0.759,
+        "news": 1.5,
+        "defensive": 0.9185
+      },
+      "reason": "글로벌 레짐 +0.20, 모멘텀 +0.29, 뉴스 +0.38 / 연결 뉴스: 속보: 오라클의 부도 위험을 보장하는 비용이 사상 최고치로 치솟았고, 여러 달러화 회사채 금리도 일제히 최고치를 새로 썼다. 오…; 🌎 글로벌 뉴스 브리핑",
+      "news_evidence": [
+        {
+          "title": "속보: 오라클의 부도 위험을 보장하는 비용이 사상 최고치로 치솟았고, 여러 달러화 회사채 금리도 일제히 최고치를 새로 썼다. 오…",
+          "urls": [
+            "https://t.me/TNBfolio/72251"
+          ],
+          "last_seen": "2026-12-05T03:45:24+00:00"
+        },
+        {
+          "title": "🌎 글로벌 뉴스 브리핑",
+          "urls": [
+            "https://t.me/insidertracking/70951",
+            "https://t.me/insidertracking/70965"
+          ],
+          "last_seen": "2026-12-04T22:54:32+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
       "learned_24h": false
     }
   ]
