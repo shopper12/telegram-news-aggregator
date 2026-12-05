@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-05T06:56:03+09:00",
+  "updated_at": "2026-12-05T12:38:57+09:00",
   "weights": {
     "momentum": 1.1119,
     "regime": 0.7602,
@@ -64,11 +64,15 @@
     }
   },
   "last_run": {
-    "timestamp": "2026-12-05T06:56:03+09:00",
-    "kind": "regular",
-    "slot": null,
+    "timestamp": "2026-12-05T12:38:57+09:00",
+    "kind": "strategy_morning",
+    "slot": "morning",
     "regime": "mixed",
-    "regime_score": 0.12,
-    "recommendation_ids": []
+    "regime_score": -0.487,
+    "recommendation_ids": [
+      "0a3402f2c3f5d885",
+      "ebae95221f21ee29",
+      "7aecbb97d214602a"
+    ]
   }
 }
