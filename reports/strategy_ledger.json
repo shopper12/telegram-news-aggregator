@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T06:50:34+09:00",
+  "updated_at": "2026-12-06T12:12:30+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -25658,6 +25658,170 @@
             "https://t.me/insidertracking/70965"
           ],
           "last_seen": "2026-12-04T22:54:32+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "ba933d4b4dfb2f5b",
+      "created_at": "2026-12-06T12:12:30+09:00",
+      "slot": "morning",
+      "ticker": "EWY",
+      "asset": "한국 주식",
+      "direction": "LONG",
+      "entry_price": 148.08,
+      "entry_zone": [
+        147.3396,
+        148.8204
+      ],
+      "stop_price": 137.182171,
+      "target_price": 169.875657,
+      "score": 3.952,
+      "components": {
+        "momentum": 2.470022213895899,
+        "regime": 0.0,
+        "news": 1.414647037276528,
+        "defensive": -1.0
+      },
+      "component_text": "momentum +2.47, regime +0.00, news +1.41, defensive -1.00",
+      "weights": {
+        "momentum": 1.1123,
+        "regime": 0.7578,
+        "news": 1.5,
+        "defensive": 0.9176
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +2.47, 뉴스 +1.41 / 연결 뉴스: 🌎 글로벌 뉴스 브리핑; 🔔 주식 팔까 더 버틸까…과거 네 차례 폭락장 분석했더니 📈 #삼성전자 #SK하이닉스 #HD현대일렉트릭 #LS ELECTRIC …",
+      "news_evidence": [
+        {
+          "title": "🌎 글로벌 뉴스 브리핑",
+          "urls": [
+            "https://t.me/insidertracking/71018",
+            "https://t.me/insidertracking/71036"
+          ],
+          "last_seen": "2026-12-05T22:53:47+00:00"
+        },
+        {
+          "title": "🔔 주식 팔까 더 버틸까…과거 네 차례 폭락장 분석했더니 📈 #삼성전자 #SK하이닉스 #HD현대일렉트릭 #LS ELECTRIC …",
+          "urls": [
+            "https://dreago.kr/n/3985ad",
+            "https://t.me/dreago_news_ch/332634"
+          ],
+          "last_seen": "2026-12-05T22:20:24+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "f3108b3e3b7df5ea",
+      "created_at": "2026-12-06T12:12:30+09:00",
+      "slot": "morning",
+      "ticker": "GLD",
+      "asset": "금",
+      "direction": "LONG",
+      "entry_price": 346.91,
+      "entry_zone": [
+        345.17545,
+        348.64455
+      ],
+      "stop_price": 335.947097,
+      "target_price": 368.835805,
+      "score": 2.538,
+      "components": {
+        "momentum": 0.2893765343460365,
+        "regime": 0.2,
+        "news": 0.33616706231990745,
+        "defensive": 1.7
+      },
+      "component_text": "momentum +0.29, regime +0.20, news +0.34, defensive +1.70",
+      "weights": {
+        "momentum": 1.1123,
+        "regime": 0.7578,
+        "news": 1.5,
+        "defensive": 0.9176
+      },
+      "reason": "글로벌 레짐 +0.20, 모멘텀 +0.29, 뉴스 +0.34 / 연결 뉴스: 속보: 오라클의 부도 위험을 보장하는 비용이 사상 최고치로 치솟았고, 여러 달러화 회사채 금리도 일제히 최고치를 새로 썼다. 오…; 🔔 “코스피 20% 반등 후 단기 조정…CPI·앤트로픽 매출 확인 중요” 📝 #인공지능 #금리 #외국인수급 CPI와 앤트로픽 매…",
+      "news_evidence": [
+        {
+          "title": "속보: 오라클의 부도 위험을 보장하는 비용이 사상 최고치로 치솟았고, 여러 달러화 회사채 금리도 일제히 최고치를 새로 썼다. 오…",
+          "urls": [
+            "https://t.me/TNBfolio/72251"
+          ],
+          "last_seen": "2026-12-05T03:45:24+00:00"
+        },
+        {
+          "title": "🔔 “코스피 20% 반등 후 단기 조정…CPI·앤트로픽 매출 확인 중요” 📝 #인공지능 #금리 #외국인수급 CPI와 앤트로픽 매…",
+          "urls": [
+            "https://dreago.kr/n/3a9bca",
+            "https://t.me/dreago_news_ch/332639"
+          ],
+          "last_seen": "2026-12-05T23:45:12+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "0930bd88b91fac93",
+      "created_at": "2026-12-06T12:12:30+09:00",
+      "slot": "morning",
+      "ticker": "SOXX",
+      "asset": "미국 반도체",
+      "direction": "LONG",
+      "entry_price": 137.6,
+      "entry_zone": [
+        136.912,
+        138.288
+      ],
+      "stop_price": 126.592,
+      "target_price": 159.616,
+      "score": 1.654,
+      "components": {
+        "momentum": -0.12784897762941022,
+        "regime": 0.0,
+        "news": 1.8091065883781479,
+        "defensive": -1.0
+      },
+      "component_text": "momentum -0.13, regime +0.00, news +1.81, defensive -1.00",
+      "weights": {
+        "momentum": 1.1123,
+        "regime": 0.7578,
+        "news": 1.5,
+        "defensive": 0.9176
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 -0.13, 뉴스 +1.81 / 연결 뉴스: 🔔 배터리株 부진 속 ESS 수주株 ‘들썩’…커지는 전력저장 시장 📈 #지투파워 #서진시스템 #신성에스티 #SK이터닉스 #한중엔…; 🌎 글로벌 뉴스 브리핑",
+      "news_evidence": [
+        {
+          "title": "🔔 배터리株 부진 속 ESS 수주株 ‘들썩’…커지는 전력저장 시장 📈 #지투파워 #서진시스템 #신성에스티 #SK이터닉스 #한중엔…",
+          "urls": [
+            "https://dreago.kr/n/9cf32d",
+            "https://t.me/dreago_news_ch/332646"
+          ],
+          "last_seen": "2026-12-06T02:20:38+00:00"
+        },
+        {
+          "title": "🌎 글로벌 뉴스 브리핑",
+          "urls": [
+            "https://t.me/insidertracking/71018",
+            "https://t.me/insidertracking/71036"
+          ],
+          "last_seen": "2026-12-05T22:53:47+00:00"
         }
       ],
       "price_source": "Yahoo Finance regular-session snapshot",
