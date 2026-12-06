@@ -1,18 +1,18 @@
 {
   "version": 2,
-  "updated_at": "2026-12-07T06:02:02+09:00",
+  "updated_at": "2026-12-07T06:28:39+09:00",
   "weights": {
-    "momentum": 1.1125,
-    "regime": 0.7566,
+    "momentum": 1.1127,
+    "regime": 0.7554,
     "news": 1.5,
-    "defensive": 0.9167
+    "defensive": 0.9158
   },
   "stats": {
-    "evaluated_24h": 357,
+    "evaluated_24h": 359,
     "wins_24h": 131,
     "losses_24h": 96,
-    "flat_24h": 130,
-    "average_return_24h_pct": 0.1997,
+    "flat_24h": 132,
+    "average_return_24h_pct": 0.1986,
     "average_win_24h_pct": 1.7892,
     "average_loss_24h_pct": -1.7007,
     "payoff_ratio_24h": 1.0521,
@@ -33,14 +33,14 @@
       "average_return_pct": 0.0433
     },
     "GLD": {
-      "evaluated": 52,
+      "evaluated": 53,
       "wins": 21,
-      "average_return_pct": 0.254
+      "average_return_pct": 0.2492
     },
     "EWY": {
-      "evaluated": 87,
+      "evaluated": 88,
       "wins": 32,
-      "average_return_pct": 0.2315
+      "average_return_pct": 0.2289
     },
     "USO": {
       "evaluated": 43,
@@ -64,11 +64,14 @@
     }
   },
   "last_run": {
-    "timestamp": "2026-12-07T06:02:02+09:00",
-    "kind": "regular",
-    "slot": null,
+    "timestamp": "2026-12-07T06:28:39+09:00",
+    "kind": "strategy_evening",
+    "slot": "evening",
     "regime": "mixed",
     "regime_score": -0.487,
-    "recommendation_ids": []
+    "recommendation_ids": [
+      "bad90e9075a02cc6",
+      "0bbc171ac3561b24"
+    ]
   }
 }

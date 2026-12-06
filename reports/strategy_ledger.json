@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T06:02:02+09:00",
+  "updated_at": "2026-12-07T06:28:39+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -25658,9 +25658,15 @@
           "evaluated_at": "2026-12-06T12:40:13+09:00",
           "price": 148.08,
           "return_pct": 0.0
+        },
+        "24h": {
+          "evaluated_at": "2026-12-07T06:28:39+09:00",
+          "price": 148.08,
+          "return_pct": 0.0
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-07T06:28:39+09:00"
     },
     {
       "id": "fdb9674369a516a2",
@@ -25718,9 +25724,15 @@
           "evaluated_at": "2026-12-06T12:40:13+09:00",
           "price": 346.91,
           "return_pct": 0.0
+        },
+        "24h": {
+          "evaluated_at": "2026-12-07T06:28:39+09:00",
+          "price": 346.91,
+          "return_pct": 0.0
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-07T06:28:39+09:00"
     },
     {
       "id": "ba933d4b4dfb2f5b",
@@ -25902,6 +25914,116 @@
           "return_pct": 0.0
         }
       },
+      "learned_24h": false
+    },
+    {
+      "id": "bad90e9075a02cc6",
+      "created_at": "2026-12-07T06:28:39+09:00",
+      "slot": "evening",
+      "ticker": "EWY",
+      "asset": "한국 주식",
+      "direction": "LONG",
+      "entry_price": 148.08,
+      "entry_zone": [
+        147.3396,
+        148.8204
+      ],
+      "stop_price": 137.182171,
+      "target_price": 169.875657,
+      "score": 2.846,
+      "components": {
+        "momentum": 2.470022213895899,
+        "regime": 0.0,
+        "news": 0.6755784818112849,
+        "defensive": -1.0
+      },
+      "component_text": "momentum +2.47, regime +0.00, news +0.68, defensive -1.00",
+      "weights": {
+        "momentum": 1.1127,
+        "regime": 0.7554,
+        "news": 1.5,
+        "defensive": 0.9158
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +2.47, 뉴스 +0.68 / 연결 뉴스: 🇺🇸 미국 증시 주간 브리핑 📅 2026년 12월 7일(월) ~ 12월 11일(금) ━━━━━━━━━━━━━━━━━━ 📌 1. …; [美증시 특징주] 사이버보안 센티넬원 '어닝서프' 20% 폭등…수주잔고 폭발적 증가 [이미지OCR] SentinelOne 로고 및 브랜딩 이미지 이미지종목: SentinelOne\n출처: 여의도스토리 | 시각: 202",
+      "news_evidence": [
+        {
+          "title": "🇺🇸 미국 증시 주간 브리핑 📅 2026년 12월 7일(월) ~ 12월 11일(금) ━━━━━━━━━━━━━━━━━━ 📌 1. …",
+          "urls": [
+            "https://t.me/insidertracking",
+            "https://t.me/insidertracking/71073"
+          ],
+          "last_seen": "2026-12-06T21:12:14+00:00"
+        },
+        {
+          "title": "[美증시 특징주] 사이버보안 센티넬원 '어닝서프' 20% 폭등…수주잔고 폭발적 증가 [이미지OCR] SentinelOne 로고 및 브랜딩 이미지 이미지종목: SentinelOne\n출처: 여의도스토리 | 시각: 202",
+          "urls": [
+            "https://mediapen.com/news/view/1142607",
+            "https://t.me/YeouidoStory2/120694"
+          ],
+          "last_seen": "2026-12-06T15:00:26+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "0bbc171ac3561b24",
+      "created_at": "2026-12-07T06:28:39+09:00",
+      "slot": "evening",
+      "ticker": "GLD",
+      "asset": "금",
+      "direction": "LONG",
+      "entry_price": 346.91,
+      "entry_zone": [
+        345.17545,
+        348.64455
+      ],
+      "stop_price": 335.947097,
+      "target_price": 368.835805,
+      "score": 2.504,
+      "components": {
+        "momentum": 0.2893765343460365,
+        "regime": 0.2,
+        "news": 0.31618437683037054,
+        "defensive": 1.7
+      },
+      "component_text": "momentum +0.29, regime +0.20, news +0.32, defensive +1.70",
+      "weights": {
+        "momentum": 1.1127,
+        "regime": 0.7554,
+        "news": 1.5,
+        "defensive": 0.9158
+      },
+      "reason": "글로벌 레짐 +0.20, 모멘텀 +0.29, 뉴스 +0.32 / 연결 뉴스: 🇺🇸 미국 증시 주간 브리핑 📅 2026년 12월 7일(월) ~ 12월 11일(금) ━━━━━━━━━━━━━━━━━━ 📌 1. …; 🔔 급락장·단일 레버리지 후폭풍…순이익 94% 준 운용사, 과반이 적자 📝 #자산운용 #금융업 증시 조정에 따른 투자손실과 운용…",
+      "news_evidence": [
+        {
+          "title": "🇺🇸 미국 증시 주간 브리핑 📅 2026년 12월 7일(월) ~ 12월 11일(금) ━━━━━━━━━━━━━━━━━━ 📌 1. …",
+          "urls": [
+            "https://t.me/insidertracking",
+            "https://t.me/insidertracking/71073"
+          ],
+          "last_seen": "2026-12-06T21:12:14+00:00"
+        },
+        {
+          "title": "🔔 급락장·단일 레버리지 후폭풍…순이익 94% 준 운용사, 과반이 적자 📝 #자산운용 #금융업 증시 조정에 따른 투자손실과 운용…",
+          "urls": [
+            "https://dreago.kr/n/15e447",
+            "https://t.me/dreago_news_ch/332671"
+          ],
+          "last_seen": "2026-12-06T21:20:20+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
       "learned_24h": false
     }
   ]
