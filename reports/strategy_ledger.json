@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T06:28:39+09:00",
+  "updated_at": "2026-12-07T06:47:57+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -24984,7 +24984,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-04T20:20:15+09:00",
@@ -24995,10 +24995,18 @@
           "evaluated_at": "2026-12-05T06:56:03+09:00",
           "price": 147.82,
           "return_pct": -5.5765
+        },
+        "72h": {
+          "evaluated_at": "2026-12-07T06:47:57+09:00",
+          "price": 148.08,
+          "return_pct": -5.4104
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-05T06:56:03+09:00"
+      "learned_at": "2026-12-05T06:56:03+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-07T06:47:57+09:00",
+      "final_return_pct": -5.4104
     },
     {
       "id": "52ffb85acfa0d250",
@@ -25051,7 +25059,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-04T20:20:15+09:00",
@@ -25062,10 +25070,18 @@
           "evaluated_at": "2026-12-05T06:56:03+09:00",
           "price": 137.18,
           "return_pct": -6.9335
+        },
+        "72h": {
+          "evaluated_at": "2026-12-07T06:47:57+09:00",
+          "price": 137.6,
+          "return_pct": -6.6486
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-05T06:56:03+09:00"
+      "learned_at": "2026-12-05T06:56:03+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-07T06:47:57+09:00",
+      "final_return_pct": -6.6486
     },
     {
       "id": "1144560aa84311f5",
