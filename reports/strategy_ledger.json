@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T06:47:57+09:00",
+  "updated_at": "2026-12-07T12:57:37+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -25807,9 +25807,15 @@
           "evaluated_at": "2026-12-07T00:10:08+09:00",
           "price": 148.08,
           "return_pct": 0.0
+        },
+        "24h": {
+          "evaluated_at": "2026-12-07T12:57:37+09:00",
+          "price": 148.08,
+          "return_pct": 0.0
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-07T12:57:37+09:00"
     },
     {
       "id": "f3108b3e3b7df5ea",
@@ -25867,9 +25873,15 @@
           "evaluated_at": "2026-12-07T00:10:08+09:00",
           "price": 346.91,
           "return_pct": 0.0
+        },
+        "24h": {
+          "evaluated_at": "2026-12-07T12:57:37+09:00",
+          "price": 346.91,
+          "return_pct": 0.0
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-07T12:57:37+09:00"
     },
     {
       "id": "0930bd88b91fac93",
@@ -25928,9 +25940,15 @@
           "evaluated_at": "2026-12-07T00:10:08+09:00",
           "price": 137.6,
           "return_pct": 0.0
+        },
+        "24h": {
+          "evaluated_at": "2026-12-07T12:57:37+09:00",
+          "price": 137.6,
+          "return_pct": 0.0
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-07T12:57:37+09:00"
     },
     {
       "id": "bad90e9075a02cc6",
@@ -25984,7 +26002,13 @@
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
       "status": "open",
-      "evaluations": {},
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2026-12-07T12:57:37+09:00",
+          "price": 148.08,
+          "return_pct": 0.0
+        }
+      },
       "learned_24h": false
     },
     {
@@ -26039,7 +26063,13 @@
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
       "status": "open",
-      "evaluations": {},
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2026-12-07T12:57:37+09:00",
+          "price": 346.91,
+          "return_pct": 0.0
+        }
+      },
       "learned_24h": false
     }
   ]
