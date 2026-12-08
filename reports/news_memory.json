@@ -1,7 +1,1009 @@
 {
   "version": 2,
-  "updated_at": "2026-12-08T18:40:03+09:00",
+  "updated_at": "2026-12-09T06:46:15+09:00",
   "events": [
+    {
+      "signature": "2fc69530134b4888c7d81f5c12a15c38270e5aaf",
+      "title": "Bill Ackman",
+      "sectors": [
+        "AI인프라",
+        "거시/정책"
+      ],
+      "keywords": [
+        "ai",
+        "fomc",
+        "금리"
+      ],
+      "tickers": [
+        "PS"
+      ],
+      "source_urls": [
+        "https://t.me/rafikiresearch/27606"
+      ],
+      "materiality": 11,
+      "sentiment": 0,
+      "first_seen": "2026-12-08T21:42:39+00:00",
+      "last_seen": "2026-12-08T21:42:39+00:00",
+      "count": 1
+    },
+    {
+      "signature": "132a060ef2968c42eb2891c8012013a97a08b32b",
+      "title": "머스크 관련주 변동성: 테슬라·SpaceX 합병 결렬과 xAI 저작권 소송으로 관련 종목 변동성이 커졌습니다(뉴스 기반, 참고). AI 반도체 규제 리스크: 젠슨 황이 칩의 중국 밀반입 가능성을 인정하며 의회 조사가",
+      "sectors": [
+        "AI인프라",
+        "거시/정책",
+        "미국빅테크",
+        "반도체"
+      ],
+      "keywords": [
+        "ai",
+        "fomc",
+        "규제",
+        "금리",
+        "반도체",
+        "연준",
+        "테슬라"
+      ],
+      "tickers": [
+        "FOXA",
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://t.me/rafikiresearch/27605"
+      ],
+      "materiality": 15,
+      "sentiment": -2,
+      "first_seen": "2026-12-08T21:41:23+00:00",
+      "last_seen": "2026-12-08T21:41:23+00:00",
+      "count": 1
+    },
+    {
+      "signature": "14229d7f94c78f23017f57dcc70163fb168db24d",
+      "title": "Ashish Vaswani (NVIDIA (前 Essential AI)) Niki Parmar (Anthropic (前 Essential AI)) (참고: NEAR의 양자내성 암호(ML-DSA) 도입과 2027년 포",
+      "sectors": [
+        "AI인프라",
+        "미국빅테크",
+        "반도체",
+        "방산/항공"
+      ],
+      "keywords": [
+        "ai",
+        "googl",
+        "kai",
+        "nvidia",
+        "ai 추론"
+      ],
+      "tickers": [
+        "NNBR",
+        "NVDA"
+      ],
+      "source_urls": [
+        "https://t.me/rafikiresearch/27453",
+        "https://t.me/rafikiresearch/27512",
+        "https://t.me/rafikiresearch/27604"
+      ],
+      "materiality": 10,
+      "sentiment": 0,
+      "first_seen": "2026-12-03T21:42:58+00:00",
+      "last_seen": "2026-12-08T21:41:21+00:00",
+      "count": 3
+    },
+    {
+      "signature": "a6d03d9b1308c7037b7753d3b9deec7f55e1bead",
+      "title": "금일 발언 없음 (최근 스탠스: 레이건 국방포럼에서 '시스템 변경 속도가 10배 빨라져 오류도 10배 늘 것'이라 경고, 11월 행사에서는 AI 연구소의 사이버 방어 상품 구매를 '방화범에게 소화기를 사는 것'에 비",
+      "sectors": [
+        "AI인프라",
+        "미국빅테크",
+        "반도체"
+      ],
+      "keywords": [
+        "ai",
+        "mu",
+        "nvidia",
+        "엔비디아",
+        "테슬라"
+      ],
+      "tickers": [
+        "NVDA",
+        "NVIDIA",
+        "TSLA"
+      ],
+      "source_urls": [
+        "https://t.me/rafikiresearch/27603"
+      ],
+      "materiality": 9,
+      "sentiment": -1,
+      "first_seen": "2026-12-08T21:41:18+00:00",
+      "last_seen": "2026-12-08T21:41:18+00:00",
+      "count": 1
+    },
+    {
+      "signature": "f05476dfb135280ca6a9b242127e557d127d05a9",
+      "title": "Cathie Wood (ARK Invest) 금일 발언 없음 (최근 1~2주: 발언이 아닌 매매 공시로 테슬라 340만 달러 매도·SpaceX 340만 달러 매수, Cloudflare 일부 매도, 조정 국면에서 AI",
+      "sectors": [
+        "AI인프라",
+        "미국빅테크"
+      ],
+      "keywords": [
+        "ai",
+        "테슬라"
+      ],
+      "tickers": [
+        "HPQ",
+        "NET"
+      ],
+      "source_urls": [
+        "https://t.me/rafikiresearch/27602"
+      ],
+      "materiality": 14,
+      "sentiment": -1,
+      "first_seen": "2026-12-08T21:41:16+00:00",
+      "last_seen": "2026-12-08T21:41:16+00:00",
+      "count": 1
+    },
+    {
+      "signature": "28adf98e0258628cba8604155bc181a360293928",
+      "title": "12월 9일 FOMC에서는 금리 인상을 예상하지만, 이후 워시 의장이 휘발유 가격 하락과 금융여건 긴축으로 물가 압력이 완화된 점을 들어 보다 비둘기파적인 톤으로 전환할 것으로 본다고 밝혔습니다(12월 8일 보도).",
+      "sectors": [
+        "AI인프라",
+        "거시/정책",
+        "미국빅테크"
+      ],
+      "keywords": [
+        "ai",
+        "fomc",
+        "금리",
+        "애플"
+      ],
+      "tickers": [
+        "LASR",
+        "PS"
+      ],
+      "source_urls": [
+        "https://t.me/rafikiresearch/27601"
+      ],
+      "materiality": 12,
+      "sentiment": 0,
+      "first_seen": "2026-12-08T21:41:13+00:00",
+      "last_seen": "2026-12-08T21:41:13+00:00",
+      "count": 1
+    },
+    {
+      "signature": "20135a591c3cb4ece5d001784098dc2d1c20c05b",
+      "title": "[테크 헤지펀드 매니저] Gavin Baker (Atreides Management) 금일 발언 없음\n출처: rafiki | 시각: 2026-12-06T21:32:47+00:00",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "ATI",
+        "AWRE",
+        "NNBR"
+      ],
+      "source_urls": [
+        "https://t.me/rafikiresearch/27508",
+        "https://t.me/rafikiresearch/27600"
+      ],
+      "materiality": 5,
+      "sentiment": 0,
+      "first_seen": "2026-12-06T21:32:47+00:00",
+      "last_seen": "2026-12-08T21:41:11+00:00",
+      "count": 2
+    },
+    {
+      "signature": "16c8572ce2c219459881a4896f9769c57856f3f3",
+      "title": "금일 발언 없음 (참고: 12월 8일 보도는 팜비치 자택 담보대출 등 부동산 관련으로 투자 발언은 아닙니다) Steven Cohen (Point72) 금일 발언 없음 (최근 스탠스: 12월 4일 인터뷰에서 채권시장이",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "NNBR"
+      ],
+      "source_urls": [
+        "https://t.me/rafikiresearch/27599"
+      ],
+      "materiality": 3,
+      "sentiment": 1,
+      "first_seen": "2026-12-08T21:41:08+00:00",
+      "last_seen": "2026-12-08T21:41:08+00:00",
+      "count": 1
+    },
+    {
+      "signature": "7a3de52158d021e15a1eaac66a2ff85251a33cef",
+      "title": "🌎 글로벌 뉴스 브리핑",
+      "sectors": [
+        "AI인프라",
+        "거시/정책",
+        "미국빅테크",
+        "바이오",
+        "반도체",
+        "방산/항공"
+      ],
+      "keywords": [
+        "ai",
+        "fed",
+        "fomc",
+        "관세",
+        "규제",
+        "금리",
+        "데이터센터",
+        "마이크로소프트",
+        "반도체",
+        "삼성전자"
+      ],
+      "tickers": [
+        "005930.KS"
+      ],
+      "source_urls": [
+        "https://t.me/insidertracking/71232",
+        "https://t.me/rafikiresearch/27598"
+      ],
+      "materiality": 34,
+      "sentiment": 0,
+      "first_seen": "2026-12-08T20:58:35+00:00",
+      "last_seen": "2026-12-08T21:41:06+00:00",
+      "count": 2
+    },
+    {
+      "signature": "707e3afc0a02331613cc73c11f429d8ce504ff6e",
+      "title": "🔔",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [],
+      "source_urls": [
+        "https://dreago.kr/n/d5404f",
+        "https://t.me/dreago_news_ch/332833"
+      ],
+      "materiality": 10,
+      "sentiment": 0,
+      "first_seen": "2026-12-08T21:40:19+00:00",
+      "last_seen": "2026-12-08T21:40:19+00:00",
+      "count": 1
+    },
+    {
+      "signature": "e4a192761cdbeb5b8365c1324ea676c6771de291",
+      "title": "안녕하세요. 올릭스입니다. 릴리 발표관련 해서 -지방조직. 간 경로에서 유효성이 기대 수준에 미치지 못하다는 부분은 아마도 자체…",
+      "sectors": [
+        "바이오"
+      ],
+      "keywords": [
+        "임상"
+      ],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/cyber_rangers/19147"
+      ],
+      "materiality": 6,
+      "sentiment": 0,
+      "first_seen": "2026-12-08T21:38:21+00:00",
+      "last_seen": "2026-12-08T21:38:21+00:00",
+      "count": 1
+    },
+    {
+      "signature": "ef4ae8e5eec9570fc04fa191241a2795dd6824c8",
+      "title": "SK하이닉스 자사주매입 진도율 73.9%",
+      "sectors": [
+        "반도체"
+      ],
+      "keywords": [
+        "sk하이닉스"
+      ],
+      "tickers": [
+        "000660.KS"
+      ],
+      "source_urls": [
+        "https://t.me/rafikiresearch/27597"
+      ],
+      "materiality": 5,
+      "sentiment": 1,
+      "first_seen": "2026-12-08T21:37:18+00:00",
+      "last_seen": "2026-12-08T21:37:18+00:00",
+      "count": 1
+    },
+    {
+      "signature": "03e90498770083dbda4ed708cdc74b5da9b2019e",
+      "title": "자사주 매입 진행 현황 2026-12-09 · 54건 · 11장",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/rafikiresearch/27586"
+      ],
+      "materiality": 2,
+      "sentiment": 1,
+      "first_seen": "2026-12-08T21:36:20+00:00",
+      "last_seen": "2026-12-08T21:36:20+00:00",
+      "count": 1
+    },
+    {
+      "signature": "64c5a3d5cd8a0012aa042ed8414a8bddd129e916",
+      "title": "📊 자사주 매입 트래커 요약 · 2026-12-09 ① 매입 진행 중 공시 총액: 22조 3,591억 54개사 54건 · 지금까…",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/rafikiresearch/27585"
+      ],
+      "materiality": 8,
+      "sentiment": 1,
+      "first_seen": "2026-12-08T21:36:10+00:00",
+      "last_seen": "2026-12-08T21:36:10+00:00",
+      "count": 1
+    },
+    {
+      "signature": "007f29c00a974e89774f8c5eff1b6fe37b7995e6",
+      "title": "카카오 인적분할 3월로 재연기, 카카오모빌리티 연결 제외 전망 https://n.news.naver.com/mnews/artic…",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "035420.KS",
+        "035720.KS",
+        "NNBR",
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://n.news.naver.com/mnews/article/293/0000094454",
+        "https://t.me/moneythemestock/67431"
+      ],
+      "materiality": 7,
+      "sentiment": 0,
+      "first_seen": "2026-12-08T21:34:34+00:00",
+      "last_seen": "2026-12-08T21:34:34+00:00",
+      "count": 1
+    },
+    {
+      "signature": "53b3ee328131e91fbdce0d1c50ec560e8bd204e3",
+      "title": "민주당 데이터센터 반대 발언 브리핑 — 2026-12-09",
+      "sectors": [
+        "AI인프라"
+      ],
+      "keywords": [
+        "데이터센터"
+      ],
+      "tickers": [
+        "KST"
+      ],
+      "source_urls": [
+        "https://t.me/rafikiresearch/27583"
+      ],
+      "materiality": 5,
+      "sentiment": 0,
+      "first_seen": "2026-12-08T21:33:36+00:00",
+      "last_seen": "2026-12-08T21:33:36+00:00",
+      "count": 1
+    },
+    {
+      "signature": "b634c6d278e65a322adb73e77a8fd8f04cb47667",
+      "title": "우크라이나의 드론 공격으로 추정되는 공격 이후 러시아 크라스노다르 지방 딘스카야에 위치한 로스네프트의 석유 저장시설에서 대규모 …",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/insidertracking/71257"
+      ],
+      "materiality": 2,
+      "sentiment": 0,
+      "first_seen": "2026-12-08T21:28:09+00:00",
+      "last_seen": "2026-12-08T21:28:09+00:00",
+      "count": 1
+    },
+    {
+      "signature": "be494a4d08846c475cb742c636636ab8b44d8d9e",
+      "title": "아프가니스탄 국방부는 자국 군이 파키스탄 발루치스탄주 노슈키 인근의 파키스탄 정보부",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "ISI"
+      ],
+      "source_urls": [
+        "https://t.me/insidertracking/71256"
+      ],
+      "materiality": 3,
+      "sentiment": 0,
+      "first_seen": "2026-12-08T21:27:36+00:00",
+      "last_seen": "2026-12-08T21:27:36+00:00",
+      "count": 1
+    },
+    {
+      "signature": "89cc31d714b4bff573a8d152e1eb41717d47fbd7",
+      "title": "내일 FOMC보다 내일 밤 10시반에 발표되는 CPI가 더 중요한데 컨센이 MOM -0.1%",
+      "sectors": [
+        "거시/정책"
+      ],
+      "keywords": [
+        "cpi",
+        "fomc"
+      ],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/rafikiresearch/27582"
+      ],
+      "materiality": 9,
+      "sentiment": 0,
+      "first_seen": "2026-12-08T21:27:27+00:00",
+      "last_seen": "2026-12-08T21:27:27+00:00",
+      "count": 1
+    },
+    {
+      "signature": "a445dd1acfebfc91ac5e25db54a3fac5be23a1a1",
+      "title": "CNBC에 따르면 트럼프 대통령이 젠슨 황의 엔비디아 CEO 복귀를 위해 개입하기 전 엔비디아 관련 투자에서 최대 1억 400만…",
+      "sectors": [
+        "미국빅테크"
+      ],
+      "keywords": [
+        "엔비디아"
+      ],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/insidertracking/71254"
+      ],
+      "materiality": 4,
+      "sentiment": 1,
+      "first_seen": "2026-12-08T21:25:56+00:00",
+      "last_seen": "2026-12-08T21:25:56+00:00",
+      "count": 1
+    },
+    {
+      "signature": "e3f87fd4e294c3ae743fefa6666ef3caabb92f99",
+      "title": "12/8 미 증시: 엔비디아 추가 기소·금리 5% 위에서도 소프트웨어·보안주가 끌어올려…나스닥 +0.84% 2026.12.08",
+      "sectors": [
+        "AI인프라",
+        "거시/정책",
+        "미국빅테크",
+        "반도체"
+      ],
+      "keywords": [
+        "ai",
+        "ai 인프라",
+        "fomc",
+        "sk하이닉스",
+        "규제",
+        "금리",
+        "마이크로소프트",
+        "반도체",
+        "엔비디아",
+        "정책"
+      ],
+      "tickers": [
+        "000660.KS",
+        "YI"
+      ],
+      "source_urls": [
+        "https://t.me/aicorporateanalysisdeepdive/14466"
+      ],
+      "materiality": 20,
+      "sentiment": 2,
+      "first_seen": "2026-12-08T21:25:18+00:00",
+      "last_seen": "2026-12-08T21:25:18+00:00",
+      "count": 1
+    },
+    {
+      "signature": "a58de5c0fdad7bdd32edf56ac76b97fd4421d405",
+      "title": "전설적인 만화 작가이자 일러스트레이터인 프랭크 밀러가 오늘 향년 69세로 별세",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/insidertracking/71253"
+      ],
+      "materiality": 2,
+      "sentiment": 0,
+      "first_seen": "2026-12-08T21:24:34+00:00",
+      "last_seen": "2026-12-08T21:24:34+00:00",
+      "count": 1
+    },
+    {
+      "signature": "282e328cdc75d5d39c553f230b50ba98b982c58f",
+      "title": "미국 법무부가 오늘 중국군과 연계된 중국 국적자 슈웨이 ‘샘’ 샤오에 대한 추가 기소장을 공개. 샤오는 앞서 기소된 슈퍼마이크로…",
+      "sectors": [
+        "AI인프라",
+        "미국빅테크"
+      ],
+      "keywords": [
+        "ai",
+        "서버",
+        "엔비디아"
+      ],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/insidertracking/71252"
+      ],
+      "materiality": 6,
+      "sentiment": -1,
+      "first_seen": "2026-12-08T21:23:51+00:00",
+      "last_seen": "2026-12-08T21:23:51+00:00",
+      "count": 1
+    },
+    {
+      "signature": "50d2e3dea2f9887ea83bde83a05d287f6eb09cd1",
+      "title": "미국 뉴욕주 민주당 소속 알렉산드리아 오카시오코르테스 연방 하원의원이 2028년 연방 상원의원 선거에 출마해 척 슈머 상원 민주…",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/insidertracking/71251"
+      ],
+      "materiality": 2,
+      "sentiment": 0,
+      "first_seen": "2026-12-08T21:23:14+00:00",
+      "last_seen": "2026-12-08T21:23:14+00:00",
+      "count": 1
+    },
+    {
+      "signature": "69fdab54181729afb065157b2fb1b059bfb2b4d1",
+      "title": "이란 혁명수비대(IRGC)가 오만 연안 인근에서 폭발한 유조선 2척의 영상을 공개.",
+      "sectors": [
+        "조선"
+      ],
+      "keywords": [
+        "조선"
+      ],
+      "tickers": [
+        "IRGC"
+      ],
+      "source_urls": [
+        "https://t.me/insidertracking/71250"
+      ],
+      "materiality": 5,
+      "sentiment": 0,
+      "first_seen": "2026-12-08T21:22:33+00:00",
+      "last_seen": "2026-12-08T21:22:33+00:00",
+      "count": 1
+    },
+    {
+      "signature": "1607767a54965fd7bdb780df4f1fc89ce60555d3",
+      "title": "후티 반군이 사우디아라비아 수도 리야드의 대표적인 랜드마크인 킹덤 타워에 대피령을 발령.",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/insidertracking/71249"
+      ],
+      "materiality": 2,
+      "sentiment": 0,
+      "first_seen": "2026-12-08T21:21:32+00:00",
+      "last_seen": "2026-12-08T21:21:32+00:00",
+      "count": 1
+    },
+    {
+      "signature": "142a642223bb99eddf49c668c94b0fa5dbdeffe9",
+      "title": "전닉 신용잔고 FOMO 이전까지 빠짐",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/rafikiresearch/27579"
+      ],
+      "materiality": 3,
+      "sentiment": 0,
+      "first_seen": "2026-12-08T21:21:14+00:00",
+      "last_seen": "2026-12-08T21:21:14+00:00",
+      "count": 1
+    },
+    {
+      "signature": "8280461323f6b4d84002494783eb0c293331c50d",
+      "title": "🔔",
+      "sectors": [
+        "거시/정책"
+      ],
+      "keywords": [
+        "fomc",
+        "금리",
+        "정책"
+      ],
+      "tickers": [],
+      "source_urls": [
+        "https://dreago.kr/n/8c4461",
+        "https://t.me/dreago_news_ch/332832"
+      ],
+      "materiality": 16,
+      "sentiment": 1,
+      "first_seen": "2026-12-08T21:20:18+00:00",
+      "last_seen": "2026-12-08T21:20:18+00:00",
+      "count": 1
+    },
+    {
+      "signature": "d459ca820e19196c23f2a52cc78398f9113b740f",
+      "title": "신용 증감 거래소 감소 vs. 코스닥 증가",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/rafikiresearch/27578"
+      ],
+      "materiality": 2,
+      "sentiment": 0,
+      "first_seen": "2026-12-08T21:20:14+00:00",
+      "last_seen": "2026-12-08T21:20:14+00:00",
+      "count": 1
+    },
+    {
+      "signature": "799a44fc46c60d88fb373e71e8728b05e3c68ad5",
+      "title": "금일 실적 발표 리스트 수요일 장전: 츄이(CHWY), 포토트로닉스(PLAB), 캠벨(CPB) 수요일 장후: 브로드컴(AVGO)…",
+      "sectors": [
+        "반도체"
+      ],
+      "keywords": [
+        "avgo",
+        "broadcom"
+      ],
+      "tickers": [
+        "ADBE",
+        "AVGO",
+        "CHWY",
+        "CPB",
+        "PLAB",
+        "TRON"
+      ],
+      "source_urls": [
+        "https://t.me/insidertracking/71248"
+      ],
+      "materiality": 15,
+      "sentiment": 0,
+      "first_seen": "2026-12-08T21:19:38+00:00",
+      "last_seen": "2026-12-08T21:19:38+00:00",
+      "count": 1
+    },
+    {
+      "signature": "940b9eb37c5982f992fbbdd2a68b4dd4edef982f",
+      "title": "예탁금 92조원 됐네",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/rafikiresearch/27577"
+      ],
+      "materiality": 2,
+      "sentiment": 0,
+      "first_seen": "2026-12-08T21:19:29+00:00",
+      "last_seen": "2026-12-08T21:19:29+00:00",
+      "count": 1
+    },
+    {
+      "signature": "7b71a7288c5ac9941c6ea3e2167bef0bd5333708",
+      "title": "미국 52주 신고가 76종목: 보안 소프트웨어가 대거 신고가…팔로알토·클라우드플레어 '역사적 신고가' 2026.12.08 종가",
+      "sectors": [
+        "AI인프라",
+        "거시/정책",
+        "반도체"
+      ],
+      "keywords": [
+        "ai",
+        "ai 인프라",
+        "반도체",
+        "환율"
+      ],
+      "tickers": [
+        "PQC",
+        "PTC"
+      ],
+      "source_urls": [
+        "https://t.me/aicorporateanalysisdeepdive/14465"
+      ],
+      "materiality": 25,
+      "sentiment": 1,
+      "first_seen": "2026-12-08T21:17:52+00:00",
+      "last_seen": "2026-12-08T21:17:52+00:00",
+      "count": 1
+    },
+    {
+      "signature": "bcda090fe74a6b9e10d622ded9b8b99f3b8b1b5b",
+      "title": "2026년 12월 9일 미장 마감 📈 S&P 500",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/insidertracking/71234",
+        "https://t.me/rafikiresearch/27576"
+      ],
+      "materiality": 5,
+      "sentiment": 0,
+      "first_seen": "2026-12-08T21:01:26+00:00",
+      "last_seen": "2026-12-08T21:15:56+00:00",
+      "count": 2
+    },
+    {
+      "signature": "76a55b97f38bc7b80ec2c6b5643365f453c16eb9",
+      "title": "AeroVironment (AVAV) 2027 회계연도 2분기 실적 요약 📍실적 • 매출 5.495억 달러, YoY +16%, …",
+      "sectors": [
+        "조선"
+      ],
+      "keywords": [
+        "수주잔고"
+      ],
+      "tickers": [
+        "AVAV",
+        "SCDE"
+      ],
+      "source_urls": [
+        "https://t.me/insidertracking/71244"
+      ],
+      "materiality": 19,
+      "sentiment": 0,
+      "first_seen": "2026-12-08T21:15:22+00:00",
+      "last_seen": "2026-12-08T21:15:22+00:00",
+      "count": 1
+    },
+    {
+      "signature": "a2f0f8be525e37b51fbb72de174b7946d79a467c",
+      "title": "Lululemon",
+      "sectors": [
+        "거시/정책"
+      ],
+      "keywords": [
+        "관세"
+      ],
+      "tickers": [
+        "LULU"
+      ],
+      "source_urls": [
+        "https://t.me/insidertracking/71243"
+      ],
+      "materiality": 15,
+      "sentiment": -1,
+      "first_seen": "2026-12-08T21:14:27+00:00",
+      "last_seen": "2026-12-08T21:14:27+00:00",
+      "count": 1
+    },
+    {
+      "signature": "eff26b7c5723e7685962feac75e65d4ea9cb9980",
+      "title": "Synopsys (SNPS) 2026 회계연도 4분기 실적 요약 📍실적 • 매출 26.12억 달러, YoY +15.8%, 예상 …",
+      "sectors": [
+        "조선"
+      ],
+      "keywords": [
+        "수주잔고"
+      ],
+      "tickers": [
+        "SNPS",
+        "YI"
+      ],
+      "source_urls": [
+        "https://t.me/insidertracking/71242"
+      ],
+      "materiality": 19,
+      "sentiment": -1,
+      "first_seen": "2026-12-08T21:13:27+00:00",
+      "last_seen": "2026-12-08T21:13:27+00:00",
+      "count": 1
+    },
+    {
+      "signature": "c99e57f33296e3cb6e31c0b07fff7bc43986a4e6",
+      "title": "미국 레딧 관심도는 엔비디아, 앤트로픽에 집중",
+      "sectors": [
+        "미국빅테크"
+      ],
+      "keywords": [
+        "엔비디아"
+      ],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/insidertracking/71241"
+      ],
+      "materiality": 4,
+      "sentiment": 0,
+      "first_seen": "2026-12-08T21:12:04+00:00",
+      "last_seen": "2026-12-08T21:12:04+00:00",
+      "count": 1
+    },
+    {
+      "signature": "0a27bb282ddf5ca90d58e460251172760dc0ddea",
+      "title": "2026년 12월 9일 미장 섹터 흐름 🟢 기술주 대체로 양전 🟢 소프트웨어 양전 🟢 사이버보안 양전 🟢 컴퓨터 하드웨어 대체로…",
+      "sectors": [
+        "반도체",
+        "방산/항공"
+      ],
+      "keywords": [
+        "반도체",
+        "방산",
+        "항공우주"
+      ],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/insidertracking/71240"
+      ],
+      "materiality": 6,
+      "sentiment": 0,
+      "first_seen": "2026-12-08T21:09:10+00:00",
+      "last_seen": "2026-12-08T21:09:10+00:00",
+      "count": 1
+    },
+    {
+      "signature": "4dc8d8a59e47ae54a73efc80b02e80a901a1b6c4",
+      "title": "미국 기업 애널리스트 투자의견 및 목표주가 정리 ━━━━━━━━━━━━━━ 🤖 AI · 클라우드 · 소프트웨어 • 마이크로소프트",
+      "sectors": [
+        "AI인프라",
+        "거시/정책",
+        "미국빅테크",
+        "바이오",
+        "반도체"
+      ],
+      "keywords": [
+        "ai",
+        "ai 인프라",
+        "meta",
+        "msft",
+        "mu",
+        "orcl",
+        "규제",
+        "데이터센터",
+        "마이크로소프트",
+        "메모리"
+      ],
+      "tickers": [
+        "CRWV",
+        "FRMI",
+        "HRL",
+        "LLY",
+        "MSFT",
+        "MU",
+        "ORCL",
+        "PFE"
+      ],
+      "source_urls": [
+        "https://t.me/insidertracking/71239"
+      ],
+      "materiality": 26,
+      "sentiment": 0,
+      "first_seen": "2026-12-08T21:07:15+00:00",
+      "last_seen": "2026-12-08T21:07:15+00:00",
+      "count": 1
+    },
+    {
+      "signature": "d378afe29186064c9df0c565415911b286842a34",
+      "title": "미국 기업 섹터별 소식 정리",
+      "sectors": [
+        "AI인프라",
+        "거시/정책",
+        "로봇",
+        "미국빅테크",
+        "바이오",
+        "반도체"
+      ],
+      "keywords": [
+        "aapl",
+        "ai",
+        "amzn",
+        "googl",
+        "gpu",
+        "meta",
+        "msft",
+        "mu",
+        "nvda",
+        "tsla"
+      ],
+      "tickers": [
+        "AAPL",
+        "ADC",
+        "AEC",
+        "ALAB",
+        "AMZN",
+        "ANT",
+        "APP",
+        "BA"
+      ],
+      "source_urls": [
+        "https://t.me/insidertracking/71238"
+      ],
+      "materiality": 40,
+      "sentiment": 3,
+      "first_seen": "2026-12-08T21:06:22+00:00",
+      "last_seen": "2026-12-08T21:06:22+00:00",
+      "count": 1
+    },
+    {
+      "signature": "b4482b933adba93e60cc832cf5abcbfaef64f644",
+      "title": "🇺🇸 미국 증시 마감 브리핑 📅 2026년 12월 9일",
+      "sectors": [
+        "AI인프라",
+        "거시/정책",
+        "미국빅테크",
+        "반도체",
+        "양자"
+      ],
+      "keywords": [
+        "ai",
+        "ai 인프라",
+        "amzn",
+        "fomc",
+        "msft",
+        "nvda",
+        "규제",
+        "금리",
+        "마이크로소프트",
+        "반도체"
+      ],
+      "tickers": [
+        "FTEC",
+        "ZZZTT"
+      ],
+      "source_urls": [
+        "https://t.me/insidertracking",
+        "https://t.me/insidertracking/71233",
+        "https://t.me/insidertracking/71237"
+      ],
+      "materiality": 18,
+      "sentiment": 1,
+      "first_seen": "2026-12-08T21:00:00+00:00",
+      "last_seen": "2026-12-08T21:04:47+00:00",
+      "count": 2
+    },
+    {
+      "signature": "c2954ebece7ca012cf39f8ccac38da68a34726cf",
+      "title": "네이버·카카오·글로벌 빅테크, AI 비서 시장 경쟁 본격화 https://n.news.naver.com/mnews/article…",
+      "sectors": [
+        "AI인프라"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "tickers": [
+        "035420.KS",
+        "035720.KS",
+        "NNBR",
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://n.news.naver.com/mnews/article/005/0001890055",
+        "https://t.me/moneythemestock/67430"
+      ],
+      "materiality": 9,
+      "sentiment": 0,
+      "first_seen": "2026-12-08T21:04:28+00:00",
+      "last_seen": "2026-12-08T21:04:28+00:00",
+      "count": 1
+    },
+    {
+      "signature": "3130b0d5e4ca8e43b8683bed34d110eeec41976a",
+      "title": "대한항공 미국 노선 운임 최대 35만원 인상 https://n.news.naver.com/mnews/article/020/000…",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "035420.KS",
+        "NNBR",
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://n.news.naver.com/mnews/article/020/0003768353",
+        "https://t.me/moneythemestock/67429"
+      ],
+      "materiality": 6,
+      "sentiment": 0,
+      "first_seen": "2026-12-08T21:04:26+00:00",
+      "last_seen": "2026-12-08T21:04:26+00:00",
+      "count": 1
+    },
+    {
+      "signature": "e68c13ddbef8d3050ad239d5f6d398b6984c25ef",
+      "title": "공포 탐욕지수는 FEAR 31 그대로 유지",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/insidertracking/71236"
+      ],
+      "materiality": 3,
+      "sentiment": 0,
+      "first_seen": "2026-12-08T21:02:22+00:00",
+      "last_seen": "2026-12-08T21:02:22+00:00",
+      "count": 1
+    },
+    {
+      "signature": "d83c923229822ce3fa9e76f35cd5c77b865bf150",
+      "title": "코스피 야간선물은 -0.85% 하락 마감. 본장에서 말아올리길!",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/insidertracking/71235"
+      ],
+      "materiality": 2,
+      "sentiment": -1,
+      "first_seen": "2026-12-08T21:01:59+00:00",
+      "last_seen": "2026-12-08T21:01:59+00:00",
+      "count": 1
+    },
     {
       "signature": "59aced78e117141c86520aa2beff6c17136ba8fe",
       "title": "8일, 기관 보유 비중 확대... 삼화콘덴서, 삼아알미늄, 한국제15호스팩 등 http://spot.thinkpool.com/r…",
@@ -5727,36 +6729,6 @@
       "count": 1
     },
     {
-      "signature": "14229d7f94c78f23017f57dcc70163fb168db24d",
-      "title": "Ashish Vaswani (NVIDIA (前 Essential AI)) Niki Parmar (Anthropic (前 Essential AI)) (참고: NEAR의 양자내성 암호(ML-DSA) 도입과 2027년 포",
-      "sectors": [
-        "AI인프라",
-        "미국빅테크",
-        "반도체",
-        "방산/항공"
-      ],
-      "keywords": [
-        "ai",
-        "googl",
-        "kai",
-        "nvidia",
-        "ai 추론"
-      ],
-      "tickers": [
-        "NNBR",
-        "NVDA"
-      ],
-      "source_urls": [
-        "https://t.me/rafikiresearch/27453",
-        "https://t.me/rafikiresearch/27512"
-      ],
-      "materiality": 10,
-      "sentiment": -1,
-      "first_seen": "2026-12-03T21:42:58+00:00",
-      "last_seen": "2026-12-06T21:32:57+00:00",
-      "count": 2
-    },
-    {
       "signature": "29f5856db84dfde9e6601b28d04cbfbca33f6e6b",
       "title": "12/4(금) X에서 NSA의 AI 기반 암호 위협 경고에 대해 은행 계좌나 암호화폐에 즉각적 위험은 없다고 밝혔고, 12/6(일)에는 비트코인의 암호학적 안전성을 지지했습니다(같은 주 예일·NYU 연구진이 메인넷에",
       "sectors": [
@@ -5842,25 +6814,6 @@
       "sentiment": -1,
       "first_seen": "2026-12-06T21:32:49+00:00",
       "last_seen": "2026-12-06T21:32:49+00:00",
-      "count": 1
-    },
-    {
-      "signature": "20135a591c3cb4ece5d001784098dc2d1c20c05b",
-      "title": "[테크 헤지펀드 매니저] Gavin Baker (Atreides Management) 금일 발언 없음\n출처: rafiki | 시각: 2026-12-06T21:32:47+00:00",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "ATI",
-        "AWRE",
-        "NNBR"
-      ],
-      "source_urls": [
-        "https://t.me/rafikiresearch/27508"
-      ],
-      "materiality": 5,
-      "sentiment": 0,
-      "first_seen": "2026-12-06T21:32:47+00:00",
-      "last_seen": "2026-12-06T21:32:47+00:00",
       "count": 1
     },
     {
@@ -9420,1033 +10373,6 @@
       "first_seen": "2026-12-05T00:58:58+00:00",
       "last_seen": "2026-12-05T00:58:58+00:00",
       "count": 2
-    },
-    {
-      "signature": "3d52034088b756917398d89fd88573b087914b98",
-      "title": "🔔 ‘마트’ 위에 ‘아파트’ 짓는다는데…홈플러스 정상화 해법 될까 【 겁나빠른 #드리고봇 뉴스 】 https://dreago.k…",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "https://dreago.kr/n/3af1a5",
-        "https://t.me/dreago_news_ch/332614"
-      ],
-      "materiality": 2,
-      "sentiment": 0,
-      "first_seen": "2026-12-05T00:40:10+00:00",
-      "last_seen": "2026-12-05T00:40:10+00:00",
-      "count": 2
-    },
-    {
-      "signature": "1d10248d37b6162168a644c24344d9b6b1390188",
-      "title": "KBL",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/FastStockNewsUSA/25101",
-        "https://t.me/c/1208429502/128992"
-      ],
-      "materiality": 6,
-      "sentiment": 0,
-      "first_seen": "2026-12-05T00:09:51+00:00",
-      "last_seen": "2026-12-05T00:10:02+00:00",
-      "count": 3
-    },
-    {
-      "signature": "38a24927838c2709136955da1242a1097c63f583",
-      "title": "12월 05일 미주인 브리핑 🎧 오늘 미국 증시의 주요 이슈와 시장 흐름을 팟캐스트로 준비했습니다. 📌 자막 안내 유튜브 영상에…",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/insidertracking/70999",
-        "https://youtu.be/2lZj-BOb9Xw"
-      ],
-      "materiality": 2,
-      "sentiment": 0,
-      "first_seen": "2026-12-05T00:09:43+00:00",
-      "last_seen": "2026-12-05T00:09:43+00:00",
-      "count": 2
-    },
-    {
-      "signature": "288c5827f166689218f5b46d52f1322c55f45279",
-      "title": "뉴욕타임즈에 따르면 미국 당국은 최근 중앙정보국",
-      "sectors": [
-        "AI인프라"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "tickers": [
-        "CIA",
-        "FBI"
-      ],
-      "source_urls": [
-        "https://t.me/insidertracking/70998"
-      ],
-      "materiality": 6,
-      "sentiment": 1,
-      "first_seen": "2026-12-05T00:05:41+00:00",
-      "last_seen": "2026-12-05T00:05:41+00:00",
-      "count": 2
-    },
-    {
-      "signature": "e5af2d1af117748867bbaab8739f405ad7e53284",
-      "title": "12월 5일 오픈AI의 전 직원 윌 드퓨는 X를 통해 오픈AI 내부 관계자로부터 ‘오픈AI가 P=BQP를 미국 정보기관에 공개했…",
-      "sectors": [
-        "AI인프라"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/insidertracking/70997"
-      ],
-      "materiality": 5,
-      "sentiment": 0,
-      "first_seen": "2026-12-04T23:56:25+00:00",
-      "last_seen": "2026-12-04T23:56:25+00:00",
-      "count": 2
-    },
-    {
-      "signature": "f468cf92f2a7516b470aa3ee31a33de9b25e2e44",
-      "title": "받) 몇 시간 전 촬영된 영상에 따르면, 이란의 지대공 미사일",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/insidertracking/70996"
-      ],
-      "materiality": 3,
-      "sentiment": 0,
-      "first_seen": "2026-12-04T23:50:21+00:00",
-      "last_seen": "2026-12-04T23:50:21+00:00",
-      "count": 2
-    },
-    {
-      "signature": "89fdf472f80d6ebd161590f59899692619622bbb",
-      "title": "트럼프: F-16 전투기에 정확히 무슨 일이 일어났는지는 아무도 정확히 알지 못합니다. 하지만 그는 매우 좋은 상태입니다.",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/insidertracking/70995"
-      ],
-      "materiality": 2,
-      "sentiment": 0,
-      "first_seen": "2026-12-04T23:43:21+00:00",
-      "last_seen": "2026-12-04T23:43:21+00:00",
-      "count": 2
-    },
-    {
-      "signature": "de28f57914b3695eac0c43aa79c6e6f40a1be191",
-      "title": "트럼프 대통령은 엔비디아 CEO 젠슨 황의 증언에서 어떠한 범죄 혐의도 발견하지 못했다고 선언하며 그의 업무 복귀를 촉구했습니다…",
-      "sectors": [
-        "미국빅테크",
-        "반도체"
-      ],
-      "keywords": [
-        "반도체",
-        "엔비디아"
-      ],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/insidertracking/70994"
-      ],
-      "materiality": 6,
-      "sentiment": 0,
-      "first_seen": "2026-12-04T23:37:39+00:00",
-      "last_seen": "2026-12-04T23:37:39+00:00",
-      "count": 2
-    },
-    {
-      "signature": "a4a1b44d7ad6e8cae6f7a9d61a448ce6f88cbeb1",
-      "title": "유로뉴스에 따르면 이탈리아, 폴란드, 슬로바키아, 헝가리, 체코, 불가리아가 차기 유럽연합",
-      "sectors": [
-        "원전"
-      ],
-      "keywords": [
-        "체코"
-      ],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/insidertracking/70993"
-      ],
-      "materiality": 5,
-      "sentiment": -1,
-      "first_seen": "2026-12-04T23:32:53+00:00",
-      "last_seen": "2026-12-04T23:32:53+00:00",
-      "count": 2
-    },
-    {
-      "signature": "8f36c67ec45def38c123f5b6a19d84695a8cdfbe",
-      "title": "볼로디미르 젤렌스키 우크라이나 대통령은 우크라이나군이 밤사이 러시아 니즈니노브고로드와 크라스노다르 지방의 군수산업 시설을 대상으…",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/insidertracking/70992"
-      ],
-      "materiality": 4,
-      "sentiment": 0,
-      "first_seen": "2026-12-04T23:32:11+00:00",
-      "last_seen": "2026-12-04T23:32:11+00:00",
-      "count": 2
-    },
-    {
-      "signature": "69eced4998ec817d41e0acbd8b53f154e875db0f",
-      "title": "삼성전자, 美 데이터센터 냉각업체 모덱서스 $15B 인수 막바지…성사 시 사상 최대 M&A 2026.12.05",
-      "sectors": [
-        "AI인프라",
-        "거시/정책",
-        "반도체"
-      ],
-      "keywords": [
-        "ai",
-        "ai 인프라",
-        "규제",
-        "데이터센터",
-        "메모리",
-        "삼성전자"
-      ],
-      "tickers": [
-        "005930.KS",
-        "066570.KS",
-        "DA",
-        "HVAC"
-      ],
-      "source_urls": [
-        "https://sedaily.com/article/20123104",
-        "https://t.me/aicorporateanalysisdeepdive/14337"
-      ],
-      "materiality": 20,
-      "sentiment": -1,
-      "first_seen": "2026-12-04T23:32:02+00:00",
-      "last_seen": "2026-12-04T23:32:02+00:00",
-      "count": 2
-    },
-    {
-      "signature": "1b939b3697460ac1b69e83ed357fb03edb1fa7e6",
-      "title": "미국 중부사령부",
-      "sectors": [
-        "조선"
-      ],
-      "keywords": [
-        "선박"
-      ],
-      "tickers": [
-        "CENTCOM",
-        "IRGC"
-      ],
-      "source_urls": [
-        "https://t.me/insidertracking/70991"
-      ],
-      "materiality": 6,
-      "sentiment": 0,
-      "first_seen": "2026-12-04T23:31:27+00:00",
-      "last_seen": "2026-12-04T23:31:27+00:00",
-      "count": 2
-    },
-    {
-      "signature": "1a8c30d2a9cd1d14e7f4489949a3a2afb212e45e",
-      "title": "악시오스에 따르면 밴스 부통령이 어제 백악관에서 카타르와 아랍에미리트",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "IRGC",
-        "UAE"
-      ],
-      "source_urls": [
-        "https://t.me/insidertracking/70990"
-      ],
-      "materiality": 4,
-      "sentiment": 0,
-      "first_seen": "2026-12-04T23:31:04+00:00",
-      "last_seen": "2026-12-04T23:31:04+00:00",
-      "count": 2
-    },
-    {
-      "signature": "253a450d2813ac2339a6de0e48288a6f4f1769b7",
-      "title": "미국 연방대법원이 전 미 육군 소령 니달 하산의 사형 집행정지 신청을 기각하면서 총살형 집행이 예정대로 진행될 전망. 하산의 사…",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/insidertracking/70989"
-      ],
-      "materiality": 2,
-      "sentiment": 0,
-      "first_seen": "2026-12-04T23:30:27+00:00",
-      "last_seen": "2026-12-04T23:30:27+00:00",
-      "count": 2
-    },
-    {
-      "signature": "69adf78943bb92d28f0fd1ffe38e891b41f7502d",
-      "title": "CNN에 따르면 F-16 전투기는 적군의 공격으로 격추됐으며, 지대공 미사일에 피격됐을 가능성이 가장 높은 것으로 보도. 워싱턴…",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "NNBR"
-      ],
-      "source_urls": [
-        "https://t.me/insidertracking/70988"
-      ],
-      "materiality": 3,
-      "sentiment": 0,
-      "first_seen": "2026-12-04T23:29:50+00:00",
-      "last_seen": "2026-12-04T23:29:50+00:00",
-      "count": 2
-    },
-    {
-      "signature": "f2db653a051dbe9e2b5c5cc7042baa27fdefa36c",
-      "title": "美 52주 신고가(12/4): 반도체 '0', 보안 소프트웨어·헬스케어·방어주가 신고가 채움 2026.12.05",
-      "sectors": [
-        "AI인프라",
-        "거시/정책",
-        "미국빅테크",
-        "반도체"
-      ],
-      "keywords": [
-        "ai",
-        "ai 인프라",
-        "fomc",
-        "금리",
-        "반도체",
-        "엔비디아"
-      ],
-      "tickers": [
-        "000270.KS",
-        "JFU",
-        "MMM"
-      ],
-      "source_urls": [
-        "https://t.me/aicorporateanalysisdeepdive/14336"
-      ],
-      "materiality": 21,
-      "sentiment": 0,
-      "first_seen": "2026-12-04T23:28:53+00:00",
-      "last_seen": "2026-12-04T23:28:53+00:00",
-      "count": 2
-    },
-    {
-      "signature": "773d691302ad8ccee0fe2d22b7cba154c8c76342",
-      "title": "폴란드 공군이 자국 북쪽 약 40km 떨어진 야로스와비에츠 북부 해상에서 러시아의 Il-20 정보·감시·정찰",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "ISR"
-      ],
-      "source_urls": [
-        "https://t.me/insidertracking/70986"
-      ],
-      "materiality": 3,
-      "sentiment": 0,
-      "first_seen": "2026-12-04T23:28:47+00:00",
-      "last_seen": "2026-12-04T23:28:47+00:00",
-      "count": 2
-    },
-    {
-      "signature": "6f4648e1c89265340cb6289e7e7f64630853b790",
-      "title": "미국 레딧 관심도는 엔비디아, 앤트로픽, 비트코인 집중",
-      "sectors": [
-        "미국빅테크"
-      ],
-      "keywords": [
-        "엔비디아"
-      ],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/insidertracking/70985"
-      ],
-      "materiality": 4,
-      "sentiment": 0,
-      "first_seen": "2026-12-04T23:27:42+00:00",
-      "last_seen": "2026-12-04T23:27:42+00:00",
-      "count": 2
-    },
-    {
-      "signature": "5c8214f094192f2b5e72f2aba16a8aa0a2741d31",
-      "title": "필라델피아 반도체 지수는 6.4% 하락 마감",
-      "sectors": [
-        "반도체"
-      ],
-      "keywords": [
-        "반도체"
-      ],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/insidertracking/70984"
-      ],
-      "materiality": 4,
-      "sentiment": -1,
-      "first_seen": "2026-12-04T23:26:12+00:00",
-      "last_seen": "2026-12-04T23:26:12+00:00",
-      "count": 2
-    },
-    {
-      "signature": "f741c2cecb93a98d1c88dff4362fecec1ef9b5d2",
-      "title": "엔비디아, 내부통제 중대한 취약점 인정하며 10-Q 제출 지연 https://www.nasdaq.com/articles/nvid…",
-      "sectors": [
-        "AI인프라",
-        "미국빅테크",
-        "반도체"
-      ],
-      "keywords": [
-        "ai",
-        "nvidia",
-        "엔비디아"
-      ],
-      "tickers": [
-        "ALC",
-        "ITT",
-        "NDAQ",
-        "NVDA"
-      ],
-      "source_urls": [
-        "https://nasdaq.com/articles/nvidia-just-admitted-its-financial-controls-failed-and-delayed-its-10-q-heres-what",
-        "https://t.me/moneythemestock/67337"
-      ],
-      "materiality": 10,
-      "sentiment": 0,
-      "first_seen": "2026-12-04T23:25:36+00:00",
-      "last_seen": "2026-12-04T23:25:36+00:00",
-      "count": 2
-    },
-    {
-      "signature": "9c105f12026bbea099e0380d7b20b48252db4ecf",
-      "title": "서학개미 순매수 미국 주식 TOP 50 기간: 2026/12/01 ~ 2026/12/04",
-      "sectors": [
-        "AI인프라",
-        "거시/정책",
-        "미국빅테크",
-        "반도체"
-      ],
-      "keywords": [
-        "ai",
-        "meta",
-        "micron",
-        "nvidia",
-        "semiconductor",
-        "환율"
-      ],
-      "tickers": [
-        "ACWI",
-        "AIR",
-        "ALTO",
-        "AMGN",
-        "AMZN",
-        "ANSS",
-        "ANT",
-        "APP"
-      ],
-      "source_urls": [
-        "https://t.me/insidertracking/70983"
-      ],
-      "materiality": 17,
-      "sentiment": 1,
-      "first_seen": "2026-12-04T23:24:57+00:00",
-      "last_seen": "2026-12-04T23:24:57+00:00",
-      "count": 2
-    },
-    {
-      "signature": "fdde2d5e51fe60d5b5c9a98918d572d9ca9fa915",
-      "title": "🇺🇸 미국 증시 마감 브리핑 📅 2026년 12월 5일",
-      "sectors": [
-        "AI인프라",
-        "거시/정책",
-        "미국빅테크",
-        "반도체"
-      ],
-      "keywords": [
-        "ai",
-        "ai 인프라",
-        "nvda",
-        "orcl",
-        "tsmc",
-        "관세",
-        "규제",
-        "금리",
-        "반도체",
-        "엔비디아"
-      ],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/insidertracking",
-        "https://t.me/insidertracking/70966",
-        "https://t.me/insidertracking/70967",
-        "https://t.me/insidertracking/70972",
-        "https://t.me/insidertracking/70977"
-      ],
-      "materiality": 28,
-      "sentiment": 0,
-      "first_seen": "2026-12-04T22:55:47+00:00",
-      "last_seen": "2026-12-04T23:19:27+00:00",
-      "count": 6
-    },
-    {
-      "signature": "9dac823f1e280cd84aa744e26cfd9cce2904815e",
-      "title": "비트코인 $42,000까지 하락이후 $45,000선까지 반등중",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/insidertracking/70979"
-      ],
-      "materiality": 2,
-      "sentiment": 0,
-      "first_seen": "2026-12-04T23:17:54+00:00",
-      "last_seen": "2026-12-04T23:17:54+00:00",
-      "count": 2
-    },
-    {
-      "signature": "6b9b5b6b8e62ee847171629637a64bdd73d30831",
-      "title": "공포 탐욕지수는 뉴트럴 47에서 FEAR 40으로 이동",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/insidertracking/70978"
-      ],
-      "materiality": 3,
-      "sentiment": 0,
-      "first_seen": "2026-12-04T23:12:50+00:00",
-      "last_seen": "2026-12-04T23:12:50+00:00",
-      "count": 2
-    },
-    {
-      "signature": "a12d94714118cb65792528ad0b583c9feb13f44c",
-      "title": "🔔 \"3만9000원에 사서 23만원에 팔았다\"…워런 버핏 만난 전문가의 조언 【 겁나빠른 #드리고봇 뉴스 】 https://dr…",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "https://dreago.kr/n/8a2e92",
-        "https://t.me/dreago_news_ch/332613"
-      ],
-      "materiality": 2,
-      "sentiment": 0,
-      "first_seen": "2026-12-04T23:10:12+00:00",
-      "last_seen": "2026-12-04T23:10:12+00:00",
-      "count": 2
-    },
-    {
-      "signature": "e34093ce772411a61335a72826ea938cfb8956d2",
-      "title": "🔔 하루 8~9% 밀린 전력기기주…美 송전망 투자에 수주 앞당겨질까 📈 #HD현대일렉트릭 #효성중공업 #LS ELECTRIC 📝…",
-      "sectors": [
-        "AI인프라",
-        "바이오",
-        "전력기기"
-      ],
-      "keywords": [
-        "데이터센터",
-        "변압기",
-        "송전",
-        "전력기기",
-        "전력망",
-        "허가",
-        "효성중공업"
-      ],
-      "tickers": [
-        "006260.KS",
-        "010120.KS",
-        "267260.KS",
-        "298040.KS"
-      ],
-      "source_urls": [
-        "https://dreago.kr/n/838612",
-        "https://t.me/dreago_news_ch/332612"
-      ],
-      "materiality": 23,
-      "sentiment": 1,
-      "first_seen": "2026-12-04T23:10:11+00:00",
-      "last_seen": "2026-12-04T23:10:11+00:00",
-      "count": 2
-    },
-    {
-      "signature": "5b1ba1551740a50a14aeec8e0b416b8f03780c46",
-      "title": "⚡️비트코인 $42,500 하회 🔻 현재가 $42,414 업비트·빗썸 업비트 60,611,000원 · 빗썸 60,627,000원",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/insidertracking/70976"
-      ],
-      "materiality": 2,
-      "sentiment": 0,
-      "first_seen": "2026-12-04T23:09:24+00:00",
-      "last_seen": "2026-12-04T23:09:24+00:00",
-      "count": 2
-    },
-    {
-      "signature": "5a46d3f287b431031ae5eded8ff26eba20a27b93",
-      "title": "미국 기업 애널리스트 평가 정리",
-      "sectors": [
-        "AI인프라",
-        "거시/정책",
-        "미국빅테크",
-        "바이오"
-      ],
-      "keywords": [
-        "ai",
-        "tsla",
-        "신약",
-        "테슬라",
-        "환율"
-      ],
-      "tickers": [
-        "BAC",
-        "BIIB",
-        "BLBD",
-        "CHPT",
-        "FFIV",
-        "FTNT",
-        "HPQ",
-        "HUM"
-      ],
-      "source_urls": [
-        "https://t.me/insidertracking/70950",
-        "https://t.me/insidertracking/70974"
-      ],
-      "materiality": 25,
-      "sentiment": 0,
-      "first_seen": "2026-12-04T11:50:49+00:00",
-      "last_seen": "2026-12-04T23:08:50+00:00",
-      "count": 3
-    },
-    {
-      "signature": "fa8dee2f0a4c6264c3957d6fc7607f7762c95867",
-      "title": "미국 기업 섹터별 소식 정리",
-      "sectors": [
-        "AI인프라",
-        "거시/정책",
-        "미국빅테크",
-        "바이오",
-        "반도체",
-        "방산/항공"
-      ],
-      "keywords": [
-        "aapl",
-        "ai",
-        "ai 인프라",
-        "amd",
-        "avgo",
-        "fda",
-        "googl",
-        "gpu",
-        "nvda",
-        "orcl"
-      ],
-      "tickers": [
-        "005930.KS",
-        "AAPL",
-        "ABBV",
-        "ALVO",
-        "AMD",
-        "ANT",
-        "APO",
-        "AVGO"
-      ],
-      "source_urls": [
-        "https://t.me/insidertracking/70949",
-        "https://t.me/insidertracking/70973"
-      ],
-      "materiality": 36,
-      "sentiment": 2,
-      "first_seen": "2026-12-04T11:48:54+00:00",
-      "last_seen": "2026-12-04T23:07:57+00:00",
-      "count": 3
-    },
-    {
-      "signature": "35fd76462368b2f243037c6f7cd50098af71257b",
-      "title": "코스피 야간선물은 1.6% 상승 마감",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/insidertracking/70970"
-      ],
-      "materiality": 2,
-      "sentiment": 1,
-      "first_seen": "2026-12-04T22:59:38+00:00",
-      "last_seen": "2026-12-04T22:59:38+00:00",
-      "count": 2
-    },
-    {
-      "signature": "ecce9c3889681dc4876221d5b860e3906396e84e",
-      "title": "🟢 헬스케어 양전 🟢 필수소비재 대체로 양전 🟢 부동산 대체로 양전 🟡 에너지 혼조 🟡 소재 혼조 🟡 유틸리티 혼조 🔴 금융 대…",
-      "sectors": [
-        "반도체"
-      ],
-      "keywords": [
-        "반도체"
-      ],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/insidertracking/70969"
-      ],
-      "materiality": 4,
-      "sentiment": 0,
-      "first_seen": "2026-12-04T22:59:13+00:00",
-      "last_seen": "2026-12-04T22:59:13+00:00",
-      "count": 2
-    },
-    {
-      "signature": "c1425c5afc3f5c30417842e178aa0601394ade14",
-      "title": "해싯 \"젠슨 황 거취는 엔비디아 이사회가 결정…연준, 금리 올릴 이유 없어 보여\" 2026.12.05 |월스트리트견문 ➤ 핵심 …",
-      "sectors": [
-        "AI인프라",
-        "거시/정책",
-        "미국빅테크",
-        "반도체"
-      ],
-      "keywords": [
-        "ai",
-        "fomc",
-        "금리",
-        "반도체",
-        "엔비디아",
-        "연준",
-        "정책"
-      ],
-      "tickers": [
-        "JFU"
-      ],
-      "source_urls": [
-        "https://t.me/aicorporateanalysisdeepdive/14335",
-        "https://wallstreetcn.com/articles/3787406"
-      ],
-      "materiality": 19,
-      "sentiment": 1,
-      "first_seen": "2026-12-04T22:57:39+00:00",
-      "last_seen": "2026-12-04T22:57:39+00:00",
-      "count": 2
-    },
-    {
-      "signature": "65b74864319fa2ab80641307f0198df729803a6f",
-      "title": "OpenAI 매출 목표 미달 우려에 Oracle 성장 기대 훼손 https://www.nasdaq.com/articles/ope…",
-      "sectors": [
-        "AI인프라"
-      ],
-      "keywords": [
-        "ai",
-        "oracle"
-      ],
-      "tickers": [
-        "NDAQ",
-        "NWS",
-        "NWSA",
-        "ORCL",
-        "TGT"
-      ],
-      "source_urls": [
-        "https://nasdaq.com/articles/openai-missing-its-growth-target-could-be-terrible-news-oracle-stock",
-        "https://t.me/moneythemestock/67336"
-      ],
-      "materiality": 9,
-      "sentiment": 0,
-      "first_seen": "2026-12-04T22:57:02+00:00",
-      "last_seen": "2026-12-04T22:57:02+00:00",
-      "count": 2
-    },
-    {
-      "signature": "d63a9cb9c7670809e7932e5a6e8cfc955656f2dc",
-      "title": "엔비디아, 10-Q 제출 연기 공식 발표…\"내부회계관리제도 중대 취약점\", PwC도 기존 평가 신뢰 철회 2026.12.05",
-      "sectors": [
-        "AI인프라",
-        "미국빅테크",
-        "반도체"
-      ],
-      "keywords": [
-        "ai",
-        "반도체",
-        "애플",
-        "엔비디아"
-      ],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/aicorporateanalysisdeepdive/14334"
-      ],
-      "materiality": 12,
-      "sentiment": 0,
-      "first_seen": "2026-12-04T22:55:26+00:00",
-      "last_seen": "2026-12-04T22:55:26+00:00",
-      "count": 2
-    },
-    {
-      "signature": "a44379ae68b825ff5e72968d75e1ee270a3d3d86",
-      "title": "🌎 글로벌 뉴스 브리핑",
-      "sectors": [
-        "AI인프라",
-        "거시/정책",
-        "미국빅테크",
-        "반도체",
-        "방산/항공",
-        "양자"
-      ],
-      "keywords": [
-        "ai",
-        "amd",
-        "sk하이닉스",
-        "tsmc",
-        "금리",
-        "낸드",
-        "데이터센터",
-        "반도체",
-        "방산",
-        "선박"
-      ],
-      "tickers": [
-        "000660.KS",
-        "BOE",
-        "CENTCOM",
-        "CNPC",
-        "ECB",
-        "IAEA",
-        "IRGC",
-        "NSA"
-      ],
-      "source_urls": [
-        "https://t.me/insidertracking/70951",
-        "https://t.me/insidertracking/70965"
-      ],
-      "materiality": 38,
-      "sentiment": 2,
-      "first_seen": "2026-12-04T11:53:15+00:00",
-      "last_seen": "2026-12-04T22:54:32+00:00",
-      "count": 3
-    },
-    {
-      "signature": "b2f0bb2e9c508ded5f3559b4110affb1a39b7655",
-      "title": "*한국 증시 관련 수치: 상승 출발 후 외국인 수급에 주목 MSCI 한국 증시 ETF는 4.58% 하락. MSCI 신흥지수 ET…",
-      "sectors": [
-        "AI인프라",
-        "거시/정책",
-        "미국빅테크",
-        "반도체"
-      ],
-      "keywords": [
-        "ai",
-        "fomc",
-        "금리",
-        "데이터센터",
-        "반도체",
-        "엔비디아",
-        "연준",
-        "환율"
-      ],
-      "tickers": [
-        "MSCI"
-      ],
-      "source_urls": [
-        "https://t.me/cyber_rangers/19099"
-      ],
-      "materiality": 19,
-      "sentiment": -1,
-      "first_seen": "2026-12-04T22:54:18+00:00",
-      "last_seen": "2026-12-04T22:54:18+00:00",
-      "count": 2
-    },
-    {
-      "signature": "1dc23e144f9d4231c4873a0eb626052b9a09fd30",
-      "title": "12/4 美 특징주(2): 양자 -10%대·원자력·우주 급락, 비트코인 $49,000 하회…제약주로 순환매 2026.12.05",
-      "sectors": [
-        "AI인프라",
-        "미국빅테크",
-        "바이오",
-        "양자",
-        "전력기기"
-      ],
-      "keywords": [
-        "ai",
-        "ai 인프라",
-        "fda",
-        "데이터센터",
-        "양자컴",
-        "전력망",
-        "퀀텀",
-        "테슬라"
-      ],
-      "tickers": [
-        "FTEC",
-        "ZZZTT"
-      ],
-      "source_urls": [
-        "https://t.me/aicorporateanalysisdeepdive/14333"
-      ],
-      "materiality": 19,
-      "sentiment": 0,
-      "first_seen": "2026-12-04T22:45:06+00:00",
-      "last_seen": "2026-12-04T22:45:06+00:00",
-      "count": 2
-    },
-    {
-      "signature": "b764fe6269331e10125cd568cc6346e6fd822230",
-      "title": "12/4 美 특징주: 엔비디아 -7.8%·코어위브 -12.2%·오라클 -9.4% 급락, 앤트로픽·포드·샌디스크는 상승 2026.…",
-      "sectors": [
-        "AI인프라",
-        "거시/정책",
-        "로봇",
-        "미국빅테크",
-        "반도체"
-      ],
-      "keywords": [
-        "ai",
-        "amd",
-        "sk하이닉스",
-        "tsmc",
-        "금리",
-        "로봇",
-        "메모리",
-        "반도체",
-        "엔비디아",
-        "테슬라"
-      ],
-      "tickers": [
-        "000660.KS",
-        "YI"
-      ],
-      "source_urls": [
-        "https://t.me/aicorporateanalysisdeepdive/14332"
-      ],
-      "materiality": 29,
-      "sentiment": 1,
-      "first_seen": "2026-12-04T22:39:25+00:00",
-      "last_seen": "2026-12-04T22:39:25+00:00",
-      "count": 2
-    },
-    {
-      "signature": "6d6d7bfb33079d3ded07bc260ac24e6e99c56aea",
-      "title": "삼성전자, 미국 데이터센터 냉각업체 모덱서스 약 20조원 인수 협상 막바지 https://n.news.naver.com/mnew…",
-      "sectors": [
-        "AI인프라",
-        "반도체"
-      ],
-      "keywords": [
-        "데이터센터",
-        "삼성전자"
-      ],
-      "tickers": [
-        "005930.KS",
-        "035420.KS",
-        "NNBR",
-        "NWS",
-        "NWSA"
-      ],
-      "source_urls": [
-        "https://n.news.naver.com/mnews/article/001/0016481917",
-        "https://t.me/moneythemestock/67335"
-      ],
-      "materiality": 11,
-      "sentiment": 0,
-      "first_seen": "2026-12-04T22:25:46+00:00",
-      "last_seen": "2026-12-04T22:25:46+00:00",
-      "count": 2
-    },
-    {
-      "signature": "49e4617eea7deaf8cf50363b29be96001f9bc486",
-      "title": "*NVIDIA DELAYS QUARTERLY 10-Q FILING *엔비디아, 10-Q 분기별 실적 보고서 제출 연기 *NVID…",
-      "sectors": [
-        "AI인프라",
-        "미국빅테크",
-        "반도체"
-      ],
-      "keywords": [
-        "ai",
-        "nvidia",
-        "엔비디아"
-      ],
-      "tickers": [
-        "ATI",
-        "NVDA",
-        "XP",
-        "XPO"
-      ],
-      "source_urls": [
-        "https://t.me/rafikiresearch/27470"
-      ],
-      "materiality": 16,
-      "sentiment": 1,
-      "first_seen": "2026-12-04T22:01:24+00:00",
-      "last_seen": "2026-12-04T22:01:24+00:00",
-      "count": 2
-    },
-    {
-      "signature": "d34c087924bc8623a72ee230623cfb76fe106f85",
-      "title": "📌 12/4 미 증시 — AI 수익성·회계 이슈에 옵션 수급 겹쳐 기술주 중심 하락 OpenAI 매출 정체와 엔비디아 분기보고서…",
-      "sectors": [
-        "AI인프라",
-        "거시/정책",
-        "미국빅테크",
-        "반도체",
-        "양자"
-      ],
-      "keywords": [
-        "ai",
-        "cpi",
-        "fomc",
-        "금리",
-        "낸드",
-        "데이터센터",
-        "반도체",
-        "양자컴",
-        "엔비디아"
-      ],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/goldilbong/17468"
-      ],
-      "materiality": 30,
-      "sentiment": -1,
-      "first_seen": "2026-12-04T22:00:04+00:00",
-      "last_seen": "2026-12-04T22:00:04+00:00",
-      "count": 2
-    },
-    {
-      "signature": "8a9c3093909f2867b03a7c165ad1269ac0f85a9c",
-      "title": "🔔 삼전닉스에 82조원 넘게 몰렸다…개미들 주목할 기타법인 매수세 📈 #삼성전자 #SK하이닉스 📝 #자사주매입 #주주환원 #반도…",
-      "sectors": [
-        "반도체"
-      ],
-      "keywords": [
-        "sk하이닉스",
-        "반도체",
-        "삼성전자"
-      ],
-      "tickers": [
-        "000660.KS",
-        "005930.KS"
-      ],
-      "source_urls": [
-        "https://dreago.kr/n/ae26c3",
-        "https://t.me/dreago_news_ch/332611"
-      ],
-      "materiality": 6,
-      "sentiment": 0,
-      "first_seen": "2026-12-04T21:50:13+00:00",
-      "last_seen": "2026-12-04T21:50:13+00:00",
-      "count": 3
-    },
-    {
-      "signature": "c0e0f1de9b3a4ba697889e24c3cc260c4e9742e8",
-      "title": "주말칼럼 “비트코인, 암호, 수학” 11월 30일 앤트로픽이 미공개 Claude 모델이 ‘차세대 암호기반 수학’에서 새 공격법을…",
-      "sectors": [
-        "AI인프라"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "tickers": [],
-      "source_urls": [
-        "https://rafikiresearch.blogspot.com/2026/12/column-20261205.html",
-        "https://t.me/rafikiresearch/27469"
-      ],
-      "materiality": 4,
-      "sentiment": 0,
-      "first_seen": "2026-12-04T21:40:44+00:00",
-      "last_seen": "2026-12-04T21:40:44+00:00",
-      "count": 3
     }
   ]
 }
