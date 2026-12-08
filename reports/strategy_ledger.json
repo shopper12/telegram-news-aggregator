@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T17:12:13+09:00",
+  "updated_at": "2026-12-08T18:40:03+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -26200,7 +26200,13 @@
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
       "status": "open",
-      "evaluations": {},
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2026-12-08T18:40:03+09:00",
+          "price": 346.35,
+          "return_pct": -0.0087
+        }
+      },
       "learned_24h": false
     }
   ]
