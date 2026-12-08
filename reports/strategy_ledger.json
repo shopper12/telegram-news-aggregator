@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T11:46:37+09:00",
+  "updated_at": "2026-12-08T12:09:51+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -26123,6 +26123,61 @@
       },
       "learned_24h": true,
       "learned_at": "2026-12-08T11:46:37+09:00"
+    },
+    {
+      "id": "443056ba256ec4f7",
+      "created_at": "2026-12-08T12:09:51+09:00",
+      "slot": "evening",
+      "ticker": "GLD",
+      "asset": "금",
+      "direction": "LONG",
+      "entry_price": 346.38,
+      "entry_zone": [
+        344.6481,
+        348.1119
+      ],
+      "stop_price": 335.548126,
+      "target_price": 368.043749,
+      "score": 4.937,
+      "components": {
+        "momentum": 0.9372117946375703,
+        "regime": 2.0,
+        "news": 0.9829496850798033,
+        "defensive": 1.0
+      },
+      "component_text": "momentum +0.94, regime +2.00, news +0.98, defensive +1.00",
+      "weights": {
+        "momentum": 1.1129,
+        "regime": 0.753,
+        "news": 1.5,
+        "defensive": 0.914
+      },
+      "reason": "글로벌 레짐 +2.00, 모멘텀 +0.94, 뉴스 +0.98 / 연결 뉴스: AI 확산으로 데이터 사용량이 늘면서 제품 매출은 16.82억 달러(YoY +45.2%)를 기록했고, 성장률은 4개 분기 연속 상승 순매출유지율(NRR)은 129%로 전 분기 대비 3%p 상승해 사용량 기반 과금의 ; [메리츠증권 철강/금속 장재혁] 주가 누르기 방지법(상속·증여세법 개정안) 업데이트 드립니다 ▶️ PBR 0.8배는 과세 기준,…",
+      "news_evidence": [
+        {
+          "title": "AI 확산으로 데이터 사용량이 늘면서 제품 매출은 16.82억 달러(YoY +45.2%)를 기록했고, 성장률은 4개 분기 연속 상승 순매출유지율(NRR)은 129%로 전 분기 대비 3%p 상승해 사용량 기반 과금의 ",
+          "urls": [
+            "https://bbn.kiwoom.com/rfCC1781",
+            "https://invest.kiwoom.com/inv/no/3176"
+          ],
+          "last_seen": "2026-12-08T02:09:21+00:00"
+        },
+        {
+          "title": "[메리츠증권 철강/금속 장재혁] 주가 누르기 방지법(상속·증여세법 개정안) 업데이트 드립니다 ▶️ PBR 0.8배는 과세 기준,…",
+          "urls": [
+            "http://home.imeritz.com/include/resource/research/WorkFlow/20261208080241275K_02.pdf",
+            "https://t.me/chel3337/36733"
+          ],
+          "last_seen": "2026-12-08T02:17:45+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
     }
   ]
 }
