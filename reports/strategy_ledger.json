@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T08:56:33+09:00",
+  "updated_at": "2026-12-09T09:18:12+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -26223,6 +26223,114 @@
           "return_pct": -0.0087
         }
       },
+      "learned_24h": false
+    },
+    {
+      "id": "5897b22a54273952",
+      "created_at": "2026-12-09T09:18:12+09:00",
+      "slot": "evening",
+      "ticker": "EWY",
+      "asset": "한국 주식",
+      "direction": "LONG",
+      "entry_price": 145.03,
+      "entry_zone": [
+        144.30485,
+        145.75515
+      ],
+      "stop_price": 134.521914,
+      "target_price": 166.046171,
+      "score": 5.401,
+      "components": {
+        "momentum": -0.5380193028059165,
+        "regime": 0.0,
+        "news": 4.0,
+        "defensive": 0.0
+      },
+      "component_text": "momentum -0.54, regime +0.00, news +4.00, defensive +0.00",
+      "weights": {
+        "momentum": 1.1129,
+        "regime": 0.753,
+        "news": 1.5,
+        "defensive": 0.914
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 -0.54, 뉴스 +4.00 / 연결 뉴스: 미국 기업 섹터별 소식 정리; ▶️광고. 제휴문의 https://yeouidonews.com/contact/ ▶️전문가를 위한 기업분석서비스 https://y…",
+      "news_evidence": [
+        {
+          "title": "미국 기업 섹터별 소식 정리",
+          "urls": [
+            "https://t.me/insidertracking/71238"
+          ],
+          "last_seen": "2026-12-08T21:06:22+00:00"
+        },
+        {
+          "title": "▶️광고. 제휴문의 https://yeouidonews.com/contact/ ▶️전문가를 위한 기업분석서비스 https://y…",
+          "urls": [
+            "http://home.imeritz.com/include/resource/research/WorkFlow/20261208080241275K_02.pdf",
+            "http://m.newsprime.co.kr/section_view.html?menu=index&no=758236"
+          ],
+          "last_seen": "2026-12-08T06:51:02+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "1e9db7e38a988ac8",
+      "created_at": "2026-12-09T09:18:12+09:00",
+      "slot": "evening",
+      "ticker": "QQQ",
+      "asset": "나스닥100",
+      "direction": "LONG",
+      "entry_price": 647.07,
+      "entry_zone": [
+        643.83465,
+        650.30535
+      ],
+      "stop_price": 620.225309,
+      "target_price": 700.759383,
+      "score": 4.09,
+      "components": {
+        "momentum": -1.7162106955504484,
+        "regime": 0.0,
+        "news": 4.0,
+        "defensive": 0.0
+      },
+      "component_text": "momentum -1.72, regime +0.00, news +4.00, defensive +0.00",
+      "weights": {
+        "momentum": 1.1129,
+        "regime": 0.753,
+        "news": 1.5,
+        "defensive": 0.914
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 -1.72, 뉴스 +4.00 / 연결 뉴스: 미국 기업 섹터별 소식 정리; ▶️광고. 제휴문의 https://yeouidonews.com/contact/ ▶️전문가를 위한 기업분석서비스 https://y…",
+      "news_evidence": [
+        {
+          "title": "미국 기업 섹터별 소식 정리",
+          "urls": [
+            "https://t.me/insidertracking/71238"
+          ],
+          "last_seen": "2026-12-08T21:06:22+00:00"
+        },
+        {
+          "title": "▶️광고. 제휴문의 https://yeouidonews.com/contact/ ▶️전문가를 위한 기업분석서비스 https://y…",
+          "urls": [
+            "http://home.imeritz.com/include/resource/research/WorkFlow/20261208080241275K_02.pdf",
+            "http://m.newsprime.co.kr/section_view.html?menu=index&no=758236"
+          ],
+          "last_seen": "2026-12-08T06:51:02+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
       "learned_24h": false
     }
   ]
