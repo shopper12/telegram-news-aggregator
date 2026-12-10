@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T12:51:37+09:00",
+  "updated_at": "2026-12-10T13:28:01+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -26582,6 +26582,169 @@
           "return_pct": 1.3532
         }
       },
+      "learned_24h": false
+    },
+    {
+      "id": "0f757312f89975bd",
+      "created_at": "2026-12-10T13:28:01+09:00",
+      "slot": "evening",
+      "ticker": "EWY",
+      "asset": "한국 주식",
+      "direction": "LONG",
+      "entry_price": 150.86,
+      "entry_zone": [
+        150.1057,
+        151.6143
+      ],
+      "stop_price": 139.918978,
+      "target_price": 172.742044,
+      "score": 7.942,
+      "components": {
+        "momentum": 1.744732979575458,
+        "regime": 0.0,
+        "news": 4.0,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +1.74, regime +0.00, news +4.00, defensive +0.00",
+      "weights": {
+        "momentum": 1.1128,
+        "regime": 0.75,
+        "news": 1.5,
+        "defensive": 0.9118
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +1.74, 뉴스 +4.00 / 연결 뉴스: 개별 사이트는 개발, 건설 및 가동 준비 등 서로 다른 단계에 있으며, 자체 공급망 상황과 고객사의 반도체 도입 계획, 사이트별…; 삼성·SK하이닉스 700조 벌면 뭐하나…기업에 갇힌 돈 2026.12.10",
+      "news_evidence": [
+        {
+          "title": "개별 사이트는 개발, 건설 및 가동 준비 등 서로 다른 단계에 있으며, 자체 공급망 상황과 고객사의 반도체 도입 계획, 사이트별…",
+          "urls": [
+            "https://t.me/YeouidoStory2/120866"
+          ],
+          "last_seen": "2026-12-09T23:41:57+00:00"
+        },
+        {
+          "title": "삼성·SK하이닉스 700조 벌면 뭐하나…기업에 갇힌 돈 2026.12.10",
+          "urls": [
+            "https://mt.co.kr/economy/2026/12/10/2026121009485522358",
+            "https://t.me/aicorporateanalysisdeepdive/14547"
+          ],
+          "last_seen": "2026-12-10T04:08:39+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "618e2cf2cfe509b9",
+      "created_at": "2026-12-10T13:28:01+09:00",
+      "slot": "evening",
+      "ticker": "QQQ",
+      "asset": "나스닥100",
+      "direction": "LONG",
+      "entry_price": 653.69,
+      "entry_zone": [
+        650.42155,
+        656.95845
+      ],
+      "stop_price": 626.536378,
+      "target_price": 707.997245,
+      "score": 5.046,
+      "components": {
+        "momentum": -0.6300956771767163,
+        "regime": 0.0,
+        "news": 3.831515088841692,
+        "defensive": 0.0
+      },
+      "component_text": "momentum -0.63, regime +0.00, news +3.83, defensive +0.00",
+      "weights": {
+        "momentum": 1.1128,
+        "regime": 0.75,
+        "news": 1.5,
+        "defensive": 0.9118
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 -0.63, 뉴스 +3.83 / 연결 뉴스: 개별 사이트는 개발, 건설 및 가동 준비 등 서로 다른 단계에 있으며, 자체 공급망 상황과 고객사의 반도체 도입 계획, 사이트별…; ▶️광고. 제휴문의 https://yeouidonews.com/contact/ ▶️전문가를 위한 기업분석서비스 https://y…",
+      "news_evidence": [
+        {
+          "title": "개별 사이트는 개발, 건설 및 가동 준비 등 서로 다른 단계에 있으며, 자체 공급망 상황과 고객사의 반도체 도입 계획, 사이트별…",
+          "urls": [
+            "https://t.me/YeouidoStory2/120866"
+          ],
+          "last_seen": "2026-12-09T23:41:57+00:00"
+        },
+        {
+          "title": "▶️광고. 제휴문의 https://yeouidonews.com/contact/ ▶️전문가를 위한 기업분석서비스 https://y…",
+          "urls": [
+            "http://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355431",
+            "http://buly.kr/Nn71zd"
+          ],
+          "last_seen": "2026-12-09T06:30:57+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "e7ee386786d30693",
+      "created_at": "2026-12-10T13:28:01+09:00",
+      "slot": "evening",
+      "ticker": "GLD",
+      "asset": "금",
+      "direction": "LONG",
+      "entry_price": 352.71,
+      "entry_zone": [
+        350.94645,
+        354.47355
+      ],
+      "stop_price": 341.838498,
+      "target_price": 374.453004,
+      "score": 4.038,
+      "components": {
+        "momentum": 1.121074428910091,
+        "regime": 0.2,
+        "news": 1.3345402334524303,
+        "defensive": 0.7
+      },
+      "component_text": "momentum +1.12, regime +0.20, news +1.33, defensive +0.70",
+      "weights": {
+        "momentum": 1.1128,
+        "regime": 0.75,
+        "news": 1.5,
+        "defensive": 0.9118
+      },
+      "reason": "글로벌 레짐 +0.20, 모멘텀 +1.12, 뉴스 +1.33 / 연결 뉴스: ✅ 아톤, 금융권 API 보안 강화 대응…양자내성암호 기반 ‘퀀텀 세이프API’ 공급 추진 https://n.news.naver…; ' 이벤트를 잘 해소한 시장, 상승N파동의 반등일 이어지갈 바라며, 외국인의 매수세를 기대합니다' # 미국시장 장초반 50조규모…",
+      "news_evidence": [
+        {
+          "title": "✅ 아톤, 금융권 API 보안 강화 대응…양자내성암호 기반 ‘퀀텀 세이프API’ 공급 추진 https://n.news.naver…",
+          "urls": [
+            "https://n.news.naver.com/mnews/article/243/0000106980?ntype=RANKING&rc=N&sid=001",
+            "https://t.me/c/1208429502/129224"
+          ],
+          "last_seen": "2026-12-10T00:09:06+00:00"
+        },
+        {
+          "title": "' 이벤트를 잘 해소한 시장, 상승N파동의 반등일 이어지갈 바라며, 외국인의 매수세를 기대합니다' # 미국시장 장초반 50조규모…",
+          "urls": [
+            "https://t.me/stockgrandmaster",
+            "https://t.me/stockgrandmaster/12594"
+          ],
+          "last_seen": "2026-12-09T23:26:50+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
       "learned_24h": false
     }
   ]
