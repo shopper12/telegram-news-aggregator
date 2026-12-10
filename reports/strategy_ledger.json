@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T14:01:30+09:00",
+  "updated_at": "2026-12-10T19:30:58+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -26459,9 +26459,15 @@
           "evaluated_at": "2026-12-10T09:20:42+09:00",
           "price": 150.53,
           "return_pct": 2.7298
+        },
+        "24h": {
+          "evaluated_at": "2026-12-10T19:30:58+09:00",
+          "price": 148.0,
+          "return_pct": 1.0032
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-10T19:30:58+09:00"
     },
     {
       "id": "196a806cf334266d",
@@ -26519,9 +26525,15 @@
           "evaluated_at": "2026-12-10T09:20:42+09:00",
           "price": 656.7063,
           "return_pct": 1.0737
+        },
+        "24h": {
+          "evaluated_at": "2026-12-10T19:30:58+09:00",
+          "price": 647.5743,
+          "return_pct": -0.3318
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-10T19:30:58+09:00"
     },
     {
       "id": "efca472acf71bb01",
@@ -26580,9 +26592,15 @@
           "evaluated_at": "2026-12-10T09:20:42+09:00",
           "price": 349.2731,
           "return_pct": 1.3532
+        },
+        "24h": {
+          "evaluated_at": "2026-12-10T19:30:58+09:00",
+          "price": 345.3829,
+          "return_pct": 0.2243
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-10T19:30:58+09:00"
     },
     {
       "id": "0f757312f89975bd",
@@ -26635,7 +26653,13 @@
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
       "status": "open",
-      "evaluations": {},
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2026-12-10T19:30:58+09:00",
+          "price": 148.0,
+          "return_pct": -1.8958
+        }
+      },
       "learned_24h": false
     },
     {
@@ -26689,7 +26713,13 @@
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
       "status": "open",
-      "evaluations": {},
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2026-12-10T19:30:58+09:00",
+          "price": 647.5743,
+          "return_pct": -0.9356
+        }
+      },
       "learned_24h": false
     },
     {
@@ -26740,6 +26770,176 @@
         }
       ],
       "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2026-12-10T19:30:58+09:00",
+          "price": 345.3829,
+          "return_pct": -2.0774
+        }
+      },
+      "learned_24h": false
+    },
+    {
+      "id": "f94dd4c90cb03b39",
+      "created_at": "2026-12-10T19:30:58+09:00",
+      "slot": "morning",
+      "ticker": "GLD",
+      "asset": "금",
+      "direction": "LONG",
+      "entry_price": 345.3829,
+      "entry_zone": [
+        343.655985,
+        347.109814
+      ],
+      "stop_price": 334.73724,
+      "target_price": 366.67422,
+      "score": 7.926,
+      "components": {
+        "momentum": 0.8405684100005559,
+        "regime": 0.2,
+        "news": 3.5286965498090272,
+        "defensive": 1.7
+      },
+      "component_text": "momentum +0.84, regime +0.20, news +3.53, defensive +1.70",
+      "weights": {
+        "momentum": 1.1127,
+        "regime": 0.7486,
+        "news": 1.5,
+        "defensive": 0.9107
+      },
+      "reason": "글로벌 레짐 +0.20, 모멘텀 +0.84, 뉴스 +3.53 / 연결 뉴스: 삼성전자, 휴머노이드 2030년에 3천대 투입…빈 부품 공급망 누가 채우나; 🔔 \"금리 공포에 실적주 팔지 마라\"…증권가, AI 밸류체인 중심 대응 📈 #삼성전자 #SK하이닉스 📝 #AI반도체 #반도체 매…",
+      "news_evidence": [
+        {
+          "title": "삼성전자, 휴머노이드 2030년에 3천대 투입…빈 부품 공급망 누가 채우나",
+          "urls": [
+            "http://seoulsos.com",
+            "https://junggi.co.kr/news/articleView.html?idxno=38843"
+          ],
+          "last_seen": "2026-12-10T06:44:35+00:00"
+        },
+        {
+          "title": "🔔 \"금리 공포에 실적주 팔지 마라\"…증권가, AI 밸류체인 중심 대응 📈 #삼성전자 #SK하이닉스 📝 #AI반도체 #반도체 매…",
+          "urls": [
+            "https://dreago.kr/n/e824c6",
+            "https://t.me/dreago_news_ch/332930"
+          ],
+          "last_seen": "2026-12-10T08:55:19+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "6f8fe1f7f9d5642f",
+      "created_at": "2026-12-10T19:30:58+09:00",
+      "slot": "morning",
+      "ticker": "EWY",
+      "asset": "한국 주식",
+      "direction": "LONG",
+      "entry_price": 148.0,
+      "entry_zone": [
+        147.26,
+        148.74
+      ],
+      "stop_price": 137.266398,
+      "target_price": 169.467205,
+      "score": 6.464,
+      "components": {
+        "momentum": 0.4168228247665716,
+        "regime": 0.0,
+        "news": 4.0,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +0.42, regime +0.00, news +4.00, defensive +0.00",
+      "weights": {
+        "momentum": 1.1127,
+        "regime": 0.7486,
+        "news": 1.5,
+        "defensive": 0.9107
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +0.42, 뉴스 +4.00 / 연결 뉴스: 삼성전자, 휴머노이드 2030년에 3천대 투입…빈 부품 공급망 누가 채우나; 제목 : 엔비디아·코어위브, AI 성장세 지속에 따른 주가 반등 기대 캐너코드 *연합인포맥스* 캐너코드 제뉴이티는 엔비디아",
+      "news_evidence": [
+        {
+          "title": "삼성전자, 휴머노이드 2030년에 3천대 투입…빈 부품 공급망 누가 채우나",
+          "urls": [
+            "http://seoulsos.com",
+            "https://junggi.co.kr/news/articleView.html?idxno=38843"
+          ],
+          "last_seen": "2026-12-10T06:44:35+00:00"
+        },
+        {
+          "title": "제목 : 엔비디아·코어위브, AI 성장세 지속에 따른 주가 반등 기대 캐너코드 *연합인포맥스* 캐너코드 제뉴이티는 엔비디아",
+          "urls": [
+            "https://t.me/kwusa/61917"
+          ],
+          "last_seen": "2026-12-10T06:18:14+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "59f5afe3ade4188e",
+      "created_at": "2026-12-10T19:30:58+09:00",
+      "slot": "morning",
+      "ticker": "QQQ",
+      "asset": "나스닥100",
+      "direction": "LONG",
+      "entry_price": 647.5743,
+      "entry_zone": [
+        644.336429,
+        650.812171
+      ],
+      "stop_price": 620.674718,
+      "target_price": 701.373465,
+      "score": 4.468,
+      "components": {
+        "momentum": -1.376856160967073,
+        "regime": 0.0,
+        "news": 4.0,
+        "defensive": 0.0
+      },
+      "component_text": "momentum -1.38, regime +0.00, news +4.00, defensive +0.00",
+      "weights": {
+        "momentum": 1.1127,
+        "regime": 0.7486,
+        "news": 1.5,
+        "defensive": 0.9107
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 -1.38, 뉴스 +4.00 / 연결 뉴스: ▶️광고. 제휴문의 https://yeouidonews.com/contact/ ▶️전문가를 위한 기업분석서비스 https://y…; 삼성전자, 휴머노이드 2030년에 3천대 투입…빈 부품 공급망 누가 채우나",
+      "news_evidence": [
+        {
+          "title": "▶️광고. 제휴문의 https://yeouidonews.com/contact/ ▶️전문가를 위한 기업분석서비스 https://y…",
+          "urls": [
+            "http://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355442",
+            "https://bbn.kiwoom.com/rfCR12520"
+          ],
+          "last_seen": "2026-12-10T06:44:35+00:00"
+        },
+        {
+          "title": "삼성전자, 휴머노이드 2030년에 3천대 투입…빈 부품 공급망 누가 채우나",
+          "urls": [
+            "http://seoulsos.com",
+            "https://junggi.co.kr/news/articleView.html?idxno=38843"
+          ],
+          "last_seen": "2026-12-10T06:44:35+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,

@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "updated_at": "2026-12-10T14:01:30+09:00",
+  "updated_at": "2026-12-10T19:30:58+09:00",
   "weights": {
-    "momentum": 1.1128,
-    "regime": 0.75,
+    "momentum": 1.1127,
+    "regime": 0.7486,
     "news": 1.5,
-    "defensive": 0.9118
+    "defensive": 0.9107
   },
   "stats": {
-    "evaluated_24h": 367,
-    "wins_24h": 133,
-    "losses_24h": 99,
+    "evaluated_24h": 370,
+    "wins_24h": 135,
+    "losses_24h": 100,
     "flat_24h": 135,
-    "average_return_24h_pct": 0.2,
-    "average_win_24h_pct": 1.802,
-    "average_loss_24h_pct": -1.6811,
-    "payoff_ratio_24h": 1.0719,
+    "average_return_24h_pct": 0.2008,
+    "average_win_24h_pct": 1.7844,
+    "average_loss_24h_pct": -1.6677,
+    "payoff_ratio_24h": 1.07,
     "max_drawdown_24h_pct": 26.4235,
     "weight_adjustment_active": true,
     "weight_min_samples": 200,
@@ -23,9 +23,9 @@
   },
   "asset_stats": {
     "QQQ": {
-      "evaluated": 60,
+      "evaluated": 61,
       "wins": 23,
-      "average_return_pct": 0.2258
+      "average_return_pct": 0.2167
     },
     "SOXX": {
       "evaluated": 75,
@@ -33,14 +33,14 @@
       "average_return_pct": 0.0427
     },
     "GLD": {
-      "evaluated": 56,
-      "wins": 21,
-      "average_return_pct": 0.2151
+      "evaluated": 57,
+      "wins": 22,
+      "average_return_pct": 0.2153
     },
     "EWY": {
-      "evaluated": 91,
-      "wins": 33,
-      "average_return_pct": 0.241
+      "evaluated": 92,
+      "wins": 34,
+      "average_return_pct": 0.2493
     },
     "USO": {
       "evaluated": 43,
@@ -64,11 +64,15 @@
     }
   },
   "last_run": {
-    "timestamp": "2026-12-10T14:01:30+09:00",
-    "kind": "regular",
-    "slot": null,
+    "timestamp": "2026-12-10T19:30:58+09:00",
+    "kind": "strategy_morning",
+    "slot": "morning",
     "regime": "mixed",
-    "regime_score": 0.298,
-    "recommendation_ids": []
+    "regime_score": -0.511,
+    "recommendation_ids": [
+      "f94dd4c90cb03b39",
+      "6f8fe1f7f9d5642f",
+      "59f5afe3ade4188e"
+    ]
   }
 }
