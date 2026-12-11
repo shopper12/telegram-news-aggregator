@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T16:05:04+09:00",
+  "updated_at": "2026-12-11T20:43:44+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -26869,9 +26869,15 @@
           "evaluated_at": "2026-12-11T15:20:28+09:00",
           "price": 338.14,
           "return_pct": -2.0971
+        },
+        "24h": {
+          "evaluated_at": "2026-12-11T20:43:44+09:00",
+          "price": 342.0031,
+          "return_pct": -0.9786
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-11T20:43:44+09:00"
     },
     {
       "id": "6f8fe1f7f9d5642f",
@@ -26929,9 +26935,15 @@
           "evaluated_at": "2026-12-11T15:20:28+09:00",
           "price": 142.93,
           "return_pct": -3.4257
+        },
+        "24h": {
+          "evaluated_at": "2026-12-11T20:43:44+09:00",
+          "price": 142.49,
+          "return_pct": -3.723
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-11T20:43:44+09:00"
     },
     {
       "id": "59f5afe3ade4188e",
@@ -26990,9 +27002,15 @@
           "evaluated_at": "2026-12-11T15:20:28+09:00",
           "price": 632.6,
           "return_pct": -2.3124
+        },
+        "24h": {
+          "evaluated_at": "2026-12-11T20:43:44+09:00",
+          "price": 635.49,
+          "return_pct": -1.8661
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-11T20:43:44+09:00"
     },
     {
       "id": "9845f8a2962443b4",
@@ -27042,6 +27060,108 @@
         }
       ],
       "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "6342198e005075aa",
+      "created_at": "2026-12-11T20:43:44+09:00",
+      "slot": "morning",
+      "ticker": "TLT",
+      "asset": "미국 장기국채",
+      "direction": "LONG",
+      "entry_price": 81.51,
+      "entry_zone": [
+        81.10245,
+        81.91755
+      ],
+      "stop_price": 79.8798,
+      "target_price": 84.7704,
+      "score": 2.518,
+      "components": {
+        "momentum": 0.8088323535443103,
+        "regime": 2.0,
+        "news": 0.08425977441064816,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +0.81, regime +2.00, news +0.08, defensive +0.00",
+      "weights": {
+        "momentum": 1.1123,
+        "regime": 0.7458,
+        "news": 1.5,
+        "defensive": 0.9081
+      },
+      "reason": "글로벌 레짐 +2.00, 모멘텀 +0.81, 뉴스 +0.08 / 연결 뉴스: 🔔 “5% 이자받았는데 손해났어요”…환차손에 탈탈 털린 서학채권개미 아우성 📝 #환율 #미국채권 #금리 원화 강세로 달러 자산의…",
+      "news_evidence": [
+        {
+          "title": "🔔 “5% 이자받았는데 손해났어요”…환차손에 탈탈 털린 서학채권개미 아우성 📝 #환율 #미국채권 #금리 원화 강세로 달러 자산의…",
+          "urls": [
+            "https://dreago.kr/n/1482e2",
+            "https://t.me/dreago_news_ch/332955"
+          ],
+          "last_seen": "2026-12-11T02:10:25+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "fce8e3358c0dec1a",
+      "created_at": "2026-12-11T20:43:44+09:00",
+      "slot": "morning",
+      "ticker": "QQQ",
+      "asset": "나스닥100",
+      "direction": "LONG",
+      "entry_price": 635.49,
+      "entry_zone": [
+        632.31255,
+        638.66745
+      ],
+      "stop_price": 608.875727,
+      "target_price": 688.718545,
+      "score": 1.542,
+      "components": {
+        "momentum": -2.6671209785513565,
+        "regime": -2.0,
+        "news": 4.0,
+        "defensive": 0.0
+      },
+      "component_text": "momentum -2.67, regime -2.00, news +4.00, defensive +0.00",
+      "weights": {
+        "momentum": 1.1123,
+        "regime": 0.7458,
+        "news": 1.5,
+        "defensive": 0.9081
+      },
+      "reason": "글로벌 레짐 -2.00, 모멘텀 -2.67, 뉴스 +4.00 / 연결 뉴스: 현대모비스, 보스턴 다이내믹스에 로봇 액추에이터 공급 시작… https://www.irobotnews.com/news/artic…; ▶️광고. 제휴문의 https://yeouidonews.com/contact/ ▶️전문가를 위한 기업분석서비스 https://y…",
+      "news_evidence": [
+        {
+          "title": "현대모비스, 보스턴 다이내믹스에 로봇 액추에이터 공급 시작… https://www.irobotnews.com/news/artic…",
+          "urls": [
+            "http://seoulsos.com",
+            "https://bloter.net/news/articleView.html?idxno=681066"
+          ],
+          "last_seen": "2026-12-11T06:54:14+00:00"
+        },
+        {
+          "title": "▶️광고. 제휴문의 https://yeouidonews.com/contact/ ▶️전문가를 위한 기업분석서비스 https://y…",
+          "urls": [
+            "http://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355472",
+            "http://newsprime.co.kr/news/article.html?no=758766"
+          ],
+          "last_seen": "2026-12-11T06:53:33+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
