@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T15:20:28+09:00",
+  "updated_at": "2026-12-11T15:46:18+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -26992,6 +26992,61 @@
           "return_pct": -2.3124
         }
       },
+      "learned_24h": false
+    },
+    {
+      "id": "9845f8a2962443b4",
+      "created_at": "2026-12-11T15:46:18+09:00",
+      "slot": "evening",
+      "ticker": "TLT",
+      "asset": "미국 장기국채",
+      "direction": "LONG",
+      "entry_price": 81.55,
+      "entry_zone": [
+        81.14225,
+        81.95775
+      ],
+      "stop_price": 79.919,
+      "target_price": 84.812,
+      "score": 3.187,
+      "components": {
+        "momentum": 0.6950829366023937,
+        "regime": 2.0,
+        "news": 0.006400000000000003,
+        "defensive": 1.0
+      },
+      "component_text": "momentum +0.70, regime +2.00, news +0.01, defensive +1.00",
+      "weights": {
+        "momentum": 1.1125,
+        "regime": 0.7472,
+        "news": 1.5,
+        "defensive": 0.9095
+      },
+      "reason": "글로벌 레짐 +2.00, 모멘텀 +0.70, 뉴스 +0.01 / 연결 뉴스: >>미국 국채, 이미 변곡점을 넘어섰다 •연준은 12월 기준금리를 25bp 인상하고 2027년 추가 금리 인상 가능성을 시사했지…; 🔔 하반기 66억달러 담은 美채권개미… 금리인상 기류에 주춤 📝 #미국채권 #금리 연준의 추가 금리인상 전망은 금리 민감 자산에…",
+      "news_evidence": [
+        {
+          "title": ">>미국 국채, 이미 변곡점을 넘어섰다 •연준은 12월 기준금리를 25bp 인상하고 2027년 추가 금리 인상 가능성을 시사했지…",
+          "urls": [
+            "https://t.me/FastStockNewsUSA/25274",
+            "https://t.me/goldilbong/17575"
+          ],
+          "last_seen": "2026-12-10T08:29:32+00:00"
+        },
+        {
+          "title": "🔔 하반기 66억달러 담은 美채권개미… 금리인상 기류에 주춤 📝 #미국채권 #금리 연준의 추가 금리인상 전망은 금리 민감 자산에…",
+          "urls": [
+            "https://dreago.kr/n/fc7f30",
+            "https://t.me/dreago_news_ch/332935"
+          ],
+          "last_seen": "2026-12-10T09:50:34+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
       "learned_24h": false
     }
   ]
