@@ -1,7 +1,335 @@
 {
   "version": 2,
-  "updated_at": "2026-12-11T15:46:18+09:00",
+  "updated_at": "2026-12-11T16:05:04+09:00",
   "events": [
+    {
+      "signature": "47c159f28f1db83298ced3f63bd427155860a46e",
+      "title": "🔔 또 덮친 '검은 금요일'…코스피 5%대 급락해 5064 마감 【 겁나빠른 #드리고봇 뉴스 】 https://dreago.kr…",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [],
+      "source_urls": [
+        "https://dreago.kr/n/7bf3a1",
+        "https://t.me/dreago_news_ch/332970"
+      ],
+      "materiality": 2,
+      "sentiment": -2,
+      "first_seen": "2026-12-11T07:00:38+00:00",
+      "last_seen": "2026-12-11T07:00:38+00:00",
+      "count": 1
+    },
+    {
+      "signature": "81d8e0523525d01c5c4be1ac8214ae8e05e60062",
+      "title": "12월 11일 시장 특징주 총정리 http://spot.thinkpool.com/rd/20261211/1004466",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [],
+      "source_urls": [
+        "http://spot.thinkpool.com/rd/20261211/1004466",
+        "https://t.me/rassiro_channel/314401"
+      ],
+      "materiality": 2,
+      "sentiment": 0,
+      "first_seen": "2026-12-11T07:00:32+00:00",
+      "last_seen": "2026-12-11T07:00:32+00:00",
+      "count": 1
+    },
+    {
+      "signature": "1db6a828649208d0e2475424a3b1fa27afc1d3fd",
+      "title": "증권사 리포트 총정리, 영광와이케이엠씨, 현대모비스 높은 목표가 제시 http://spot.thinkpool.com/rd/202…",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "012330.KS"
+      ],
+      "source_urls": [
+        "http://spot.thinkpool.com/rd/20261211/1004464",
+        "https://t.me/rassiro_channel/314400"
+      ],
+      "materiality": 3,
+      "sentiment": 0,
+      "first_seen": "2026-12-11T07:00:21+00:00",
+      "last_seen": "2026-12-11T07:00:21+00:00",
+      "count": 1
+    },
+    {
+      "signature": "170214891f1811dcda342d4facde4d0e024b2746",
+      "title": "와이지-원 송호근 회장, 지분 8% 증여…최대주주 변경 2026.12.11",
+      "sectors": [
+        "AI인프라",
+        "거시/정책"
+      ],
+      "keywords": [
+        "ai",
+        "정책",
+        "한은"
+      ],
+      "tickers": [
+        "YI"
+      ],
+      "source_urls": [
+        "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000422",
+        "https://t.me/aicorporateanalysisdeepdive/14587"
+      ],
+      "materiality": 17,
+      "sentiment": 1,
+      "first_seen": "2026-12-11T06:59:11+00:00",
+      "last_seen": "2026-12-11T06:59:11+00:00",
+      "count": 1
+    },
+    {
+      "signature": "e927fa5b7e317a1df1e828721cbd779b64c5d443",
+      "title": "✔️ #BTC 1D 차트 체크포인트 🔴12월 초 급락 후 매도세를 소화하고 반등했으나,단기 고점과 저점 사이에 갇힌 채 제한적인…",
+      "sectors": [
+        "bitcoin"
+      ],
+      "keywords": [
+        "btc"
+      ],
+      "tickers": [
+        "BTC",
+        "RE",
+        "REI",
+        "SIGN"
+      ],
+      "source_urls": [
+        "https://t.me/Goboclub/24198"
+      ],
+      "materiality": 8,
+      "sentiment": 1,
+      "first_seen": "2026-12-11T06:58:03+00:00",
+      "last_seen": "2026-12-11T06:58:03+00:00",
+      "count": 1
+    },
+    {
+      "signature": "7eff408279259820b0fe7ce291b7fc3b6fb376fd",
+      "title": "🔔 증시 급락에도 선방한 카카오…시장 관심은 인적분할로 📈 #카카오 📝 #인공지능 #플랫폼 자사주 매입·소각 조기 이행과 사법 …",
+      "sectors": [
+        "AI인프라"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "tickers": [
+        "035720.KS"
+      ],
+      "source_urls": [
+        "https://dreago.kr/n/583901",
+        "https://t.me/dreago_news_ch/332969"
+      ],
+      "materiality": 5,
+      "sentiment": 0,
+      "first_seen": "2026-12-11T06:56:10+00:00",
+      "last_seen": "2026-12-11T06:56:10+00:00",
+      "count": 1
+    },
+    {
+      "signature": "c3712ee9338b3c5a2bc2afb9b7add5f6e57f3bbc",
+      "title": "SpaceX, 애리조나 코치스카운티 약 500억달러 슈퍼컴퓨터 캠퍼스 승인 확보 스페이스X, 10일 애리조나 코치스카운티가 약 500억달러 규모 슈퍼컴퓨팅 캠퍼스 계획을 승인했다고 발표 서명 2,400건의 허가 거부",
+      "sectors": [
+        "AI인프라",
+        "바이오",
+        "반도체"
+      ],
+      "keywords": [
+        "ai",
+        "반도체",
+        "허가"
+      ],
+      "tickers": [
+        "ITT",
+        "TISI"
+      ],
+      "source_urls": [
+        "https://buly.kr/Ezm1HoW",
+        "https://t.me/sharpha/59800",
+        "https://t.me/skitteam"
+      ],
+      "materiality": 14,
+      "sentiment": 2,
+      "first_seen": "2026-12-11T06:54:56+00:00",
+      "last_seen": "2026-12-11T06:54:56+00:00",
+      "count": 1
+    },
+    {
+      "signature": "2b4d02f362df0a8d8d21c092ef2f5fa0462060f5",
+      "title": "현대모비스, 보스턴 다이내믹스에 로봇 액추에이터 공급 시작… https://www.irobotnews.com/news/artic…",
+      "sectors": [
+        "2차전지",
+        "AI인프라",
+        "로봇",
+        "미국빅테크",
+        "반도체",
+        "방산/항공"
+      ],
+      "keywords": [
+        "ai",
+        "sk하이닉스",
+        "데이터센터",
+        "로봇",
+        "리튬",
+        "메타",
+        "반도체",
+        "방산",
+        "액추에이터",
+        "원전"
+      ],
+      "tickers": [
+        "000660.KS",
+        "005930.KS",
+        "012330.KS",
+        "035420.KS",
+        "042700.KS",
+        "FFIV",
+        "NNBR",
+        "NWS"
+      ],
+      "source_urls": [
+        "http://seoulsos.com",
+        "https://bloter.net/news/articleView.html?idxno=681066",
+        "https://chosun.com/economy/tech_it/2026/12/11/TIHUFCEZAJBF5LT7TCRRUKWK4M",
+        "https://dailysecu.com/news/articleView.html?idxno=210178",
+        "https://digitaltoday.co.kr/news/articleView.html?idxno=722136"
+      ],
+      "materiality": 37,
+      "sentiment": 1,
+      "first_seen": "2026-12-11T06:53:33+00:00",
+      "last_seen": "2026-12-11T06:54:14+00:00",
+      "count": 2
+    },
+    {
+      "signature": "f5ea5cfcbbff0ea3eed2b902c247448b675465f5",
+      "title": "▶️광고. 제휴문의 https://yeouidonews.com/contact/ ▶️전문가를 위한 기업분석서비스 https://y…",
+      "sectors": [
+        "2차전지",
+        "AI인프라",
+        "거시/정책",
+        "로봇",
+        "미국빅테크",
+        "바이오"
+      ],
+      "keywords": [
+        "ai",
+        "cda",
+        "cpi",
+        "fda",
+        "규제",
+        "데이터센터",
+        "로봇",
+        "반도체",
+        "배터리",
+        "서버"
+      ],
+      "tickers": [
+        "035420.KS",
+        "ATI",
+        "KB",
+        "NH",
+        "NNBR",
+        "NWS",
+        "NWSA",
+        "TSLA"
+      ],
+      "source_urls": [
+        "http://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355472",
+        "http://newsprime.co.kr/news/article.html?no=758766",
+        "http://newsprime.co.kr/news/article.html?no=758768",
+        "http://newsprime.co.kr/news/article.html?no=758774",
+        "https://4th.kr/news/articleView.html?idxno=2123963"
+      ],
+      "materiality": 48,
+      "sentiment": 0,
+      "first_seen": "2026-12-11T06:53:33+00:00",
+      "last_seen": "2026-12-11T06:53:33+00:00",
+      "count": 1
+    },
+    {
+      "signature": "9d88fd36e4b685c3bf534ec667c508a02ef3e801",
+      "title": "공유는 맘껏~자유롭게~~ 링크도 지인분들께 같이 공유해주시면 감사❤️ ✅링크: t.me/faststocknews",
+      "sectors": [
+        "AI인프라",
+        "로봇"
+      ],
+      "keywords": [
+        "ai",
+        "로봇"
+      ],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/c/1208429502/129190",
+        "https://t.me/c/1208429502/129348"
+      ],
+      "materiality": 6,
+      "sentiment": 2,
+      "first_seen": "2026-12-09T06:55:08+00:00",
+      "last_seen": "2026-12-11T06:53:32+00:00",
+      "count": 2
+    },
+    {
+      "signature": "a9891b97715601ecdb10ff128b5c4b7a59f7ca6b",
+      "title": "[12.11] 증시 마감시황 및 오늘의 특징주 [이미지OCR] 2026년 12월 11일 하이불스 마감시황 요약: 코스피와 코스닥 시장이 큰 폭으로 하락한 가운데 로봇, AI소프트웨어, 자동차부품 등 섹터별 등락 종목",
+      "sectors": [
+        "AI인프라",
+        "로봇"
+      ],
+      "keywords": [
+        "ai",
+        "로봇"
+      ],
+      "tickers": [
+        "035420.KS"
+      ],
+      "source_urls": [
+        "https://hibulls.com?p=90798",
+        "https://naver.me/5UVuqv0C",
+        "https://t.me/hibulls/10889"
+      ],
+      "materiality": 7,
+      "sentiment": -1,
+      "first_seen": "2026-12-11T06:53:06+00:00",
+      "last_seen": "2026-12-11T06:53:06+00:00",
+      "count": 1
+    },
+    {
+      "signature": "91ee6585737527f87eb8c1ba63b8f9691cf841c7",
+      "title": "YMTC 낸드 증설 추진 • 그리고 내년 1분기 상장 목표 ======================== China’s YMTC …",
+      "sectors": [
+        "반도체"
+      ],
+      "keywords": [
+        "semiconductor",
+        "낸드"
+      ],
+      "tickers": [
+        "NNBR"
+      ],
+      "source_urls": [
+        "https://t.me/sharpha/59796",
+        "https://x.com/SemiconductorsX/status/2131036346932420634?s=20",
+        "https://t.me/sharpha/59798"
+      ],
+      "materiality": 13,
+      "sentiment": 0,
+      "first_seen": "2026-12-11T06:20:53+00:00",
+      "last_seen": "2026-12-11T06:52:35+00:00",
+      "count": 2
+    },
+    {
+      "signature": "6f246c4e5fe0d90117c0bfd9db2bd87375856cbf",
+      "title": "🔔 아무나 다 신더니 결국…“너무 잘 팔려 독 됐다” 버켄스탁 주가 하루 새 23% ‘뚝’ 【 겁나빠른 #드리고봇 뉴스 】 ht…",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [],
+      "source_urls": [
+        "https://dreago.kr/n/40963a",
+        "https://t.me/dreago_news_ch/332968"
+      ],
+      "materiality": 2,
+      "sentiment": 0,
+      "first_seen": "2026-12-11T06:46:24+00:00",
+      "last_seen": "2026-12-11T06:46:24+00:00",
+      "count": 1
+    },
     {
       "signature": "227d63d6b8c4817d2f9d4037ce9d64d4c2df275b",
       "title": "🔔 11월 한국 주식·채권서 외국인 자금 20조원 빠져…올 들어 주식서만 237조원 순유출, 역대 최대 📝 #국내증시 #외국인수…",
@@ -22,7 +350,7 @@
       "sentiment": -1,
       "first_seen": "2026-12-11T06:40:29+00:00",
       "last_seen": "2026-12-11T06:40:29+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "a05e9e010d18d37781e74e213a91d7f3bb9a040e",
@@ -41,6 +369,24 @@
       "count": 1
     },
     {
+      "signature": "3dc745e74215c044ba03899c097523e6884c3924",
+      "title": "태성 수주공시",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "PCB"
+      ],
+      "source_urls": [
+        "http://spot.thinkpool.com/rd/20261211/1004452",
+        "https://t.me/rassiro_channel/314396"
+      ],
+      "materiality": 16,
+      "sentiment": 3,
+      "first_seen": "2026-12-11T06:40:05+00:00",
+      "last_seen": "2026-12-11T06:40:05+00:00",
+      "count": 1
+    },
+    {
       "signature": "0671d86b865b827e1e1f57e0260cf3cb011c29a1",
       "title": "코스피 5,064.32P",
       "sectors": [],
@@ -54,7 +400,7 @@
       "sentiment": -1,
       "first_seen": "2026-12-11T06:34:16+00:00",
       "last_seen": "2026-12-11T06:34:16+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "5042a61da18441ae2f70d0ccfb485d72c3a4325b",
@@ -70,7 +416,7 @@
       "sentiment": -1,
       "first_seen": "2026-12-11T06:33:46+00:00",
       "last_seen": "2026-12-11T06:33:46+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "78e4769f3765e21087034269dc1266a144e2bb5c",
@@ -88,7 +434,7 @@
       "sentiment": 1,
       "first_seen": "2026-12-11T06:30:03+00:00",
       "last_seen": "2026-12-11T06:30:03+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "34db46312b02bc6666136f607a02469b604cec0e",
@@ -109,30 +455,7 @@
       "sentiment": -1,
       "first_seen": "2026-12-11T06:21:53+00:00",
       "last_seen": "2026-12-11T06:21:53+00:00",
-      "count": 1
-    },
-    {
-      "signature": "91ee6585737527f87eb8c1ba63b8f9691cf841c7",
-      "title": "YMTC 낸드 증설 추진 • 그리고 내년 1분기 상장 목표 ======================== China’s YMTC …",
-      "sectors": [
-        "반도체"
-      ],
-      "keywords": [
-        "semiconductor",
-        "낸드"
-      ],
-      "tickers": [
-        "NNBR"
-      ],
-      "source_urls": [
-        "https://t.me/sharpha/59796",
-        "https://x.com/SemiconductorsX/status/2131036346932420634?s=20"
-      ],
-      "materiality": 11,
-      "sentiment": 0,
-      "first_seen": "2026-12-11T06:20:53+00:00",
-      "last_seen": "2026-12-11T06:20:53+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "c1a5e7c92b34bbc8c863fc70f413309b43b922b5",
@@ -159,7 +482,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-11T06:20:22+00:00",
       "last_seen": "2026-12-11T06:20:22+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "30bed39140e50517572238e76016228fc0846511",
@@ -182,7 +505,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-11T06:10:03+00:00",
       "last_seen": "2026-12-11T06:10:03+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "c65f37b2cb1ae26c89e9b4f26e2ca9e9cde4ae5b",
@@ -201,7 +524,7 @@
       "sentiment": -1,
       "first_seen": "2026-11-20T01:10:17+00:00",
       "last_seen": "2026-12-11T06:05:17+00:00",
-      "count": 179
+      "count": 185
     },
     {
       "signature": "6c48135832e62a20ccfac4cd9b6f592145021e06",
@@ -217,7 +540,7 @@
       "sentiment": 3,
       "first_seen": "2026-12-11T06:05:13+00:00",
       "last_seen": "2026-12-11T06:05:13+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "be75906fc54127c617b5ade9b90b3461845307dc",
@@ -238,7 +561,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-11T06:04:26+00:00",
       "last_seen": "2026-12-11T06:04:26+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "6ae9cba3a2827fc82e129cf71bd828e8fd0a8f3f",
@@ -7822,27 +8145,6 @@
       "count": 1
     },
     {
-      "signature": "9d88fd36e4b685c3bf534ec667c508a02ef3e801",
-      "title": "공유는 맘껏~자유롭게~~ 링크도 지인분들께 같이 공유해주시면 감사❤️ ✅링크: t.me/faststocknews",
-      "sectors": [
-        "AI인프라",
-        "로봇"
-      ],
-      "keywords": [
-        "ai",
-        "로봇"
-      ],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/c/1208429502/129190"
-      ],
-      "materiality": 6,
-      "sentiment": 1,
-      "first_seen": "2026-12-09T06:55:08+00:00",
-      "last_seen": "2026-12-09T06:55:08+00:00",
-      "count": 1
-    },
-    {
       "signature": "a0e35f54e1051932aa9ecd5c723704b1d4b847f5",
       "title": "속보: 제이미 다이먼 JP모건 CEO와 데이비드 솔로몬 골드만삭스 CEO가 수요일 열리는 백악관 AI·핵심 인프라 보안 라운드테…",
       "sectors": [
@@ -10356,265 +10658,6 @@
       "sentiment": 0,
       "first_seen": "2026-12-09T02:28:30+00:00",
       "last_seen": "2026-12-09T02:28:30+00:00",
-      "count": 2
-    },
-    {
-      "signature": "a3d2802256bddf3b302e21119bac20692b07c070",
-      "title": "🔔 산타랠리 기대 커지는데, 곳곳에 암초…코스피, 연말 반등 이어갈까 📝 #국내증시 #반도체 #AI 연말 증시 전망을 다룬 기사…",
-      "sectors": [
-        "AI인프라",
-        "거시/정책",
-        "반도체"
-      ],
-      "keywords": [
-        "ai",
-        "금리",
-        "반도체",
-        "정책"
-      ],
-      "tickers": [],
-      "source_urls": [
-        "https://dreago.kr/n/60fd7e",
-        "https://t.me/dreago_news_ch/332853"
-      ],
-      "materiality": 16,
-      "sentiment": 1,
-      "first_seen": "2026-12-09T02:25:53+00:00",
-      "last_seen": "2026-12-09T02:25:53+00:00",
-      "count": 2
-    },
-    {
-      "signature": "311d6f31a0d981f0eca8126732a6a2222b587760",
-      "title": "블룸버그에 따르면 SK하이닉스가 투자자들의 제안이 기대에 미치지 못하면서 중국 충칭 반도체 패키징 시설의 지분 매각 계획을 철회…",
-      "sectors": [
-        "반도체"
-      ],
-      "keywords": [
-        "sk하이닉스",
-        "반도체"
-      ],
-      "tickers": [
-        "000660.KS"
-      ],
-      "source_urls": [
-        "https://t.me/insidertracking/71281"
-      ],
-      "materiality": 5,
-      "sentiment": 0,
-      "first_seen": "2026-12-09T02:19:50+00:00",
-      "last_seen": "2026-12-09T02:19:50+00:00",
-      "count": 2
-    },
-    {
-      "signature": "392f9e512fafc15507214535657dd697fa65a013",
-      "title": "✅ 다날, 스테이블코인·디지털 지갑에 '양자보안' 입힌다…정종문 연세대 교수 연구팀과 협력 https://www.newsprim…",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "NWS",
-        "NWSA"
-      ],
-      "source_urls": [
-        "https://newsprime.co.kr/news/article?no=758402",
-        "https://t.me/c/1208429502/129169"
-      ],
-      "materiality": 4,
-      "sentiment": 1,
-      "first_seen": "2026-12-09T02:19:33+00:00",
-      "last_seen": "2026-12-09T02:19:33+00:00",
-      "count": 2
-    },
-    {
-      "signature": "26586d6c319b9efeebeca52f92b28a7c608878db",
-      "title": "✅ 중국 이어 필리핀 단체관광객도 무비자 추진…李 \"불법체류 가능성 없으면 쉽게 많이 오도록\" https://www.imaeil…",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "https://imaeil.com/page/view/2026120910235122003",
-        "https://t.me/c/1208429502/129168"
-      ],
-      "materiality": 2,
-      "sentiment": 1,
-      "first_seen": "2026-12-09T02:17:33+00:00",
-      "last_seen": "2026-12-09T02:17:33+00:00",
-      "count": 2
-    },
-    {
-      "signature": "bbf5160063f3e34043f8724d561c32f27eac06b6",
-      "title": "저는 바이오에선 <#올릭스>를 지속 탑픽으로 꼽아오고 있는데, 해프닝으로 인한 지난 이틀간의 장중 무빙에서 보듯 국장에서 장투란…",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/cyber_rangers/19154"
-      ],
-      "materiality": 2,
-      "sentiment": 0,
-      "first_seen": "2026-12-09T02:15:17+00:00",
-      "last_seen": "2026-12-09T02:15:17+00:00",
-      "count": 2
-    },
-    {
-      "signature": "94ba70bfa252db494086c3b3e259b1cd7254c0d4",
-      "title": "미국 증시 내부의 약세 지속 기간이 금융위기 당시 수준에 근접. 신저가 종목 수가 신고가 종목 수를 상회하는 현상이 69거래일 …",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/FastStockNewsUSA/25223"
-      ],
-      "materiality": 2,
-      "sentiment": 1,
-      "first_seen": "2026-12-09T02:12:33+00:00",
-      "last_seen": "2026-12-09T02:12:33+00:00",
-      "count": 2
-    },
-    {
-      "signature": "9f143f0d58b1c8f45d3ff0cf437796a1371dbfe0",
-      "title": "✅ 대신정보통신, 370억 규모 계약 수주 https://n.news.naver.com/mnews/article/003/0014…",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "035420.KS",
-        "NNBR",
-        "NWS",
-        "NWSA"
-      ],
-      "source_urls": [
-        "https://n.news.naver.com/mnews/article/003/0014372064",
-        "https://t.me/c/1208429502/129167"
-      ],
-      "materiality": 13,
-      "sentiment": 3,
-      "first_seen": "2026-12-09T02:12:25+00:00",
-      "last_seen": "2026-12-09T02:12:25+00:00",
-      "count": 2
-    },
-    {
-      "signature": "36d632061c512d382855d327b2ac7af6f213df49",
-      "title": "✔️ BTC 1H 차트 체크포인트 🔴FOMC를 앞두고 강한 반등보다는 횡보 흐름을 이어가며 에너지를 응축하는 모습입니다. 🔴48…",
-      "sectors": [
-        "bitcoin"
-      ],
-      "keywords": [
-        "btc"
-      ],
-      "tickers": [
-        "BTC",
-        "REI",
-        "SIGN"
-      ],
-      "source_urls": [
-        "https://t.me/Goboclub/24187"
-      ],
-      "materiality": 7,
-      "sentiment": 3,
-      "first_seen": "2026-12-09T02:08:16+00:00",
-      "last_seen": "2026-12-09T02:08:16+00:00",
-      "count": 2
-    },
-    {
-      "signature": "76c7e9e46c1e50ac11a795760f5d0ed11b1ee983",
-      "title": "김 팀장은 \"언제 딜이 나와도 이상하지 않을 만큼 해당 기업은 당사에 대해 충분한 정보를 가지고 있고, 많은 부분을 연구해왔다\"…",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/Yeouido_Lab/39283"
-      ],
-      "materiality": 2,
-      "sentiment": 0,
-      "first_seen": "2026-12-09T02:07:46+00:00",
-      "last_seen": "2026-12-09T02:07:46+00:00",
-      "count": 2
-    },
-    {
-      "signature": "5ab1ef169f538445a149337501a12db1e6c114e3",
-      "title": "마켓레이더",
-      "sectors": [
-        "AI인프라",
-        "거시/정책",
-        "로봇",
-        "미국빅테크",
-        "반도체"
-      ],
-      "keywords": [
-        "ai",
-        "amzn",
-        "avgo",
-        "broadcom",
-        "fed",
-        "fomc",
-        "msft",
-        "mu",
-        "nvda",
-        "금리"
-      ],
-      "tickers": [
-        "000660.KS",
-        "005380.KS",
-        "005930.KS",
-        "AVGO"
-      ],
-      "source_urls": [
-        "https://t.me/chel3337/36749"
-      ],
-      "materiality": 31,
-      "sentiment": 2,
-      "first_seen": "2026-12-09T02:06:47+00:00",
-      "last_seen": "2026-12-09T02:06:47+00:00",
-      "count": 2
-    },
-    {
-      "signature": "ad1974f106d8fe2976bba847bb104c003cf48a61",
-      "title": "미래컴퍼니, 삼성전자와 64억원 반도체 제조장비 공급계약 https://m.stock.naver.com/investment/ne…",
-      "sectors": [
-        "반도체"
-      ],
-      "keywords": [
-        "반도체",
-        "삼성전자"
-      ],
-      "tickers": [
-        "005930.KS",
-        "035420.KS",
-        "NWS",
-        "NWSA"
-      ],
-      "source_urls": [
-        "https://m.stock.naver.com/investment/news/flashnews/003/0014371973",
-        "https://t.me/moneythemestock/67440"
-      ],
-      "materiality": 21,
-      "sentiment": 2,
-      "first_seen": "2026-12-09T02:05:48+00:00",
-      "last_seen": "2026-12-09T02:05:48+00:00",
-      "count": 2
-    },
-    {
-      "signature": "c3755a00c83084138c9922beaa5902e80c482ce5",
-      "title": "✅ 엔비디아 투자자, \"젠슨 황 왜 복귀시켰나?\" 이사회 제소 https://n.news.naver.com/mnews/artic…",
-      "sectors": [
-        "미국빅테크"
-      ],
-      "keywords": [
-        "엔비디아"
-      ],
-      "tickers": [
-        "035420.KS",
-        "NNBR",
-        "NWS",
-        "NWSA"
-      ],
-      "source_urls": [
-        "https://n.news.naver.com/mnews/article/055/0001409194",
-        "https://t.me/FastStockNewsUSA/25222"
-      ],
-      "materiality": 8,
-      "sentiment": 1,
-      "first_seen": "2026-12-09T02:04:43+00:00",
-      "last_seen": "2026-12-09T02:04:43+00:00",
       "count": 2
     }
   ]

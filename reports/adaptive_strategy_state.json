@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-11T15:46:18+09:00",
+  "updated_at": "2026-12-11T16:05:04+09:00",
   "weights": {
     "momentum": 1.1125,
     "regime": 0.7472,
@@ -64,13 +64,11 @@
     }
   },
   "last_run": {
-    "timestamp": "2026-12-11T15:46:18+09:00",
-    "kind": "strategy_evening",
-    "slot": "evening",
+    "timestamp": "2026-12-11T16:05:04+09:00",
+    "kind": "regular",
+    "slot": null,
     "regime": "risk_off",
     "regime_score": -1.621,
-    "recommendation_ids": [
-      "9845f8a2962443b4"
-    ]
+    "recommendation_ids": []
   }
 }
