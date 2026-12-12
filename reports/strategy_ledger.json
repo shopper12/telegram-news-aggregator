@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T16:01:44+09:00",
+  "updated_at": "2026-12-12T20:53:03+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -27168,9 +27168,15 @@
           "evaluated_at": "2026-12-12T15:17:35+09:00",
           "price": 81.78,
           "return_pct": 0.3312
+        },
+        "24h": {
+          "evaluated_at": "2026-12-12T20:53:03+09:00",
+          "price": 81.78,
+          "return_pct": 0.3312
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-12T20:53:03+09:00"
     },
     {
       "id": "fce8e3358c0dec1a",
@@ -27229,9 +27235,15 @@
           "evaluated_at": "2026-12-12T15:17:35+09:00",
           "price": 640.57,
           "return_pct": 0.7994
+        },
+        "24h": {
+          "evaluated_at": "2026-12-12T20:53:03+09:00",
+          "price": 640.57,
+          "return_pct": 0.7994
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-12T20:53:03+09:00"
     },
     {
       "id": "f05b936bac749227",
@@ -27263,6 +27275,168 @@
       },
       "reason": "글로벌 레짐 +0.20, 모멘텀 +0.70, 뉴스 +0.00",
       "news_evidence": [],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "79f9c4fe908629b4",
+      "created_at": "2026-12-12T20:53:03+09:00",
+      "slot": "morning",
+      "ticker": "QQQ",
+      "asset": "나스닥100",
+      "direction": "LONG",
+      "entry_price": 640.57,
+      "entry_zone": [
+        637.36715,
+        643.77285
+      ],
+      "stop_price": 613.472726,
+      "target_price": 694.764549,
+      "score": 1.86,
+      "components": {
+        "momentum": -0.9470566722580545,
+        "regime": 0.0,
+        "news": 1.9418143394058567,
+        "defensive": 0.0
+      },
+      "component_text": "momentum -0.95, regime +0.00, news +1.94, defensive +0.00",
+      "weights": {
+        "momentum": 1.112,
+        "regime": 0.7434,
+        "news": 1.5,
+        "defensive": 0.9057
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 -0.95, 뉴스 +1.94 / 연결 뉴스: 🌎 글로벌 뉴스 브리핑; 미국 기업 섹터별 소식 정리",
+      "news_evidence": [
+        {
+          "title": "🌎 글로벌 뉴스 브리핑",
+          "urls": [
+            "https://t.me/insidertracking/71522",
+            "https://t.me/insidertracking/71585"
+          ],
+          "last_seen": "2026-12-12T10:31:55+00:00"
+        },
+        {
+          "title": "미국 기업 섹터별 소식 정리",
+          "urls": [
+            "https://t.me/insidertracking/71533"
+          ],
+          "last_seen": "2026-12-11T22:40:28+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "e850baf4676fcb63",
+      "created_at": "2026-12-12T20:53:03+09:00",
+      "slot": "morning",
+      "ticker": "SOXX",
+      "asset": "미국 반도체",
+      "direction": "LONG",
+      "entry_price": 133.75,
+      "entry_zone": [
+        133.08125,
+        134.41875
+      ],
+      "stop_price": 123.05,
+      "target_price": 155.15,
+      "score": 1.841,
+      "components": {
+        "momentum": -1.3189314283010751,
+        "regime": 0.0,
+        "news": 2.2048919581744215,
+        "defensive": 0.0
+      },
+      "component_text": "momentum -1.32, regime +0.00, news +2.20, defensive +0.00",
+      "weights": {
+        "momentum": 1.112,
+        "regime": 0.7434,
+        "news": 1.5,
+        "defensive": 0.9057
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 -1.32, 뉴스 +2.20 / 연결 뉴스: 🌎 글로벌 뉴스 브리핑; 미국 기업 섹터별 소식 정리",
+      "news_evidence": [
+        {
+          "title": "🌎 글로벌 뉴스 브리핑",
+          "urls": [
+            "https://t.me/insidertracking/71522",
+            "https://t.me/insidertracking/71585"
+          ],
+          "last_seen": "2026-12-12T10:31:55+00:00"
+        },
+        {
+          "title": "미국 기업 섹터별 소식 정리",
+          "urls": [
+            "https://t.me/insidertracking/71533"
+          ],
+          "last_seen": "2026-12-11T22:40:28+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "a986017c7a7ec470",
+      "created_at": "2026-12-12T20:53:03+09:00",
+      "slot": "morning",
+      "ticker": "TLT",
+      "asset": "미국 장기국채",
+      "direction": "LONG",
+      "entry_price": 81.78,
+      "entry_zone": [
+        81.3711,
+        82.1889
+      ],
+      "stop_price": 80.1444,
+      "target_price": 85.0512,
+      "score": 1.806,
+      "components": {
+        "momentum": 0.7037498663155446,
+        "regime": 0.2,
+        "news": 0.160530378896875,
+        "defensive": 0.7
+      },
+      "component_text": "momentum +0.70, regime +0.20, news +0.16, defensive +0.70",
+      "weights": {
+        "momentum": 1.112,
+        "regime": 0.7434,
+        "news": 1.5,
+        "defensive": 0.9057
+      },
+      "reason": "글로벌 레짐 +0.20, 모멘텀 +0.70, 뉴스 +0.16 / 연결 뉴스: 📌 12/11 미 증시 — 유가·금리 하락에 AI 투자 우려 완화, 반도체 중심 반등 유가와 국채금리가 내리고 텍사스 데이터센터…; 🔔 “5% 이자 받는데 손실이 말 됩니까”…美국채 서학개미 비명지른 이유 📝 #원달러환율 #미국채권 #외환시장 원화 강세 전망은…",
+      "news_evidence": [
+        {
+          "title": "📌 12/11 미 증시 — 유가·금리 하락에 AI 투자 우려 완화, 반도체 중심 반등 유가와 국채금리가 내리고 텍사스 데이터센터…",
+          "urls": [
+            "https://t.me/goldilbong/17607"
+          ],
+          "last_seen": "2026-12-11T22:00:01+00:00"
+        },
+        {
+          "title": "🔔 “5% 이자 받는데 손실이 말 됩니까”…美국채 서학개미 비명지른 이유 📝 #원달러환율 #미국채권 #외환시장 원화 강세 전망은…",
+          "urls": [
+            "https://dreago.kr/n/674bc5",
+            "https://t.me/dreago_news_ch/332992"
+          ],
+          "last_seen": "2026-12-11T21:20:22+00:00"
+        }
+      ],
       "price_source": "Yahoo Finance regular-session snapshot",
       "price_warning": "",
       "price_is_derivative_proxy": false,
