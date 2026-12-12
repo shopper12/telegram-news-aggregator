@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T15:17:35+09:00",
+  "updated_at": "2026-12-12T15:43:32+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -27201,6 +27201,44 @@
           "return_pct": 0.7994
         }
       },
+      "learned_24h": false
+    },
+    {
+      "id": "f05b936bac749227",
+      "created_at": "2026-12-12T15:43:32+09:00",
+      "slot": "evening",
+      "ticker": "TLT",
+      "asset": "미국 장기국채",
+      "direction": "LONG",
+      "entry_price": 81.78,
+      "entry_zone": [
+        81.3711,
+        82.1889
+      ],
+      "stop_price": 80.1444,
+      "target_price": 85.0512,
+      "score": 1.568,
+      "components": {
+        "momentum": 0.7037498663155446,
+        "regime": 0.2,
+        "news": 0.0,
+        "defensive": 0.7
+      },
+      "component_text": "momentum +0.70, regime +0.20, news +0.00, defensive +0.70",
+      "weights": {
+        "momentum": 1.1123,
+        "regime": 0.7458,
+        "news": 1.5,
+        "defensive": 0.9081
+      },
+      "reason": "글로벌 레짐 +0.20, 모멘텀 +0.70, 뉴스 +0.00",
+      "news_evidence": [],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
       "learned_24h": false
     }
   ]
