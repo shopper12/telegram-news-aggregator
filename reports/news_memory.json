@@ -1,7 +1,156 @@
 {
   "version": 2,
-  "updated_at": "2026-12-13T18:52:51+09:00",
+  "updated_at": "2026-12-13T20:27:50+09:00",
   "events": [
+    {
+      "signature": "c9cbe9be35575592da2efce5707f54aabdc58e59",
+      "title": "백악관 공식) 트럼프, 초지능",
+      "sectors": [
+        "AI인프라",
+        "거시/정책"
+      ],
+      "keywords": [
+        "ai",
+        "규제",
+        "정책"
+      ],
+      "tickers": [
+        "ATI",
+        "SI"
+      ],
+      "source_urls": [
+        "https://t.me/sharpha/59818",
+        "https://whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19"
+      ],
+      "materiality": 12,
+      "sentiment": 0,
+      "first_seen": "2026-12-13T11:04:23+00:00",
+      "last_seen": "2026-12-13T11:04:23+00:00",
+      "count": 1
+    },
+    {
+      "signature": "23586abfd8976059193e9c19fb83cd4f484b83d0",
+      "title": "메모리 가격이 떨어져도 LTA를 지킬까? ― JPM",
+      "sectors": [
+        "반도체"
+      ],
+      "keywords": [
+        "메모리"
+      ],
+      "tickers": [
+        "CSPI"
+      ],
+      "source_urls": [
+        "https://t.me/sharpha/59817"
+      ],
+      "materiality": 12,
+      "sentiment": 2,
+      "first_seen": "2026-12-13T11:04:05+00:00",
+      "last_seen": "2026-12-13T11:04:05+00:00",
+      "count": 1
+    },
+    {
+      "signature": "03846ceb6f269605dd5f8b77fe601ce92ee1f06b",
+      "title": "AI 해커, 13시간 만에 美 정부 서버 81대 뚫었다…패치 공개 하루 만에 공격 https://naver.me/F8lF6g4U",
+      "sectors": [
+        "AI인프라",
+        "미국빅테크"
+      ],
+      "keywords": [
+        "ai",
+        "msft",
+        "마이크로소프트",
+        "서버"
+      ],
+      "tickers": [
+        "035420.KS",
+        "MSFT"
+      ],
+      "source_urls": [
+        "https://naver.me/F8lF6g4U",
+        "https://t.me/Yeouido_Lab/39338",
+        "https://t.me/jeilstock/47753",
+        "https://t.me/sharpha/59816"
+      ],
+      "materiality": 10,
+      "sentiment": 0,
+      "first_seen": "2026-12-13T01:20:28+00:00",
+      "last_seen": "2026-12-13T11:01:30+00:00",
+      "count": 3
+    },
+    {
+      "signature": "e2a0c9fc9ae147e53ff9e9863e3bb2c590e22aaf",
+      "title": "아스트라제네카, 미국 바이오 기업 리듬 파마슈티컬스 인수 계약, 100억 달러에 근접.",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/insidertracking/71639"
+      ],
+      "materiality": 9,
+      "sentiment": 1,
+      "first_seen": "2026-12-13T10:44:31+00:00",
+      "last_seen": "2026-12-13T10:44:31+00:00",
+      "count": 1
+    },
+    {
+      "signature": "cb01500a3073bd128459a2066f2b4bb9295ce42c",
+      "title": "OKO - 주가수익비율(PER)로 측정한 반도체 주식의 가치는 5년 평균보다 9.9배 낮으며, 2표준편차 이상 낮은 수준입니다.",
+      "sectors": [
+        "반도체"
+      ],
+      "keywords": [
+        "반도체"
+      ],
+      "tickers": [
+        "PER"
+      ],
+      "source_urls": [
+        "https://t.me/FastStockNewsUSA/25340",
+        "https://t.me/c/1208429502/129370"
+      ],
+      "materiality": 7,
+      "sentiment": 1,
+      "first_seen": "2026-12-13T10:42:13+00:00",
+      "last_seen": "2026-12-13T10:42:17+00:00",
+      "count": 2
+    },
+    {
+      "signature": "f168f7f5da67eccae2dd27017c8b4f30bbca6897",
+      "title": "🌎 글로벌 뉴스 브리핑",
+      "sectors": [
+        "AI인프라",
+        "거시/정책",
+        "로봇",
+        "방산/항공"
+      ],
+      "keywords": [
+        "ai",
+        "관세",
+        "로봇",
+        "방산",
+        "정책",
+        "한은"
+      ],
+      "tickers": [
+        "ADB",
+        "ATESH",
+        "CDC",
+        "CEPA",
+        "NNBR",
+        "RYTM",
+        "SHEIN",
+        "SSA"
+      ],
+      "source_urls": [
+        "https://t.me/insidertracking/71638"
+      ],
+      "materiality": 23,
+      "sentiment": 2,
+      "first_seen": "2026-12-13T10:37:42+00:00",
+      "last_seen": "2026-12-13T10:37:42+00:00",
+      "count": 1
+    },
     {
       "signature": "bef828181b32309c9c7994a16f0be3148d009099",
       "title": "현대차그룹 무인 로보택시, 서울 상암에서 국내 최초 운행 개시 https://n.news.naver.com/mnews/artic…",
@@ -588,34 +737,6 @@
       "first_seen": "2026-12-13T04:10:35+00:00",
       "last_seen": "2026-12-13T04:10:35+00:00",
       "count": 1
-    },
-    {
-      "signature": "03846ceb6f269605dd5f8b77fe601ce92ee1f06b",
-      "title": "AI 해커, 13시간 만에 美 정부 서버 81대 뚫었다…패치 공개 하루 만에 공격 https://naver.me/F8lF6g4U",
-      "sectors": [
-        "AI인프라",
-        "미국빅테크"
-      ],
-      "keywords": [
-        "ai",
-        "msft",
-        "마이크로소프트",
-        "서버"
-      ],
-      "tickers": [
-        "035420.KS",
-        "MSFT"
-      ],
-      "source_urls": [
-        "https://naver.me/F8lF6g4U",
-        "https://t.me/Yeouido_Lab/39338",
-        "https://t.me/jeilstock/47753"
-      ],
-      "materiality": 10,
-      "sentiment": 0,
-      "first_seen": "2026-12-13T01:20:28+00:00",
-      "last_seen": "2026-12-13T04:10:35+00:00",
-      "count": 2
     },
     {
       "signature": "d668ac85a55cf62a35533393f82cb4ff87bf4690",
@@ -10609,117 +10730,6 @@
       "sentiment": 0,
       "first_seen": "2026-12-10T06:31:34+00:00",
       "last_seen": "2026-12-10T06:31:34+00:00",
-      "count": 2
-    },
-    {
-      "signature": "7bbae1b3462dd715b7a78c84e89aca9f197bedce",
-      "title": "12월 10일 JP모건 프라이빗뱅크의 글로벌 투자전략가 매디슨 팔러는 보고서를 통해 연준이 경제 상황에 뒤처지거나 경제지표를 수…",
-      "sectors": [
-        "거시/정책"
-      ],
-      "keywords": [
-        "금리",
-        "연준"
-      ],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/insidertracking/71391"
-      ],
-      "materiality": 8,
-      "sentiment": 2,
-      "first_seen": "2026-12-10T06:30:41+00:00",
-      "last_seen": "2026-12-10T06:30:41+00:00",
-      "count": 2
-    },
-    {
-      "signature": "93fba09b0e1152855036983ef97062af78af3aec",
-      "title": "🚀 [KRX 상승률 TOP10] 2026-12-10 15:30 (KST)",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "KST"
-      ],
-      "source_urls": [
-        "https://t.me/moneythemestock/67481",
-        "https://t.me/moneythemestock/67484",
-        "https://t.me/moneythemestock/67487",
-        "https://t.me/moneythemestock/67489",
-        "https://t.me/moneythemestock/67492"
-      ],
-      "materiality": 12,
-      "sentiment": 1,
-      "first_seen": "2026-12-10T00:30:04+00:00",
-      "last_seen": "2026-12-10T06:30:03+00:00",
-      "count": 8
-    },
-    {
-      "signature": "5f6924786e5a7c7886082061cd2aa9cfc378dce5",
-      "title": "2026년 12월 10일",
-      "sectors": [
-        "거시/정책"
-      ],
-      "keywords": [
-        "정책"
-      ],
-      "tickers": [
-        "TBD"
-      ],
-      "source_urls": [
-        "https://t.me/insidertracking/71390"
-      ],
-      "materiality": 9,
-      "sentiment": 0,
-      "first_seen": "2026-12-10T06:26:27+00:00",
-      "last_seen": "2026-12-10T06:26:27+00:00",
-      "count": 2
-    },
-    {
-      "signature": "a9eca36d9f906234b212f20be86cd5c837371605",
-      "title": "✅",
-      "sectors": [
-        "방산/항공"
-      ],
-      "keywords": [
-        "방산"
-      ],
-      "tickers": [
-        "035420.KS",
-        "NNBR",
-        "NWS",
-        "NWSA"
-      ],
-      "source_urls": [
-        "https://n.news.naver.com/mnews/article/015/0005364248",
-        "https://t.me/c/1208429502/129272"
-      ],
-      "materiality": 16,
-      "sentiment": 1,
-      "first_seen": "2026-12-10T06:21:16+00:00",
-      "last_seen": "2026-12-10T06:21:16+00:00",
-      "count": 2
-    },
-    {
-      "signature": "a02d157d9bee2a755b01952f22d624706e701abe",
-      "title": "속보: 미국 여러 주의 실업보험 웹사이트가 12월 9일 사이버 공격이 의심되는 사고로 접속이 끊겼다. 수요일 밤 기준 최소 8개…",
-      "sectors": [
-        "AI인프라"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "tickers": [
-        "AOF",
-        "CISA",
-        "FBI",
-        "LLM"
-      ],
-      "source_urls": [
-        "https://t.me/TNBfolio/72326"
-      ],
-      "materiality": 16,
-      "sentiment": 0,
-      "first_seen": "2026-12-10T06:20:20+00:00",
-      "last_seen": "2026-12-10T06:20:20+00:00",
       "count": 2
     }
   ]
