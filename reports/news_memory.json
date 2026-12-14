@@ -1,7 +1,645 @@
 {
   "version": 2,
-  "updated_at": "2026-12-14T19:24:03+09:00",
+  "updated_at": "2026-12-15T03:27:24+09:00",
   "events": [
+    {
+      "signature": "356c375a05a5d67c1b384105bb38aa86ad051e15",
+      "title": "AWS, 싱가포르에 100MW 데이터센터 건립 MoU 체결 https://m.stock.naver.com/investment/n…",
+      "sectors": [
+        "AI인프라"
+      ],
+      "keywords": [
+        "데이터센터"
+      ],
+      "tickers": [
+        "035420.KS",
+        "AMZN",
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2848150",
+        "https://t.me/moneythemestock/67615"
+      ],
+      "materiality": 8,
+      "sentiment": 0,
+      "first_seen": "2026-12-14T18:24:04+00:00",
+      "last_seen": "2026-12-14T18:24:04+00:00",
+      "count": 1
+    },
+    {
+      "signature": "98c73495bda50848f43e4ff25486695981601a82",
+      "title": "🔔 딜리언, 비트코인 뺀 5자산 배분 제시 https://dreago.kr/news/f4a58c",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/f4a58c",
+        "https://t.me/dreago_news_ch/333235"
+      ],
+      "materiality": 4,
+      "sentiment": 0,
+      "first_seen": "2026-12-14T18:18:19+00:00",
+      "last_seen": "2026-12-14T18:18:19+00:00",
+      "count": 1
+    },
+    {
+      "signature": "65fa9677ffec9ad25ef881d59148816ccf83b12d",
+      "title": "🔔 엔비디아, 美 양당 상원의원 수출허가 취소 요구 https://dreago.kr/news/ad3fd0",
+      "sectors": [
+        "미국빅테크",
+        "바이오",
+        "방산/항공"
+      ],
+      "keywords": [
+        "수출허가",
+        "엔비디아",
+        "허가"
+      ],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/ad3fd0",
+        "https://t.me/dreago_news_ch/333234"
+      ],
+      "materiality": 14,
+      "sentiment": 0,
+      "first_seen": "2026-12-14T18:18:18+00:00",
+      "last_seen": "2026-12-14T18:18:18+00:00",
+      "count": 1
+    },
+    {
+      "signature": "bcc64ccd99bb1b783ff8c6a622f3bbf3ca5c7008",
+      "title": "🔔 마이크로소프트 365, 101개 브랜드 사칭 허점 보완 https://dreago.kr/news/523698",
+      "sectors": [
+        "미국빅테크"
+      ],
+      "keywords": [
+        "마이크로소프트"
+      ],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/523698",
+        "https://t.me/dreago_news_ch/333233"
+      ],
+      "materiality": 6,
+      "sentiment": 0,
+      "first_seen": "2026-12-14T18:16:04+00:00",
+      "last_seen": "2026-12-14T18:16:04+00:00",
+      "count": 1
+    },
+    {
+      "signature": "9151da227792f16d4559aacccd3f5b42834ad6c4",
+      "title": "🔔 BP, 북해 사업 최대 36억달러에 세리카 매각 https://dreago.kr/news/2c4d18",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/2c4d18",
+        "https://t.me/dreago_news_ch/333232"
+      ],
+      "materiality": 4,
+      "sentiment": 0,
+      "first_seen": "2026-12-14T18:14:06+00:00",
+      "last_seen": "2026-12-14T18:14:06+00:00",
+      "count": 1
+    },
+    {
+      "signature": "d4fc19dec31e10c269e0af0b9b9b9665739dd86f",
+      "title": "🔔 테더, 휴머노이드 로봇에 기기 내 AI 적용 https://dreago.kr/news/ecf5c3",
+      "sectors": [
+        "AI인프라",
+        "로봇"
+      ],
+      "keywords": [
+        "ai",
+        "로봇",
+        "휴머노이드"
+      ],
+      "tickers": [
+        "FFIV",
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/ecf5c3",
+        "https://t.me/dreago_news_ch/333231"
+      ],
+      "materiality": 9,
+      "sentiment": 0,
+      "first_seen": "2026-12-14T18:14:05+00:00",
+      "last_seen": "2026-12-14T18:14:05+00:00",
+      "count": 1
+    },
+    {
+      "signature": "011c9e7bf276834552d19f0e49b49afc107f4380",
+      "title": "🔔 Kara, AI 칩 냉각용 다이아몬드 개발에 109억원 유치 https://dreago.kr/news/7119be",
+      "sectors": [
+        "AI인프라"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/7119be",
+        "https://t.me/dreago_news_ch/333230"
+      ],
+      "materiality": 6,
+      "sentiment": 0,
+      "first_seen": "2026-12-14T18:14:04+00:00",
+      "last_seen": "2026-12-14T18:14:04+00:00",
+      "count": 1
+    },
+    {
+      "signature": "b0294671a146c29084cae535ead550fbae7792d8",
+      "title": "🔔 세르비아 군수공장 폭발, 사망자 14명으로 늘어 https://dreago.kr/news/cd4eb3",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/cd4eb3",
+        "https://t.me/dreago_news_ch/333229"
+      ],
+      "materiality": 4,
+      "sentiment": 0,
+      "first_seen": "2026-12-14T18:11:49+00:00",
+      "last_seen": "2026-12-14T18:11:49+00:00",
+      "count": 1
+    },
+    {
+      "signature": "44ebbc5023daa38ce007b636128a2983bdd55928",
+      "title": "🔔 브로드컴 AI 매출 급증에도 주가는 조정 중…고객 집중·투자 둔화 위험 https://dreago.kr/news/1ee7d0",
+      "sectors": [
+        "AI인프라"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/1ee7d0",
+        "https://t.me/dreago_news_ch/333228"
+      ],
+      "materiality": 6,
+      "sentiment": -1,
+      "first_seen": "2026-12-14T18:09:34+00:00",
+      "last_seen": "2026-12-14T18:09:34+00:00",
+      "count": 1
+    },
+    {
+      "signature": "147abc65b8bb32c65644cdc6fb777ffb8d536bb3",
+      "title": "🔔 U.S. application window opens for stablecoin issuers, and OCC urges r…",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "ATI",
+        "DOW",
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/f788be",
+        "https://t.me/dreago_news_ch/333227"
+      ],
+      "materiality": 6,
+      "sentiment": 0,
+      "first_seen": "2026-12-14T18:03:18+00:00",
+      "last_seen": "2026-12-14T18:03:18+00:00",
+      "count": 1
+    },
+    {
+      "signature": "34c4d26dc666c469aa9be422c1110cd1f9a2fa3e",
+      "title": "🔔 미드웨스트 에너지, 인도에 연 500톤 자석 시설 https://dreago.kr/news/4c2d23",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/4c2d23",
+        "https://t.me/dreago_news_ch/333226"
+      ],
+      "materiality": 4,
+      "sentiment": 0,
+      "first_seen": "2026-12-14T18:03:04+00:00",
+      "last_seen": "2026-12-14T18:03:04+00:00",
+      "count": 1
+    },
+    {
+      "signature": "5d15d2f28b4d051c7e637e6343ee0b90a9194f6e",
+      "title": "🔔 SEC, 美 회계감독위 예산 3.4% 감축 승인 https://dreago.kr/news/5c234a",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/5c234a",
+        "https://t.me/dreago_news_ch/333225"
+      ],
+      "materiality": 10,
+      "sentiment": 1,
+      "first_seen": "2026-12-14T18:01:04+00:00",
+      "last_seen": "2026-12-14T18:01:04+00:00",
+      "count": 1
+    },
+    {
+      "signature": "e3d3cd85cbc697c69ed5609a954a6ad19194cc15",
+      "title": "🔔 비트코인, 순수요 지표 7만57 BTC로 플러스 전환 https://dreago.kr/news/925f8a",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/925f8a",
+        "https://t.me/dreago_news_ch/333224"
+      ],
+      "materiality": 4,
+      "sentiment": 0,
+      "first_seen": "2026-12-14T17:54:35+00:00",
+      "last_seen": "2026-12-14T17:54:35+00:00",
+      "count": 1
+    },
+    {
+      "signature": "1de1fb3b8add97d407310ffa4fcf7fe12e7446b2",
+      "title": "🔔 FINRA, 해외 소형주 IPO 증권사 감독·실사 강화 촉구 https://dreago.kr/news/37918c",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/37918c",
+        "https://t.me/dreago_news_ch/333223"
+      ],
+      "materiality": 4,
+      "sentiment": 0,
+      "first_seen": "2026-12-14T17:54:34+00:00",
+      "last_seen": "2026-12-14T17:54:34+00:00",
+      "count": 1
+    },
+    {
+      "signature": "3c339a57493dac887cf8a7eb1a0c099e09e3fb52",
+      "title": "🔔 美 대기업 CEO 경제전망지수 93…채용 계획은 장기 평균 하회 https://dreago.kr/news/72a7d1",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/72a7d1",
+        "https://t.me/dreago_news_ch/333222"
+      ],
+      "materiality": 4,
+      "sentiment": 0,
+      "first_seen": "2026-12-14T17:52:19+00:00",
+      "last_seen": "2026-12-14T17:52:19+00:00",
+      "count": 1
+    },
+    {
+      "signature": "26599df0359a7cfc725125c9ca03a9c49ad6cc6d",
+      "title": "🔔 메타마스크, 대화형 AI 지갑 인터페이스 구상 https://dreago.kr/news/6954f5",
+      "sectors": [
+        "AI인프라",
+        "미국빅테크"
+      ],
+      "keywords": [
+        "ai",
+        "메타"
+      ],
+      "tickers": [
+        "FFIV",
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/6954f5",
+        "https://t.me/dreago_news_ch/333221"
+      ],
+      "materiality": 9,
+      "sentiment": 0,
+      "first_seen": "2026-12-14T17:50:05+00:00",
+      "last_seen": "2026-12-14T17:50:05+00:00",
+      "count": 1
+    },
+    {
+      "signature": "ad9d09c2c95465a80ad21f6c916b83df32927a03",
+      "title": "🔔 솔라나, 양자내성 서명 거래 개발자넷서 가동 https://dreago.kr/news/7af891",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/7af891",
+        "https://t.me/dreago_news_ch/333220"
+      ],
+      "materiality": 4,
+      "sentiment": 0,
+      "first_seen": "2026-12-14T17:50:04+00:00",
+      "last_seen": "2026-12-14T17:50:04+00:00",
+      "count": 1
+    },
+    {
+      "signature": "8cb777570b59a448663f3fa8d3333c52e51a6139",
+      "title": "🔔 테더 시총 두 달 새 121억달러 감소…거래소별 순유입 엇갈려 https://dreago.kr/news/662923",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/662923",
+        "https://t.me/dreago_news_ch/333219"
+      ],
+      "materiality": 4,
+      "sentiment": 0,
+      "first_seen": "2026-12-14T17:48:05+00:00",
+      "last_seen": "2026-12-14T17:48:05+00:00",
+      "count": 1
+    },
+    {
+      "signature": "b6e5a1506d8c93cc86db7db1beb024e15893f155",
+      "title": "🔔 사이퍼 디지털, 12월 11일 전 거래일 대비 10.3% 하락 https://dreago.kr/news/801d25",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/801d25",
+        "https://t.me/dreago_news_ch/333218"
+      ],
+      "materiality": 4,
+      "sentiment": -1,
+      "first_seen": "2026-12-14T17:48:04+00:00",
+      "last_seen": "2026-12-14T17:48:04+00:00",
+      "count": 1
+    },
+    {
+      "signature": "11e37e682d64d42bdd3a605228cc353f67da1a21",
+      "title": "🔔 Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed …",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "NWS",
+        "NWSA",
+        "XP",
+        "XPO"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/9590eb",
+        "https://t.me/dreago_news_ch/333217"
+      ],
+      "materiality": 6,
+      "sentiment": 0,
+      "first_seen": "2026-12-14T17:47:49+00:00",
+      "last_seen": "2026-12-14T17:47:49+00:00",
+      "count": 1
+    },
+    {
+      "signature": "53c45c583ea313531113f466d048c311d1b38d2f",
+      "title": "🔔 쿨리케앤소파, 매출 80.9% 증가…AI 장비 수요 견인 https://dreago.kr/news/e3f4e3",
+      "sectors": [
+        "AI인프라"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/e3f4e3",
+        "https://t.me/dreago_news_ch/333216"
+      ],
+      "materiality": 6,
+      "sentiment": 1,
+      "first_seen": "2026-12-14T17:43:48+00:00",
+      "last_seen": "2026-12-14T17:43:48+00:00",
+      "count": 1
+    },
+    {
+      "signature": "07dd9d964c70fd7c03b1744e79063643a39bccfd",
+      "title": "🔔 WTO 12개 회원, 무역정보 통보 공백 개선안 제시 https://dreago.kr/news/93b3fe",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/93b3fe",
+        "https://t.me/dreago_news_ch/333215"
+      ],
+      "materiality": 4,
+      "sentiment": 0,
+      "first_seen": "2026-12-14T17:41:34+00:00",
+      "last_seen": "2026-12-14T17:41:34+00:00",
+      "count": 1
+    },
+    {
+      "signature": "575e0c4e66ce2f27d922e140122443f71cea3605",
+      "title": "🔔 아테네, 개인정보 접근 가능성 공시…자금 손실 증거 없어 https://dreago.kr/news/d1bbb4",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/d1bbb4",
+        "https://t.me/dreago_news_ch/333214"
+      ],
+      "materiality": 10,
+      "sentiment": 0,
+      "first_seen": "2026-12-14T17:39:21+00:00",
+      "last_seen": "2026-12-14T17:39:21+00:00",
+      "count": 1
+    },
+    {
+      "signature": "b12197d2510398171a4cb0164a8a09d6f6e304e9",
+      "title": "🔔 미국 주식 토큰, 코인게코 표본서 호가 깊이 17배 https://dreago.kr/news/e247fc",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/e247fc",
+        "https://t.me/dreago_news_ch/333213"
+      ],
+      "materiality": 4,
+      "sentiment": 0,
+      "first_seen": "2026-12-14T17:39:20+00:00",
+      "last_seen": "2026-12-14T17:39:20+00:00",
+      "count": 1
+    },
+    {
+      "signature": "78cb85f51a3aac557d475773be1398e5b28d5995",
+      "title": "🔔 Machankura, 6개국서 비트코인(BTC) 송금 지원 https://dreago.kr/news/66c4a6",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/66c4a6",
+        "https://t.me/dreago_news_ch/333212"
+      ],
+      "materiality": 4,
+      "sentiment": 0,
+      "first_seen": "2026-12-14T17:37:19+00:00",
+      "last_seen": "2026-12-14T17:37:19+00:00",
+      "count": 1
+    },
+    {
+      "signature": "65bdec2e911ca1d1431ddfef9538c936c71c4914",
+      "title": "🔔 피시 오디오, 실시간 음성 AI 가중치 공개 https://dreago.kr/news/a46988",
+      "sectors": [
+        "AI인프라"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/a46988",
+        "https://t.me/dreago_news_ch/333211"
+      ],
+      "materiality": 6,
+      "sentiment": 0,
+      "first_seen": "2026-12-14T17:37:18+00:00",
+      "last_seen": "2026-12-14T17:37:18+00:00",
+      "count": 1
+    },
+    {
+      "signature": "aaebdcdbae038348bca839d2861e087d9d7e3f19",
+      "title": "🔔 Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks ht…",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/73d892",
+        "https://t.me/dreago_news_ch/333210"
+      ],
+      "materiality": 4,
+      "sentiment": 0,
+      "first_seen": "2026-12-14T17:30:33+00:00",
+      "last_seen": "2026-12-14T17:30:33+00:00",
+      "count": 1
+    },
+    {
+      "signature": "8694c70b2861a93efa4018e797bb97c34096ff33",
+      "title": "🔔 Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Become…",
+      "sectors": [
+        "AI인프라",
+        "미국빅테크"
+      ],
+      "keywords": [
+        "ai",
+        "meta"
+      ],
+      "tickers": [
+        "NWS",
+        "NWSA",
+        "TOYO"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/54dff6",
+        "https://t.me/dreago_news_ch/333209"
+      ],
+      "materiality": 9,
+      "sentiment": 0,
+      "first_seen": "2026-12-14T17:28:19+00:00",
+      "last_seen": "2026-12-14T17:28:19+00:00",
+      "count": 1
+    },
+    {
+      "signature": "6f4a6f4ef3db85e4597f787dd2815673bb9a8282",
+      "title": "🔔 스택 인프라스트럭처, 영국 첫 데이터센터 검토 https://dreago.kr/news/b30027",
+      "sectors": [
+        "AI인프라"
+      ],
+      "keywords": [
+        "데이터센터"
+      ],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/b30027",
+        "https://t.me/dreago_news_ch/333208"
+      ],
+      "materiality": 6,
+      "sentiment": 0,
+      "first_seen": "2026-12-14T17:26:05+00:00",
+      "last_seen": "2026-12-14T17:26:05+00:00",
+      "count": 1
+    },
+    {
+      "signature": "3cd05d7036505ae01440b03e7b9d49c58a728c6a",
+      "title": "🔔 메타마스크, 로빈후드 주식 토큰 250종 이상 거래 경로 추가 https://dreago.kr/news/1e750f",
+      "sectors": [
+        "미국빅테크"
+      ],
+      "keywords": [
+        "메타"
+      ],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/1e750f",
+        "https://t.me/dreago_news_ch/333207"
+      ],
+      "materiality": 6,
+      "sentiment": 0,
+      "first_seen": "2026-12-14T17:26:04+00:00",
+      "last_seen": "2026-12-14T17:26:04+00:00",
+      "count": 1
+    },
     {
       "signature": "4d856a0c059e686a1546dc79512cae2b6f973265",
       "title": "📊 애프터마켓 테마·대장주 12/14 19:09 기준 · 거래대금(누적) 1. 정보 보안 | +29.28%",
@@ -9873,670 +10511,6 @@
       "first_seen": "2026-12-11T07:05:00+00:00",
       "last_seen": "2026-12-11T07:05:00+00:00",
       "count": 1
-    },
-    {
-      "signature": "d2e1ac6732def14200c83c68bf157a1461b6ddd1",
-      "title": "한화솔루션, 美 종속회사 1568억원 규모 영업양도 결정…태양광 사업구조 재편 https://www.cbci.co.kr/news…",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "NWS",
-        "NWSA"
-      ],
-      "source_urls": [
-        "https://cbci.co.kr/news/articleView.html?idxno=635518",
-        "https://t.me/YeouidoStory2/121004",
-        "https://t.me/c/1208429502/129349"
-      ],
-      "materiality": 6,
-      "sentiment": 1,
-      "first_seen": "2026-12-11T07:02:34+00:00",
-      "last_seen": "2026-12-11T07:03:16+00:00",
-      "count": 2
-    },
-    {
-      "signature": "7f9be56fd0fb43f6a851761e86d5f6b59762fc0d",
-      "title": "[기관따라잡기]사모펀드, 코스피 시장에서 현대차 110.08억원 순매수\n출처: 씽크풀 | 시각: 2026-12-11T07:03:11+00:00",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "005380.KS"
-      ],
-      "source_urls": [
-        "http://spot.thinkpool.com/rd/20261211/1004468",
-        "https://t.me/rassiro_channel/314402",
-        "https://t.me/rassiro_channel/314403"
-      ],
-      "materiality": 5,
-      "sentiment": 1,
-      "first_seen": "2026-12-11T07:02:37+00:00",
-      "last_seen": "2026-12-11T07:03:11+00:00",
-      "count": 2
-    },
-    {
-      "signature": "47c159f28f1db83298ced3f63bd427155860a46e",
-      "title": "🔔 또 덮친 '검은 금요일'…코스피 5%대 급락해 5064 마감 【 겁나빠른 #드리고봇 뉴스 】 https://dreago.kr…",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "https://dreago.kr/n/7bf3a1",
-        "https://t.me/dreago_news_ch/332970"
-      ],
-      "materiality": 2,
-      "sentiment": -2,
-      "first_seen": "2026-12-11T07:00:38+00:00",
-      "last_seen": "2026-12-11T07:00:38+00:00",
-      "count": 2
-    },
-    {
-      "signature": "81d8e0523525d01c5c4be1ac8214ae8e05e60062",
-      "title": "12월 11일 시장 특징주 총정리 http://spot.thinkpool.com/rd/20261211/1004466",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "http://spot.thinkpool.com/rd/20261211/1004466",
-        "https://t.me/rassiro_channel/314401"
-      ],
-      "materiality": 2,
-      "sentiment": 0,
-      "first_seen": "2026-12-11T07:00:32+00:00",
-      "last_seen": "2026-12-11T07:00:32+00:00",
-      "count": 2
-    },
-    {
-      "signature": "1db6a828649208d0e2475424a3b1fa27afc1d3fd",
-      "title": "증권사 리포트 총정리, 영광와이케이엠씨, 현대모비스 높은 목표가 제시 http://spot.thinkpool.com/rd/202…",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "012330.KS"
-      ],
-      "source_urls": [
-        "http://spot.thinkpool.com/rd/20261211/1004464",
-        "https://t.me/rassiro_channel/314400"
-      ],
-      "materiality": 3,
-      "sentiment": 0,
-      "first_seen": "2026-12-11T07:00:21+00:00",
-      "last_seen": "2026-12-11T07:00:21+00:00",
-      "count": 2
-    },
-    {
-      "signature": "170214891f1811dcda342d4facde4d0e024b2746",
-      "title": "와이지-원 송호근 회장, 지분 8% 증여…최대주주 변경 2026.12.11",
-      "sectors": [
-        "AI인프라",
-        "거시/정책"
-      ],
-      "keywords": [
-        "ai",
-        "정책",
-        "한은"
-      ],
-      "tickers": [
-        "YI"
-      ],
-      "source_urls": [
-        "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000422",
-        "https://t.me/aicorporateanalysisdeepdive/14587"
-      ],
-      "materiality": 17,
-      "sentiment": 1,
-      "first_seen": "2026-12-11T06:59:11+00:00",
-      "last_seen": "2026-12-11T06:59:11+00:00",
-      "count": 2
-    },
-    {
-      "signature": "e927fa5b7e317a1df1e828721cbd779b64c5d443",
-      "title": "✔️ #BTC 1D 차트 체크포인트 🔴12월 초 급락 후 매도세를 소화하고 반등했으나,단기 고점과 저점 사이에 갇힌 채 제한적인…",
-      "sectors": [
-        "bitcoin"
-      ],
-      "keywords": [
-        "btc"
-      ],
-      "tickers": [
-        "BTC",
-        "RE",
-        "REI",
-        "SIGN"
-      ],
-      "source_urls": [
-        "https://t.me/Goboclub/24198"
-      ],
-      "materiality": 8,
-      "sentiment": 1,
-      "first_seen": "2026-12-11T06:58:03+00:00",
-      "last_seen": "2026-12-11T06:58:03+00:00",
-      "count": 2
-    },
-    {
-      "signature": "7eff408279259820b0fe7ce291b7fc3b6fb376fd",
-      "title": "🔔 증시 급락에도 선방한 카카오…시장 관심은 인적분할로 📈 #카카오 📝 #인공지능 #플랫폼 자사주 매입·소각 조기 이행과 사법 …",
-      "sectors": [
-        "AI인프라"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "tickers": [
-        "035720.KS"
-      ],
-      "source_urls": [
-        "https://dreago.kr/n/583901",
-        "https://t.me/dreago_news_ch/332969"
-      ],
-      "materiality": 5,
-      "sentiment": 0,
-      "first_seen": "2026-12-11T06:56:10+00:00",
-      "last_seen": "2026-12-11T06:56:10+00:00",
-      "count": 2
-    },
-    {
-      "signature": "c3712ee9338b3c5a2bc2afb9b7add5f6e57f3bbc",
-      "title": "SpaceX, 애리조나 코치스카운티 약 500억달러 슈퍼컴퓨터 캠퍼스 승인 확보 스페이스X, 10일 애리조나 코치스카운티가 약 500억달러 규모 슈퍼컴퓨팅 캠퍼스 계획을 승인했다고 발표 서명 2,400건의 허가 거부",
-      "sectors": [
-        "AI인프라",
-        "바이오",
-        "반도체"
-      ],
-      "keywords": [
-        "ai",
-        "반도체",
-        "허가"
-      ],
-      "tickers": [
-        "ITT",
-        "TISI"
-      ],
-      "source_urls": [
-        "https://buly.kr/Ezm1HoW",
-        "https://t.me/sharpha/59800",
-        "https://t.me/skitteam",
-        "https://t.me/sharpha/59769"
-      ],
-      "materiality": 16,
-      "sentiment": 2,
-      "first_seen": "2026-12-11T06:54:56+00:00",
-      "last_seen": "2026-12-11T06:54:56+00:00",
-      "count": 2
-    },
-    {
-      "signature": "2b4d02f362df0a8d8d21c092ef2f5fa0462060f5",
-      "title": "현대모비스, 보스턴 다이내믹스에 로봇 액추에이터 공급 시작… https://www.irobotnews.com/news/artic…",
-      "sectors": [
-        "2차전지",
-        "AI인프라",
-        "로봇",
-        "미국빅테크",
-        "반도체",
-        "방산/항공"
-      ],
-      "keywords": [
-        "ai",
-        "sk하이닉스",
-        "데이터센터",
-        "로봇",
-        "리튬",
-        "메타",
-        "반도체",
-        "방산",
-        "액추에이터",
-        "원전"
-      ],
-      "tickers": [
-        "000660.KS",
-        "005930.KS",
-        "012330.KS",
-        "035420.KS",
-        "042700.KS",
-        "FFIV",
-        "NNBR",
-        "NWS"
-      ],
-      "source_urls": [
-        "http://seoulsos.com",
-        "https://bloter.net/news/articleView.html?idxno=681066",
-        "https://chosun.com/economy/tech_it/2026/12/11/TIHUFCEZAJBF5LT7TCRRUKWK4M",
-        "https://dailysecu.com/news/articleView.html?idxno=210178",
-        "https://digitaltoday.co.kr/news/articleView.html?idxno=722136"
-      ],
-      "materiality": 54,
-      "sentiment": 2,
-      "first_seen": "2026-12-11T06:53:33+00:00",
-      "last_seen": "2026-12-11T06:54:14+00:00",
-      "count": 3
-    },
-    {
-      "signature": "f5ea5cfcbbff0ea3eed2b902c247448b675465f5",
-      "title": "▶️광고. 제휴문의 https://yeouidonews.com/contact/ ▶️전문가를 위한 기업분석서비스 https://y…",
-      "sectors": [
-        "2차전지",
-        "AI인프라",
-        "거시/정책",
-        "로봇",
-        "미국빅테크",
-        "바이오"
-      ],
-      "keywords": [
-        "ai",
-        "cda",
-        "cpi",
-        "fda",
-        "규제",
-        "데이터센터",
-        "로봇",
-        "반도체",
-        "배터리",
-        "서버"
-      ],
-      "tickers": [
-        "035420.KS",
-        "ATI",
-        "KB",
-        "NH",
-        "NNBR",
-        "NWS",
-        "NWSA",
-        "TSLA"
-      ],
-      "source_urls": [
-        "http://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355472",
-        "http://newsprime.co.kr/news/article.html?no=758766",
-        "http://newsprime.co.kr/news/article.html?no=758768",
-        "http://newsprime.co.kr/news/article.html?no=758774",
-        "https://4th.kr/news/articleView.html?idxno=2123963"
-      ],
-      "materiality": 99,
-      "sentiment": 1,
-      "first_seen": "2026-12-11T06:53:33+00:00",
-      "last_seen": "2026-12-11T06:53:33+00:00",
-      "count": 2
-    },
-    {
-      "signature": "9d88fd36e4b685c3bf534ec667c508a02ef3e801",
-      "title": "공유는 맘껏~자유롭게~~ 링크도 지인분들께 같이 공유해주시면 감사❤️ ✅링크: t.me/faststocknews",
-      "sectors": [
-        "AI인프라",
-        "로봇"
-      ],
-      "keywords": [
-        "ai",
-        "로봇"
-      ],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/c/1208429502/129190",
-        "https://t.me/c/1208429502/129348"
-      ],
-      "materiality": 6,
-      "sentiment": 2,
-      "first_seen": "2026-12-09T06:55:08+00:00",
-      "last_seen": "2026-12-11T06:53:32+00:00",
-      "count": 2
-    },
-    {
-      "signature": "a9891b97715601ecdb10ff128b5c4b7a59f7ca6b",
-      "title": "[12.11] 증시 마감시황 및 오늘의 특징주 [이미지OCR] 2026년 12월 11일 하이불스 마감시황 요약: 코스피와 코스닥 시장이 큰 폭으로 하락한 가운데 로봇, AI소프트웨어, 자동차부품 등 섹터별 등락 종목",
-      "sectors": [
-        "AI인프라",
-        "로봇"
-      ],
-      "keywords": [
-        "ai",
-        "로봇"
-      ],
-      "tickers": [
-        "035420.KS"
-      ],
-      "source_urls": [
-        "https://hibulls.com?p=90798",
-        "https://naver.me/5UVuqv0C",
-        "https://t.me/hibulls/10889"
-      ],
-      "materiality": 7,
-      "sentiment": -1,
-      "first_seen": "2026-12-11T06:53:06+00:00",
-      "last_seen": "2026-12-11T06:53:06+00:00",
-      "count": 1
-    },
-    {
-      "signature": "91ee6585737527f87eb8c1ba63b8f9691cf841c7",
-      "title": "YMTC 낸드 증설 추진 • 그리고 내년 1분기 상장 목표 ======================== China’s YMTC …",
-      "sectors": [
-        "반도체"
-      ],
-      "keywords": [
-        "semiconductor",
-        "낸드"
-      ],
-      "tickers": [
-        "NNBR"
-      ],
-      "source_urls": [
-        "https://t.me/sharpha/59796",
-        "https://x.com/SemiconductorsX/status/2131036346932420634?s=20",
-        "https://t.me/sharpha/59798"
-      ],
-      "materiality": 13,
-      "sentiment": 0,
-      "first_seen": "2026-12-11T06:20:53+00:00",
-      "last_seen": "2026-12-11T06:52:35+00:00",
-      "count": 3
-    },
-    {
-      "signature": "6f246c4e5fe0d90117c0bfd9db2bd87375856cbf",
-      "title": "🔔 아무나 다 신더니 결국…“너무 잘 팔려 독 됐다” 버켄스탁 주가 하루 새 23% ‘뚝’ 【 겁나빠른 #드리고봇 뉴스 】 ht…",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "https://dreago.kr/n/40963a",
-        "https://t.me/dreago_news_ch/332968"
-      ],
-      "materiality": 2,
-      "sentiment": 0,
-      "first_seen": "2026-12-11T06:46:24+00:00",
-      "last_seen": "2026-12-11T06:46:24+00:00",
-      "count": 2
-    },
-    {
-      "signature": "227d63d6b8c4817d2f9d4037ce9d64d4c2df275b",
-      "title": "🔔 11월 한국 주식·채권서 외국인 자금 20조원 빠져…올 들어 주식서만 237조원 순유출, 역대 최대 📝 #국내증시 #외국인수…",
-      "sectors": [
-        "AI인프라",
-        "반도체"
-      ],
-      "keywords": [
-        "ai",
-        "반도체"
-      ],
-      "tickers": [],
-      "source_urls": [
-        "https://dreago.kr/n/f8ea99",
-        "https://t.me/dreago_news_ch/332967"
-      ],
-      "materiality": 6,
-      "sentiment": -1,
-      "first_seen": "2026-12-11T06:40:29+00:00",
-      "last_seen": "2026-12-11T06:40:29+00:00",
-      "count": 3
-    },
-    {
-      "signature": "a05e9e010d18d37781e74e213a91d7f3bb9a040e",
-      "title": "태성 수주공시",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "http://spot.thinkpool.com/rd/20261211/1004452",
-        "https://t.me/rassiro_channel/314396"
-      ],
-      "materiality": 16,
-      "sentiment": 1,
-      "first_seen": "2026-12-11T06:40:05+00:00",
-      "last_seen": "2026-12-11T06:40:05+00:00",
-      "count": 2
-    },
-    {
-      "signature": "3dc745e74215c044ba03899c097523e6884c3924",
-      "title": "태성 수주공시",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "PCB"
-      ],
-      "source_urls": [
-        "http://spot.thinkpool.com/rd/20261211/1004452",
-        "https://t.me/rassiro_channel/314396"
-      ],
-      "materiality": 16,
-      "sentiment": 3,
-      "first_seen": "2026-12-11T06:40:05+00:00",
-      "last_seen": "2026-12-11T06:40:05+00:00",
-      "count": 1
-    },
-    {
-      "signature": "0671d86b865b827e1e1f57e0260cf3cb011c29a1",
-      "title": "코스피 5,064.32P",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "http://spot.thinkpool.com/rd/20261211/1004319",
-        "https://t.me/rassiro_channel/314394"
-      ],
-      "materiality": 2,
-      "sentiment": -1,
-      "first_seen": "2026-12-11T06:34:16+00:00",
-      "last_seen": "2026-12-11T06:34:16+00:00",
-      "count": 3
-    },
-    {
-      "signature": "5042a61da18441ae2f70d0ccfb485d72c3a4325b",
-      "title": "코스닥 707.88P",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "http://spot.thinkpool.com/rd/20261211/1004318",
-        "https://t.me/rassiro_channel/314393"
-      ],
-      "materiality": 2,
-      "sentiment": -1,
-      "first_seen": "2026-12-11T06:33:46+00:00",
-      "last_seen": "2026-12-11T06:33:46+00:00",
-      "count": 3
-    },
-    {
-      "signature": "78e4769f3765e21087034269dc1266a144e2bb5c",
-      "title": "🚀 [KRX 상승률 TOP10] 2026-12-11 15:30 (KST)",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "KST",
-        "YI"
-      ],
-      "source_urls": [
-        "https://t.me/moneythemestock/67537",
-        "https://t.me/moneythemestock/67526",
-        "https://t.me/moneythemestock/67529",
-        "https://t.me/moneythemestock/67532",
-        "https://t.me/moneythemestock/67535"
-      ],
-      "materiality": 9,
-      "sentiment": 1,
-      "first_seen": "2026-12-11T06:30:03+00:00",
-      "last_seen": "2026-12-11T06:30:03+00:00",
-      "count": 3
-    },
-    {
-      "signature": "34db46312b02bc6666136f607a02469b604cec0e",
-      "title": "#엔화약세 #다카이치노믹스 https://n.news.naver.com/article/008/0005454161",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "035420.KS",
-        "NNBR",
-        "NWS",
-        "NWSA"
-      ],
-      "source_urls": [
-        "https://n.news.naver.com/article/008/0005454161",
-        "https://t.me/sharpha/59797"
-      ],
-      "materiality": 6,
-      "sentiment": -1,
-      "first_seen": "2026-12-11T06:21:53+00:00",
-      "last_seen": "2026-12-11T06:21:53+00:00",
-      "count": 3
-    },
-    {
-      "signature": "c1a5e7c92b34bbc8c863fc70f413309b43b922b5",
-      "title": "🔔 ‘만스피’ 꿈꾸던 개미들 어쩌나 “내년 4000피도 가능”…월가가 경고한 ‘최악의 시나리오’ 📈 #삼성전자 #SK하이닉스 📝…",
-      "sectors": [
-        "AI인프라",
-        "반도체"
-      ],
-      "keywords": [
-        "ai",
-        "sk하이닉스",
-        "반도체",
-        "삼성전자"
-      ],
-      "tickers": [
-        "000660.KS",
-        "005930.KS"
-      ],
-      "source_urls": [
-        "https://dreago.kr/n/531bfa",
-        "https://t.me/dreago_news_ch/332966"
-      ],
-      "materiality": 8,
-      "sentiment": 0,
-      "first_seen": "2026-12-11T06:20:22+00:00",
-      "last_seen": "2026-12-11T06:20:22+00:00",
-      "count": 3
-    },
-    {
-      "signature": "30bed39140e50517572238e76016228fc0846511",
-      "title": "📊 정규장 테마·대장주 12/11 15:09 기준 · 거래대금(누적) 1. 로봇 | +19.43%",
-      "sectors": [
-        "AI인프라",
-        "로봇"
-      ],
-      "keywords": [
-        "ai",
-        "로봇"
-      ],
-      "tickers": [
-        "YI"
-      ],
-      "source_urls": [
-        "https://t.me/moneythemestock/67536",
-        "https://t.me/moneythemestock/67523",
-        "https://t.me/moneythemestock/67524",
-        "https://t.me/moneythemestock/67528",
-        "https://t.me/moneythemestock/67531"
-      ],
-      "materiality": 14,
-      "sentiment": 0,
-      "first_seen": "2026-12-11T06:10:03+00:00",
-      "last_seen": "2026-12-11T06:10:03+00:00",
-      "count": 4
-    },
-    {
-      "signature": "6c48135832e62a20ccfac4cd9b6f592145021e06",
-      "title": "계룡건설 수주공시",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "http://spot.thinkpool.com/rd/20261211/1004253",
-        "https://t.me/rassiro_channel/314390"
-      ],
-      "materiality": 15,
-      "sentiment": 1,
-      "first_seen": "2026-12-11T06:05:13+00:00",
-      "last_seen": "2026-12-11T06:05:13+00:00",
-      "count": 4
-    },
-    {
-      "signature": "be75906fc54127c617b5ade9b90b3461845307dc",
-      "title": "정말 기사를 악의적으로 해석하네....주식시장을 쥐길라고 이따구로 적는건가.......... https://n.news.nave…",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "035420.KS",
-        "NNBR",
-        "NWS",
-        "NWSA"
-      ],
-      "source_urls": [
-        "https://n.news.naver.com/article/123/0002395977?sid=104",
-        "https://t.me/sharpha/59795"
-      ],
-      "materiality": 6,
-      "sentiment": 0,
-      "first_seen": "2026-12-11T06:04:26+00:00",
-      "last_seen": "2026-12-11T06:04:26+00:00",
-      "count": 4
-    },
-    {
-      "signature": "6ae9cba3a2827fc82e129cf71bd828e8fd0a8f3f",
-      "title": "✅",
-      "sectors": [
-        "AI인프라"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "tickers": [
-        "NWS",
-        "NWSA"
-      ],
-      "source_urls": [
-        "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02978246645677536",
-        "https://t.me/c/1208429502/129347"
-      ],
-      "materiality": 14,
-      "sentiment": 1,
-      "first_seen": "2026-12-11T05:58:25+00:00",
-      "last_seen": "2026-12-11T05:58:25+00:00",
-      "count": 3
-    },
-    {
-      "signature": "5d27db6abe53dc3ac433970e3412f3dfd40c8d06",
-      "title": "시장이 우리의 목소리에 귀를 기울이샤~",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/sharpha/59794"
-      ],
-      "materiality": 2,
-      "sentiment": 0,
-      "first_seen": "2026-12-11T05:57:25+00:00",
-      "last_seen": "2026-12-11T05:57:25+00:00",
-      "count": 3
-    },
-    {
-      "signature": "1eb712c24737d1d0849e558fb36ed6bdce01c51e",
-      "title": "콜은 못살지언정 적어두 콜을 풋으롤 뒤집거나 콜매도를 강화하긴 애매한자리니 밤새 미장과 익주 월요일 국장을 보고 판단하자 이거제~",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/sharpha/59792"
-      ],
-      "materiality": 2,
-      "sentiment": 0,
-      "first_seen": "2026-12-11T05:56:06+00:00",
-      "last_seen": "2026-12-11T05:56:06+00:00",
-      "count": 3
-    },
-    {
-      "signature": "b1f58248768939dc55dc9c5224764b42cb8f7559",
-      "title": "그럼 엔스케일이 AI반도체를 바젤3가 금융주를 뭐든간에 ..밤새 미장종가=저가, 국장=종가 저가만으로 익주 월요일장에 대해 지나…",
-      "sectors": [
-        "AI인프라",
-        "반도체"
-      ],
-      "keywords": [
-        "ai",
-        "반도체"
-      ],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/sharpha/59791"
-      ],
-      "materiality": 6,
-      "sentiment": 0,
-      "first_seen": "2026-12-11T05:54:57+00:00",
-      "last_seen": "2026-12-11T05:54:57+00:00",
-      "count": 3
     }
   ]
 }
