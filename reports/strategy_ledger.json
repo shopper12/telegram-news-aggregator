@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T13:05:35+09:00",
+  "updated_at": "2026-12-14T13:33:13+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -27739,6 +27739,154 @@
           "return_pct": 0.0
         }
       },
+      "learned_24h": false
+    },
+    {
+      "id": "6e61cefb590b2df1",
+      "created_at": "2026-12-14T13:33:13+09:00",
+      "slot": "evening",
+      "ticker": "EWY",
+      "asset": "한국 주식",
+      "direction": "LONG",
+      "entry_price": 142.39,
+      "entry_zone": [
+        141.67805,
+        143.10195
+      ],
+      "stop_price": 132.174572,
+      "target_price": 162.820856,
+      "score": 4.582,
+      "components": {
+        "momentum": -1.136350548633372,
+        "regime": 0.0,
+        "news": 3.896976954680151,
+        "defensive": 0.0
+      },
+      "component_text": "momentum -1.14, regime +0.00, news +3.90, defensive +0.00",
+      "weights": {
+        "momentum": 1.1116,
+        "regime": 0.741,
+        "news": 1.5,
+        "defensive": 0.9032
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 -1.14, 뉴스 +3.90 / 연결 뉴스: AI 신약개발 확산에 커지는 ‘바이오 소부장’⋯K바이오 기회 잡나 2026.12.14; 9 일 FOMC 에서 연준은 만장일치로 기준금리를 25bp 인상(4.00~4.25%)함과 동시에 ‘27 년 말 정책금리 중간값을 4.6%로 상향하며 추가 50bp 긴축을 시사. 이번 주에는 11 월 PPI(15 일)",
+      "news_evidence": [
+        {
+          "title": "AI 신약개발 확산에 커지는 ‘바이오 소부장’⋯K바이오 기회 잡나 2026.12.14",
+          "urls": [
+            "https://etoday.co.kr/news/view/2658326",
+            "https://t.me/aicorporateanalysisdeepdive/14651"
+          ],
+          "last_seen": "2026-12-14T03:10:40+00:00"
+        },
+        {
+          "title": "9 일 FOMC 에서 연준은 만장일치로 기준금리를 25bp 인상(4.00~4.25%)함과 동시에 ‘27 년 말 정책금리 중간값을 4.6%로 상향하며 추가 50bp 긴축을 시사. 이번 주에는 11 월 PPI(15 일)",
+          "urls": [
+            "https://bbn.kiwoom.com/rfTP815",
+            "https://invest.kiwoom.com/inv/no/3176"
+          ],
+          "last_seen": "2026-12-14T04:08:18+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "75d5095f4ba0d884",
+      "created_at": "2026-12-14T13:33:13+09:00",
+      "slot": "evening",
+      "ticker": "SOXX",
+      "asset": "미국 반도체",
+      "direction": "LONG",
+      "entry_price": 133.75,
+      "entry_zone": [
+        133.08125,
+        134.41875
+      ],
+      "stop_price": 123.05,
+      "target_price": 155.15,
+      "score": 4.501,
+      "components": {
+        "momentum": -1.3189314283010751,
+        "regime": 0.0,
+        "news": 3.9782218200005217,
+        "defensive": 0.0
+      },
+      "component_text": "momentum -1.32, regime +0.00, news +3.98, defensive +0.00",
+      "weights": {
+        "momentum": 1.1116,
+        "regime": 0.741,
+        "news": 1.5,
+        "defensive": 0.9032
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 -1.32, 뉴스 +3.98 / 연결 뉴스: AI 신약개발 확산에 커지는 ‘바이오 소부장’⋯K바이오 기회 잡나 2026.12.14; 9 일 FOMC 에서 연준은 만장일치로 기준금리를 25bp 인상(4.00~4.25%)함과 동시에 ‘27 년 말 정책금리 중간값을 4.6%로 상향하며 추가 50bp 긴축을 시사. 이번 주에는 11 월 PPI(15 일)",
+      "news_evidence": [
+        {
+          "title": "AI 신약개발 확산에 커지는 ‘바이오 소부장’⋯K바이오 기회 잡나 2026.12.14",
+          "urls": [
+            "https://etoday.co.kr/news/view/2658326",
+            "https://t.me/aicorporateanalysisdeepdive/14651"
+          ],
+          "last_seen": "2026-12-14T03:10:40+00:00"
+        },
+        {
+          "title": "9 일 FOMC 에서 연준은 만장일치로 기준금리를 25bp 인상(4.00~4.25%)함과 동시에 ‘27 년 말 정책금리 중간값을 4.6%로 상향하며 추가 50bp 긴축을 시사. 이번 주에는 11 월 PPI(15 일)",
+          "urls": [
+            "https://bbn.kiwoom.com/rfTP815",
+            "https://invest.kiwoom.com/inv/no/3176"
+          ],
+          "last_seen": "2026-12-14T04:08:18+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "fd8ee12f248257bd",
+      "created_at": "2026-12-14T13:33:13+09:00",
+      "slot": "evening",
+      "ticker": "TLT",
+      "asset": "미국 장기국채",
+      "direction": "LONG",
+      "entry_price": 81.78,
+      "entry_zone": [
+        81.3711,
+        82.1889
+      ],
+      "stop_price": 80.1444,
+      "target_price": 85.0512,
+      "score": 1.563,
+      "components": {
+        "momentum": 0.7037498663155446,
+        "regime": 0.2,
+        "news": 0.0,
+        "defensive": 0.7
+      },
+      "component_text": "momentum +0.70, regime +0.20, news +0.00, defensive +0.70",
+      "weights": {
+        "momentum": 1.1116,
+        "regime": 0.741,
+        "news": 1.5,
+        "defensive": 0.9032
+      },
+      "reason": "글로벌 레짐 +0.20, 모멘텀 +0.70, 뉴스 +0.00",
+      "news_evidence": [],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
       "learned_24h": false
     }
   ]
