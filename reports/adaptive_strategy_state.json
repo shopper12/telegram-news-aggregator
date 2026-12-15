@@ -1,46 +1,46 @@
 {
   "version": 2,
-  "updated_at": "2026-12-15T03:27:24+09:00",
+  "updated_at": "2026-12-15T19:30:55+09:00",
   "weights": {
-    "momentum": 1.1113,
-    "regime": 0.7398,
+    "momentum": 1.1112,
+    "regime": 0.7393,
     "news": 1.5,
-    "defensive": 0.902
+    "defensive": 0.901
   },
   "stats": {
-    "evaluated_24h": 387,
-    "wins_24h": 139,
-    "losses_24h": 106,
+    "evaluated_24h": 393,
+    "wins_24h": 141,
+    "losses_24h": 110,
     "flat_24h": 142,
-    "average_return_24h_pct": 0.1468,
-    "average_win_24h_pct": 1.7455,
-    "average_loss_24h_pct": -1.7542,
-    "payoff_ratio_24h": 0.995,
-    "max_drawdown_24h_pct": 35.6949,
+    "average_return_24h_pct": 0.0574,
+    "average_win_24h_pct": 1.727,
+    "average_loss_24h_pct": -2.0099,
+    "payoff_ratio_24h": 0.8592,
+    "max_drawdown_24h_pct": 54.8341,
     "weight_adjustment_active": true,
     "weight_min_samples": 200,
     "weight_max_step": 0.05
   },
   "asset_stats": {
     "QQQ": {
-      "evaluated": 66,
+      "evaluated": 67,
       "wins": 25,
-      "average_return_pct": 0.14
+      "average_return_pct": 0.1207
     },
     "SOXX": {
-      "evaluated": 77,
+      "evaluated": 78,
       "wins": 27,
-      "average_return_pct": 0.0409
+      "average_return_pct": 0.005
     },
     "GLD": {
-      "evaluated": 59,
-      "wins": 22,
-      "average_return_pct": 0.1214
+      "evaluated": 60,
+      "wins": 23,
+      "average_return_pct": 0.1249
     },
     "EWY": {
-      "evaluated": 94,
+      "evaluated": 96,
       "wins": 34,
-      "average_return_pct": 0.1485
+      "average_return_pct": -0.18
     },
     "USO": {
       "evaluated": 43,
@@ -58,17 +58,17 @@
       "average_return_pct": -0.015
     },
     "TLT": {
-      "evaluated": 15,
-      "wins": 4,
-      "average_return_pct": -0.0099
+      "evaluated": 16,
+      "wins": 5,
+      "average_return_pct": 0.0251
     }
   },
   "last_run": {
-    "timestamp": "2026-12-15T03:27:24+09:00",
+    "timestamp": "2026-12-15T19:30:55+09:00",
     "kind": "regular",
     "slot": null,
     "regime": "risk_off",
-    "regime_score": -0.774,
+    "regime_score": -0.971,
     "recommendation_ids": []
   }
 }
