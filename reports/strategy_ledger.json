@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T19:30:55+09:00",
+  "updated_at": "2026-12-15T19:58:39+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -28187,6 +28187,53 @@
       "closed_at": "2026-12-15T19:30:55+09:00",
       "final_return_pct": -15.325,
       "learned_at": "2026-12-15T19:30:55+09:00"
+    },
+    {
+      "id": "7683c569e3144c00",
+      "created_at": "2026-12-15T19:58:39+09:00",
+      "slot": "evening",
+      "ticker": "TLT",
+      "asset": "미국 장기국채",
+      "direction": "LONG",
+      "entry_price": 82.17,
+      "entry_zone": [
+        81.75915,
+        82.58085
+      ],
+      "stop_price": 80.5266,
+      "target_price": 85.4568,
+      "score": 2.442,
+      "components": {
+        "momentum": 0.8668908415477414,
+        "regime": 2.0,
+        "news": 0.0,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +0.87, regime +2.00, news +0.00, defensive +0.00",
+      "weights": {
+        "momentum": 1.1112,
+        "regime": 0.7393,
+        "news": 1.5,
+        "defensive": 0.901
+      },
+      "reason": "글로벌 레짐 +2.00, 모멘텀 +0.87, 뉴스 +0.00 / 연결 뉴스: 🔔 日 자민당, 국채·머니마켓펀드 토큰화 일정 요구 https://dreago.kr/news/c65229",
+      "news_evidence": [
+        {
+          "title": "🔔 日 자민당, 국채·머니마켓펀드 토큰화 일정 요구 https://dreago.kr/news/c65229",
+          "urls": [
+            "https://dreago.kr/news/c65229",
+            "https://t.me/dreago_news_ch/334135"
+          ],
+          "last_seen": "2026-12-15T09:30:28+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
     }
   ]
 }
