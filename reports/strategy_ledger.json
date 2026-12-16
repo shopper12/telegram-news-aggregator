@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T16:02:04+09:00",
+  "updated_at": "2026-12-16T19:05:41+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -27697,7 +27697,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-14T11:37:50+09:00",
@@ -27708,10 +27708,18 @@
           "evaluated_at": "2026-12-14T19:17:43+09:00",
           "price": 642.55,
           "return_pct": 0.3091
+        },
+        "72h": {
+          "evaluated_at": "2026-12-16T19:05:41+09:00",
+          "price": 633.4,
+          "return_pct": -1.1193
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-14T19:17:43+09:00"
+      "learned_at": "2026-12-14T19:17:43+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-16T19:05:41+09:00",
+      "final_return_pct": -1.1193
     },
     {
       "id": "5b541592ee94e734",
@@ -27763,7 +27771,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-14T11:37:50+09:00",
@@ -27774,10 +27782,18 @@
           "evaluated_at": "2026-12-14T19:17:43+09:00",
           "price": 133.68,
           "return_pct": -0.0523
+        },
+        "72h": {
+          "evaluated_at": "2026-12-16T19:05:41+09:00",
+          "price": 131.57,
+          "return_pct": -1.6299
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-14T19:17:43+09:00"
+      "learned_at": "2026-12-14T19:17:43+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-16T19:05:41+09:00",
+      "final_return_pct": -1.6299
     },
     {
       "id": "d9e9bc79846cb9f8",
@@ -27813,7 +27829,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-14T11:37:50+09:00",
@@ -27824,10 +27840,18 @@
           "evaluated_at": "2026-12-14T19:17:43+09:00",
           "price": 81.8,
           "return_pct": 0.0245
+        },
+        "72h": {
+          "evaluated_at": "2026-12-16T19:05:41+09:00",
+          "price": 82.2,
+          "return_pct": 0.5136
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-14T19:17:43+09:00"
+      "learned_at": "2026-12-14T19:17:43+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-16T19:05:41+09:00",
+      "final_return_pct": 0.5136
     },
     {
       "id": "6e61cefb590b2df1",
@@ -28321,6 +28345,163 @@
         }
       ],
       "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "ca722952a106d560",
+      "created_at": "2026-12-16T19:05:41+09:00",
+      "slot": "morning",
+      "ticker": "SOXX",
+      "asset": "미국 반도체",
+      "direction": "LONG",
+      "entry_price": 131.57,
+      "entry_zone": [
+        130.91215,
+        132.22785
+      ],
+      "stop_price": 121.0444,
+      "target_price": 152.6212,
+      "score": 3.476,
+      "components": {
+        "momentum": -0.9404213384553878,
+        "regime": -2.0,
+        "news": 4.0,
+        "defensive": 0.0
+      },
+      "component_text": "momentum -0.94, regime -2.00, news +4.00, defensive +0.00",
+      "weights": {
+        "momentum": 1.1112,
+        "regime": 0.7393,
+        "news": 1.5,
+        "defensive": 0.901
+      },
+      "reason": "글로벌 레짐 -2.00, 모멘텀 -0.94, 뉴스 +4.00 / 연결 뉴스: 성호전자 \"자회사 ADS테크, 올해 신규수주 876억…CPO 사업확대\" 에브리봇모빌리티, 싱가포르 자율주행 모빌리티 'ev1' 국내 출시…\"AI 모빌리티 본격화\" 삼성이 투자한 美 다중암 혈액검사 FDA 승인… 정밀; ▶️ 12월 16일 증권사 보고서, 뉴스, 특징주 전문가를 위한 기업분석서비스 YEOUIDONEWS.COM 광고. 제휴문의 ht…",
+      "news_evidence": [
+        {
+          "title": "성호전자 \"자회사 ADS테크, 올해 신규수주 876억…CPO 사업확대\" 에브리봇모빌리티, 싱가포르 자율주행 모빌리티 'ev1' 국내 출시…\"AI 모빌리티 본격화\" 삼성이 투자한 美 다중암 혈액검사 FDA 승인… 정밀",
+          "urls": [
+            "http://newsprime.co.kr/news/article.html?no=759501",
+            "http://seoulsos.com"
+          ],
+          "last_seen": "2026-12-16T06:46:06+00:00"
+        },
+        {
+          "title": "▶️ 12월 16일 증권사 보고서, 뉴스, 특징주 전문가를 위한 기업분석서비스 YEOUIDONEWS.COM 광고. 제휴문의 ht…",
+          "urls": [
+            "http://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355554",
+            "https://asiatoday.co.kr/kn/view.php?key=20261216010006435"
+          ],
+          "last_seen": "2026-12-16T06:46:06+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "b61bb1c83f7d3852",
+      "created_at": "2026-12-16T19:05:41+09:00",
+      "slot": "morning",
+      "ticker": "QQQ",
+      "asset": "나스닥100",
+      "direction": "LONG",
+      "entry_price": 633.4,
+      "entry_zone": [
+        630.233,
+        636.567
+      ],
+      "stop_price": 606.439551,
+      "target_price": 687.320899,
+      "score": 3.438,
+      "components": {
+        "momentum": -0.9749101514552998,
+        "regime": -2.0,
+        "news": 4.0,
+        "defensive": 0.0
+      },
+      "component_text": "momentum -0.97, regime -2.00, news +4.00, defensive +0.00",
+      "weights": {
+        "momentum": 1.1112,
+        "regime": 0.7393,
+        "news": 1.5,
+        "defensive": 0.901
+      },
+      "reason": "글로벌 레짐 -2.00, 모멘텀 -0.97, 뉴스 +4.00 / 연결 뉴스: 성호전자 \"자회사 ADS테크, 올해 신규수주 876억…CPO 사업확대\" 에브리봇모빌리티, 싱가포르 자율주행 모빌리티 'ev1' 국내 출시…\"AI 모빌리티 본격화\" 삼성이 투자한 美 다중암 혈액검사 FDA 승인… 정밀; ▶️ 12월 16일 증권사 보고서, 뉴스, 특징주 전문가를 위한 기업분석서비스 YEOUIDONEWS.COM 광고. 제휴문의 ht…",
+      "news_evidence": [
+        {
+          "title": "성호전자 \"자회사 ADS테크, 올해 신규수주 876억…CPO 사업확대\" 에브리봇모빌리티, 싱가포르 자율주행 모빌리티 'ev1' 국내 출시…\"AI 모빌리티 본격화\" 삼성이 투자한 美 다중암 혈액검사 FDA 승인… 정밀",
+          "urls": [
+            "http://newsprime.co.kr/news/article.html?no=759501",
+            "http://seoulsos.com"
+          ],
+          "last_seen": "2026-12-16T06:46:06+00:00"
+        },
+        {
+          "title": "▶️ 12월 16일 증권사 보고서, 뉴스, 특징주 전문가를 위한 기업분석서비스 YEOUIDONEWS.COM 광고. 제휴문의 ht…",
+          "urls": [
+            "http://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355554",
+            "https://asiatoday.co.kr/kn/view.php?key=20261216010006435"
+          ],
+          "last_seen": "2026-12-16T06:46:06+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "6db642a36cf750e9",
+      "created_at": "2026-12-16T19:05:41+09:00",
+      "slot": "morning",
+      "ticker": "TLT",
+      "asset": "미국 장기국채",
+      "direction": "LONG",
+      "entry_price": 82.2,
+      "entry_zone": [
+        81.789,
+        82.611
+      ],
+      "stop_price": 80.556,
+      "target_price": 85.488,
+      "score": 2.11,
+      "components": {
+        "momentum": 0.7211044736436889,
+        "regime": 2.0,
+        "news": -0.11327621279944446,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +0.72, regime +2.00, news -0.11, defensive +0.00",
+      "weights": {
+        "momentum": 1.1112,
+        "regime": 0.7393,
+        "news": 1.5,
+        "defensive": 0.901
+      },
+      "reason": "글로벌 레짐 +2.00, 모멘텀 +0.72, 뉴스 -0.11 / 연결 뉴스: 🔔 LPL파이낸셜, AI 투자 둔화에 美 국채금리 하락 가능성 https://dreago.kr/news/0a9cb2",
+      "news_evidence": [
+        {
+          "title": "🔔 LPL파이낸셜, AI 투자 둔화에 美 국채금리 하락 가능성 https://dreago.kr/news/0a9cb2",
+          "urls": [
+            "https://dreago.kr/news/0a9cb2",
+            "https://t.me/dreago_news_ch/335112"
+          ],
+          "last_seen": "2026-12-16T06:41:26+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
