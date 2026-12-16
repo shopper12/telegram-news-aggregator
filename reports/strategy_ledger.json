@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T06:33:02+09:00",
+  "updated_at": "2026-12-17T06:57:06+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -28537,6 +28537,152 @@
           "return_pct": -0.809
         }
       },
+      "learned_24h": false
+    },
+    {
+      "id": "d9cf434b6696fc90",
+      "created_at": "2026-12-17T06:57:06+09:00",
+      "slot": "evening",
+      "ticker": "SOXX",
+      "asset": "미국 반도체",
+      "direction": "LONG",
+      "entry_price": 137.32,
+      "entry_zone": [
+        136.6334,
+        138.0066
+      ],
+      "stop_price": 126.3344,
+      "target_price": 159.2912,
+      "score": 4.257,
+      "components": {
+        "momentum": 0.16569390901849212,
+        "regime": -2.0,
+        "news": 4.0,
+        "defensive": -0.5
+      },
+      "component_text": "momentum +0.17, regime -2.00, news +4.00, defensive -0.50",
+      "weights": {
+        "momentum": 1.1111,
+        "regime": 0.7386,
+        "news": 1.5,
+        "defensive": 0.9
+      },
+      "reason": "글로벌 레짐 -2.00, 모멘텀 +0.17, 뉴스 +4.00 / 연결 뉴스: 미국 기업 섹터별 소식 정리; 반도체 급반등에 나스닥 +1.48%, 필라델피아 반도체 +5.99%…마이크론 +7.8%·AMD +9.3% AI 관련 매출 전망을 약 $27.6B(+92%)로 제시함. 보우만 이사(투표권)는 「물가 둔화가 지난 2년간",
+      "news_evidence": [
+        {
+          "title": "미국 기업 섹터별 소식 정리",
+          "urls": [
+            "https://t.me/insidertracking/71871"
+          ],
+          "last_seen": "2026-12-16T21:16:38+00:00"
+        },
+        {
+          "title": "반도체 급반등에 나스닥 +1.48%, 필라델피아 반도체 +5.99%…마이크론 +7.8%·AMD +9.3% AI 관련 매출 전망을 약 $27.6B(+92%)로 제시함. 보우만 이사(투표권)는 「물가 둔화가 지난 2년간",
+          "urls": [
+            "https://t.me/aicorporateanalysisdeepdive/14750",
+            "https://t.me/insidertracking/71865"
+          ],
+          "last_seen": "2026-12-16T21:39:10+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "53e073e4caa7879f",
+      "created_at": "2026-12-17T06:57:06+09:00",
+      "slot": "evening",
+      "ticker": "QQQ",
+      "asset": "나스닥100",
+      "direction": "LONG",
+      "entry_price": 639.99,
+      "entry_zone": [
+        636.79005,
+        643.18995
+      ],
+      "stop_price": 612.990171,
+      "target_price": 693.989658,
+      "score": 2.797,
+      "components": {
+        "momentum": -1.1486046561943286,
+        "regime": -2.0,
+        "news": 4.0,
+        "defensive": -0.5
+      },
+      "component_text": "momentum -1.15, regime -2.00, news +4.00, defensive -0.50",
+      "weights": {
+        "momentum": 1.1111,
+        "regime": 0.7386,
+        "news": 1.5,
+        "defensive": 0.9
+      },
+      "reason": "글로벌 레짐 -2.00, 모멘텀 -1.15, 뉴스 +4.00 / 연결 뉴스: 미국 기업 섹터별 소식 정리; 반도체 급반등에 나스닥 +1.48%, 필라델피아 반도체 +5.99%…마이크론 +7.8%·AMD +9.3% AI 관련 매출 전망을 약 $27.6B(+92%)로 제시함. 보우만 이사(투표권)는 「물가 둔화가 지난 2년간",
+      "news_evidence": [
+        {
+          "title": "미국 기업 섹터별 소식 정리",
+          "urls": [
+            "https://t.me/insidertracking/71871"
+          ],
+          "last_seen": "2026-12-16T21:16:38+00:00"
+        },
+        {
+          "title": "반도체 급반등에 나스닥 +1.48%, 필라델피아 반도체 +5.99%…마이크론 +7.8%·AMD +9.3% AI 관련 매출 전망을 약 $27.6B(+92%)로 제시함. 보우만 이사(투표권)는 「물가 둔화가 지난 2년간",
+          "urls": [
+            "https://t.me/aicorporateanalysisdeepdive/14750",
+            "https://t.me/insidertracking/71865"
+          ],
+          "last_seen": "2026-12-16T21:39:10+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "21fc80ddb51ee943",
+      "created_at": "2026-12-17T06:57:06+09:00",
+      "slot": "evening",
+      "ticker": "UUP",
+      "asset": "달러",
+      "direction": "LONG",
+      "entry_price": 30.48,
+      "entry_zone": [
+        30.3276,
+        30.6324
+      ],
+      "stop_price": 29.8704,
+      "target_price": 31.6992,
+      "score": 2.687,
+      "components": {
+        "momentum": 1.0886859038686114,
+        "regime": 2.0,
+        "news": 0.0,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +1.09, regime +2.00, news +0.00, defensive +0.00",
+      "weights": {
+        "momentum": 1.1111,
+        "regime": 0.7386,
+        "news": 1.5,
+        "defensive": 0.9
+      },
+      "reason": "글로벌 레짐 +2.00, 모멘텀 +1.09, 뉴스 +0.00",
+      "news_evidence": [],
+      "price_source": "Yahoo Finance extended-hours",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
       "learned_24h": false
     }
   ]
