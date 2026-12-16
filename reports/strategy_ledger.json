@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T15:17:20+09:00",
+  "updated_at": "2026-12-16T15:48:24+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -28271,6 +28271,61 @@
           "return_pct": 0.0791
         }
       },
+      "learned_24h": false
+    },
+    {
+      "id": "629ff9d31a72976b",
+      "created_at": "2026-12-16T15:48:24+09:00",
+      "slot": "evening",
+      "ticker": "TLT",
+      "asset": "미국 장기국채",
+      "direction": "LONG",
+      "entry_price": 82.33,
+      "entry_zone": [
+        81.91835,
+        82.74165
+      ],
+      "stop_price": 80.6834,
+      "target_price": 85.6232,
+      "score": 2.864,
+      "components": {
+        "momentum": 0.5970126500863611,
+        "regime": 2.0,
+        "news": -0.11941807430555555,
+        "defensive": 1.0
+      },
+      "component_text": "momentum +0.60, regime +2.00, news -0.12, defensive +1.00",
+      "weights": {
+        "momentum": 1.1112,
+        "regime": 0.7393,
+        "news": 1.5,
+        "defensive": 0.901
+      },
+      "reason": "글로벌 레짐 +2.00, 모멘텀 +0.60, 뉴스 -0.12 / 연결 뉴스: 🔔 LPL파이낸셜, AI 투자 둔화에 美 국채금리 하락 가능성 https://dreago.kr/news/0a9cb2; 🔔 日 자민당, 국채·머니마켓펀드 토큰화 일정 요구 https://dreago.kr/news/c65229",
+      "news_evidence": [
+        {
+          "title": "🔔 LPL파이낸셜, AI 투자 둔화에 美 국채금리 하락 가능성 https://dreago.kr/news/0a9cb2",
+          "urls": [
+            "https://dreago.kr/news/0a9cb2",
+            "https://t.me/dreago_news_ch/335112"
+          ],
+          "last_seen": "2026-12-16T06:41:26+00:00"
+        },
+        {
+          "title": "🔔 日 자민당, 국채·머니마켓펀드 토큰화 일정 요구 https://dreago.kr/news/c65229",
+          "urls": [
+            "https://dreago.kr/news/c65229",
+            "https://t.me/dreago_news_ch/334135"
+          ],
+          "last_seen": "2026-12-15T09:30:28+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
       "learned_24h": false
     }
   ]
