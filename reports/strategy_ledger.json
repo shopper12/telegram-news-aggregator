@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T03:10:03+09:00",
+  "updated_at": "2026-12-18T03:35:54+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -28940,6 +28940,112 @@
           "return_pct": 0.5735
         }
       },
+      "learned_24h": false
+    },
+    {
+      "id": "d23040a6e3defdb3",
+      "created_at": "2026-12-18T03:35:54+09:00",
+      "slot": "evening",
+      "ticker": "SOXX",
+      "asset": "미국 반도체",
+      "direction": "LONG",
+      "entry_price": 147.255,
+      "entry_zone": [
+        146.518725,
+        147.991275
+      ],
+      "stop_price": 135.4746,
+      "target_price": 170.8158,
+      "score": 10.058,
+      "components": {
+        "momentum": 4.0,
+        "regime": 2.0,
+        "news": 3.0594566146828703,
+        "defensive": -0.5
+      },
+      "component_text": "momentum +4.00, regime +2.00, news +3.06, defensive -0.50",
+      "weights": {
+        "momentum": 1.1109,
+        "regime": 0.7371,
+        "news": 1.5,
+        "defensive": 0.8988
+      },
+      "reason": "글로벌 레짐 +2.00, 모멘텀 +4.00, 뉴스 +3.06 / 연결 뉴스: 오코 – 미국 연방 에너지 규제 위원회(FERC)는 최근 오픈AI가 뉴멕시코에 건설 중인 1,650억 달러 규모의 프로젝트 주피…; 오코 – 미국 연방 에너지 규제 위원회",
+      "news_evidence": [
+        {
+          "title": "오코 – 미국 연방 에너지 규제 위원회(FERC)는 최근 오픈AI가 뉴멕시코에 건설 중인 1,650억 달러 규모의 프로젝트 주피…",
+          "urls": [
+            "https://t.me/FastStockNewsUSA/25393"
+          ],
+          "last_seen": "2026-12-17T18:08:01+00:00"
+        },
+        {
+          "title": "오코 – 미국 연방 에너지 규제 위원회",
+          "urls": [
+            "https://t.me/FastStockNewsUSA/25393"
+          ],
+          "last_seen": "2026-12-17T18:08:01+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "d62f7202ef17172b",
+      "created_at": "2026-12-18T03:35:54+09:00",
+      "slot": "evening",
+      "ticker": "QQQ",
+      "asset": "나스닥100",
+      "direction": "LONG",
+      "entry_price": 665.265,
+      "entry_zone": [
+        661.938675,
+        668.591325
+      ],
+      "stop_price": 635.455644,
+      "target_price": 724.883712,
+      "score": 7.424,
+      "components": {
+        "momentum": 1.9700943606284453,
+        "regime": 2.0,
+        "news": 2.807077251677986,
+        "defensive": -0.5
+      },
+      "component_text": "momentum +1.97, regime +2.00, news +2.81, defensive -0.50",
+      "weights": {
+        "momentum": 1.1109,
+        "regime": 0.7371,
+        "news": 1.5,
+        "defensive": 0.8988
+      },
+      "reason": "글로벌 레짐 +2.00, 모멘텀 +1.97, 뉴스 +2.81 / 연결 뉴스: 오코 – 미국 연방 에너지 규제 위원회(FERC)는 최근 오픈AI가 뉴멕시코에 건설 중인 1,650억 달러 규모의 프로젝트 주피…; 오코 – 미국 연방 에너지 규제 위원회",
+      "news_evidence": [
+        {
+          "title": "오코 – 미국 연방 에너지 규제 위원회(FERC)는 최근 오픈AI가 뉴멕시코에 건설 중인 1,650억 달러 규모의 프로젝트 주피…",
+          "urls": [
+            "https://t.me/FastStockNewsUSA/25393"
+          ],
+          "last_seen": "2026-12-17T18:08:01+00:00"
+        },
+        {
+          "title": "오코 – 미국 연방 에너지 규제 위원회",
+          "urls": [
+            "https://t.me/FastStockNewsUSA/25393"
+          ],
+          "last_seen": "2026-12-17T18:08:01+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
       "learned_24h": false
     }
   ]
