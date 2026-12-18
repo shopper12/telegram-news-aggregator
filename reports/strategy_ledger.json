@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T03:55:07+09:00",
+  "updated_at": "2026-12-18T10:40:15+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -28654,9 +28654,15 @@
           "evaluated_at": "2026-12-17T13:31:38+09:00",
           "price": 136.84,
           "return_pct": -0.3495
+        },
+        "24h": {
+          "evaluated_at": "2026-12-18T10:40:15+09:00",
+          "price": 145.4956,
+          "return_pct": 5.9537
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-18T10:40:15+09:00"
     },
     {
       "id": "53e073e4caa7879f",
@@ -28714,9 +28720,15 @@
           "evaluated_at": "2026-12-17T13:31:38+09:00",
           "price": 638.94,
           "return_pct": -0.1641
+        },
+        "24h": {
+          "evaluated_at": "2026-12-18T10:40:15+09:00",
+          "price": 662.54,
+          "return_pct": 3.5235
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-18T10:40:15+09:00"
     },
     {
       "id": "21fc80ddb51ee943",
@@ -28758,9 +28770,15 @@
           "evaluated_at": "2026-12-17T13:31:38+09:00",
           "price": 30.5,
           "return_pct": 0.0656
+        },
+        "24h": {
+          "evaluated_at": "2026-12-18T10:40:15+09:00",
+          "price": 30.34,
+          "return_pct": -0.4593
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-18T10:40:15+09:00"
     },
     {
       "id": "3e8c1eb511be3730",
@@ -28992,7 +29010,13 @@
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
       "status": "open",
-      "evaluations": {},
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2026-12-18T10:40:15+09:00",
+          "price": 145.4956,
+          "return_pct": -1.1948
+        }
+      },
       "learned_24h": false
     },
     {
@@ -29041,6 +29065,122 @@
         }
       ],
       "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2026-12-18T10:40:15+09:00",
+          "price": 662.54,
+          "return_pct": -0.4096
+        }
+      },
+      "learned_24h": false
+    },
+    {
+      "id": "0fcfe82b2af907f0",
+      "created_at": "2026-12-18T10:40:15+09:00",
+      "slot": "morning",
+      "ticker": "SOXX",
+      "asset": "미국 반도체",
+      "direction": "LONG",
+      "entry_price": 145.4956,
+      "entry_zone": [
+        144.768122,
+        146.223078
+      ],
+      "stop_price": 133.855952,
+      "target_price": 168.774896,
+      "score": 8.357,
+      "components": {
+        "momentum": 2.5265832984408374,
+        "regime": 0.0,
+        "news": 4.0,
+        "defensive": -0.5
+      },
+      "component_text": "momentum +2.53, regime +0.00, news +4.00, defensive -0.50",
+      "weights": {
+        "momentum": 1.1106,
+        "regime": 0.7351,
+        "news": 1.5,
+        "defensive": 0.8975
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +2.53, 뉴스 +4.00 / 연결 뉴스: [현대차증권 전기전자/디스플레이 김종배] LG전자 BUY/TP 260,000원(유지/유지) 신사업에 대한 윤곽이 보이기 시작 ■…; 이번주 국장에 체크해야 할 한가지가 있다면? A/S — 마이크론 실적 결과 2026.12.18",
+      "news_evidence": [
+        {
+          "title": "[현대차증권 전기전자/디스플레이 김종배] LG전자 BUY/TP 260,000원(유지/유지) 신사업에 대한 윤곽이 보이기 시작 ■…",
+          "urls": [
+            "https://buly.kr/YhvHek",
+            "https://t.me/YeouidoStory2/121304"
+          ],
+          "last_seen": "2026-12-17T23:51:11+00:00"
+        },
+        {
+          "title": "이번주 국장에 체크해야 할 한가지가 있다면? A/S — 마이크론 실적 결과 2026.12.18",
+          "urls": [
+            "https://blog.naver.com/ranto28/224521205606",
+            "https://t.me/aicorporateanalysisdeepdive/14811"
+          ],
+          "last_seen": "2026-12-18T00:31:03+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "a5743579bbb539da",
+      "created_at": "2026-12-18T10:40:15+09:00",
+      "slot": "morning",
+      "ticker": "QQQ",
+      "asset": "나스닥100",
+      "direction": "LONG",
+      "entry_price": 662.54,
+      "entry_zone": [
+        659.2273,
+        665.8527
+      ],
+      "stop_price": 633.85104,
+      "target_price": 719.917919,
+      "score": 5.907,
+      "components": {
+        "momentum": 0.32055372128656656,
+        "regime": 0.0,
+        "news": 4.0,
+        "defensive": -0.5
+      },
+      "component_text": "momentum +0.32, regime +0.00, news +4.00, defensive -0.50",
+      "weights": {
+        "momentum": 1.1106,
+        "regime": 0.7351,
+        "news": 1.5,
+        "defensive": 0.8975
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +0.32, 뉴스 +4.00 / 연결 뉴스: [현대차증권 전기전자/디스플레이 김종배] LG전자 BUY/TP 260,000원(유지/유지) 신사업에 대한 윤곽이 보이기 시작 ■…; 이번주 국장에 체크해야 할 한가지가 있다면? A/S — 마이크론 실적 결과 2026.12.18",
+      "news_evidence": [
+        {
+          "title": "[현대차증권 전기전자/디스플레이 김종배] LG전자 BUY/TP 260,000원(유지/유지) 신사업에 대한 윤곽이 보이기 시작 ■…",
+          "urls": [
+            "https://buly.kr/YhvHek",
+            "https://t.me/YeouidoStory2/121304"
+          ],
+          "last_seen": "2026-12-17T23:51:11+00:00"
+        },
+        {
+          "title": "이번주 국장에 체크해야 할 한가지가 있다면? A/S — 마이크론 실적 결과 2026.12.18",
+          "urls": [
+            "https://blog.naver.com/ranto28/224521205606",
+            "https://t.me/aicorporateanalysisdeepdive/14811"
+          ],
+          "last_seen": "2026-12-18T00:31:03+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,

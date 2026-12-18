@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "updated_at": "2026-12-18T03:55:07+09:00",
+  "updated_at": "2026-12-18T10:40:15+09:00",
   "weights": {
-    "momentum": 1.1109,
-    "regime": 0.7371,
+    "momentum": 1.1106,
+    "regime": 0.7351,
     "news": 1.5,
-    "defensive": 0.8988
+    "defensive": 0.8975
   },
   "stats": {
-    "evaluated_24h": 398,
-    "wins_24h": 143,
-    "losses_24h": 113,
+    "evaluated_24h": 401,
+    "wins_24h": 145,
+    "losses_24h": 114,
     "flat_24h": 142,
-    "average_return_24h_pct": 0.0728,
-    "average_win_24h_pct": 1.7748,
-    "average_loss_24h_pct": -1.9909,
-    "payoff_ratio_24h": 0.8915,
+    "average_return_24h_pct": 0.0948,
+    "average_win_24h_pct": 1.8157,
+    "average_loss_24h_pct": -1.9774,
+    "payoff_ratio_24h": 0.9182,
     "max_drawdown_24h_pct": 55.9126,
     "weight_adjustment_active": true,
     "weight_min_samples": 200,
@@ -23,14 +23,14 @@
   },
   "asset_stats": {
     "QQQ": {
-      "evaluated": 68,
-      "wins": 26,
-      "average_return_pct": 0.1601
+      "evaluated": 69,
+      "wins": 27,
+      "average_return_pct": 0.2088
     },
     "SOXX": {
-      "evaluated": 79,
-      "wins": 28,
-      "average_return_pct": 0.0998
+      "evaluated": 80,
+      "wins": 29,
+      "average_return_pct": 0.173
     },
     "GLD": {
       "evaluated": 60,
@@ -53,9 +53,9 @@
       "average_return_pct": 0.5538
     },
     "UUP": {
-      "evaluated": 16,
+      "evaluated": 17,
       "wins": 4,
-      "average_return_pct": -0.015
+      "average_return_pct": -0.0411
     },
     "TLT": {
       "evaluated": 19,
@@ -64,11 +64,14 @@
     }
   },
   "last_run": {
-    "timestamp": "2026-12-18T03:55:07+09:00",
-    "kind": "regular",
-    "slot": null,
-    "regime": "risk_on",
-    "regime_score": 1.154,
-    "recommendation_ids": []
+    "timestamp": "2026-12-18T10:40:15+09:00",
+    "kind": "strategy_morning",
+    "slot": "morning",
+    "regime": "mixed",
+    "regime_score": -0.163,
+    "recommendation_ids": [
+      "0fcfe82b2af907f0",
+      "a5743579bbb539da"
+    ]
   }
 }
