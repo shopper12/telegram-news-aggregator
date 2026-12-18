@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T02:58:12+09:00",
+  "updated_at": "2026-12-19T03:17:59+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -29222,6 +29222,152 @@
           "return_pct": 0.163
         }
       },
+      "learned_24h": false
+    },
+    {
+      "id": "39dcec8d5359d84c",
+      "created_at": "2026-12-19T03:17:59+09:00",
+      "slot": "evening",
+      "ticker": "SOXX",
+      "asset": "미국 반도체",
+      "direction": "LONG",
+      "entry_price": 148.096,
+      "entry_zone": [
+        147.35552,
+        148.83648
+      ],
+      "stop_price": 136.24832,
+      "target_price": 171.79136,
+      "score": 7.232,
+      "components": {
+        "momentum": 3.1231296880302564,
+        "regime": 0.0,
+        "news": 2.5097663257420595,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +3.12, regime +0.00, news +2.51, defensive +0.00",
+      "weights": {
+        "momentum": 1.1101,
+        "regime": 0.7331,
+        "news": 1.5,
+        "defensive": 0.8961
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +3.12, 뉴스 +2.51 / 연결 뉴스: 국내 주식 마감 시황; : 양사는 차세대 GPU ‘루빈(Rubin)’용 FC-BGA 샘플 투입식을 개최하고, 2027년 양산 예정인 기판의 샘플 발주를 공식화 : 이번 행사는 지난 10월 체결한 양사의 장기 공급계약에 따른 후속 조치 이미",
+      "news_evidence": [
+        {
+          "title": "국내 주식 마감 시황",
+          "urls": [
+            "https://t.me/chel3337/36854"
+          ],
+          "last_seen": "2026-12-18T10:05:52+00:00"
+        },
+        {
+          "title": ": 양사는 차세대 GPU ‘루빈(Rubin)’용 FC-BGA 샘플 투입식을 개최하고, 2027년 양산 예정인 기판의 샘플 발주를 공식화 : 이번 행사는 지난 10월 체결한 양사의 장기 공급계약에 따른 후속 조치 이미",
+          "urls": [
+            "https://news1.kr/industry/general-industry/6391881",
+            "https://t.me/corevalue/48121"
+          ],
+          "last_seen": "2026-12-18T09:52:57+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "cbcddadb5b334ceb",
+      "created_at": "2026-12-19T03:17:59+09:00",
+      "slot": "evening",
+      "ticker": "QQQ",
+      "asset": "나스닥100",
+      "direction": "LONG",
+      "entry_price": 675.18,
+      "entry_zone": [
+        671.8041,
+        678.5559
+      ],
+      "stop_price": 645.117508,
+      "target_price": 735.304984,
+      "score": 5.469,
+      "components": {
+        "momentum": 1.8871979518104443,
+        "regime": 0.0,
+        "news": 2.249503378975694,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +1.89, regime +0.00, news +2.25, defensive +0.00",
+      "weights": {
+        "momentum": 1.1101,
+        "regime": 0.7331,
+        "news": 1.5,
+        "defensive": 0.8961
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +1.89, 뉴스 +2.25 / 연결 뉴스: 국내 주식 마감 시황; : 양사는 차세대 GPU ‘루빈(Rubin)’용 FC-BGA 샘플 투입식을 개최하고, 2027년 양산 예정인 기판의 샘플 발주를 공식화 : 이번 행사는 지난 10월 체결한 양사의 장기 공급계약에 따른 후속 조치 이미",
+      "news_evidence": [
+        {
+          "title": "국내 주식 마감 시황",
+          "urls": [
+            "https://t.me/chel3337/36854"
+          ],
+          "last_seen": "2026-12-18T10:05:52+00:00"
+        },
+        {
+          "title": ": 양사는 차세대 GPU ‘루빈(Rubin)’용 FC-BGA 샘플 투입식을 개최하고, 2027년 양산 예정인 기판의 샘플 발주를 공식화 : 이번 행사는 지난 10월 체결한 양사의 장기 공급계약에 따른 후속 조치 이미",
+          "urls": [
+            "https://news1.kr/industry/general-industry/6391881",
+            "https://t.me/corevalue/48121"
+          ],
+          "last_seen": "2026-12-18T09:52:57+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "6c726cf602a4f988",
+      "created_at": "2026-12-19T03:17:59+09:00",
+      "slot": "evening",
+      "ticker": "USO",
+      "asset": "원유",
+      "direction": "LONG",
+      "entry_price": 136.845,
+      "entry_zone": [
+        136.160775,
+        137.529225
+      ],
+      "stop_price": 130.984627,
+      "target_price": 148.565746,
+      "score": 1.71,
+      "components": {
+        "momentum": 1.4083765178454581,
+        "regime": 0.2,
+        "news": 0.0,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +1.41, regime +0.20, news +0.00, defensive +0.00",
+      "weights": {
+        "momentum": 1.1101,
+        "regime": 0.7331,
+        "news": 1.5,
+        "defensive": 0.8961
+      },
+      "reason": "글로벌 레짐 +0.20, 모멘텀 +1.41, 뉴스 +0.00",
+      "news_evidence": [],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
       "learned_24h": false
     }
   ]
