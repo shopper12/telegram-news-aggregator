@@ -1,7 +1,53 @@
 {
   "version": 2,
-  "updated_at": "2026-12-19T03:17:59+09:00",
+  "updated_at": "2026-12-19T03:44:38+09:00",
   "events": [
+    {
+      "signature": "901ea7f7d431f6245aa5dcdd657ff24b69287a21",
+      "title": "🔔 하이퍼스케일 데이터, 미시간 AI센터 부지계획 조건부 승인 https://dreago.kr/news/8f3aa8",
+      "sectors": [
+        "AI인프라"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/8f3aa8",
+        "https://t.me/dreago_news_ch/337110"
+      ],
+      "materiality": 12,
+      "sentiment": 1,
+      "first_seen": "2026-12-18T18:31:57+00:00",
+      "last_seen": "2026-12-18T18:31:57+00:00",
+      "count": 1
+    },
+    {
+      "signature": "ef8d59232c43e772ea6ba329ff4b6653735d6f5d",
+      "title": "🔔 일 금리 최고치…비트코인, 증시 훈풍에 낙폭 만회 https://dreago.kr/news/5b13f8",
+      "sectors": [
+        "거시/정책"
+      ],
+      "keywords": [
+        "금리"
+      ],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/5b13f8",
+        "https://t.me/dreago_news_ch/337109"
+      ],
+      "materiality": 10,
+      "sentiment": 1,
+      "first_seen": "2026-12-18T18:18:57+00:00",
+      "last_seen": "2026-12-18T18:18:57+00:00",
+      "count": 1
+    },
     {
       "signature": "b67efcc366e6a96663cabcd8411609c183c092a5",
       "title": "알파벳, AI 사용 통제 강화 조건으로 연방 규제기관과 10억달러 합의 https://www.thestreet.com/lates…",
@@ -28,7 +74,7 @@
       "sentiment": -1,
       "first_seen": "2026-12-18T18:04:40+00:00",
       "last_seen": "2026-12-18T18:04:40+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "072a71cc45b352cc848240cf4abc91e4f3ad6f4d",
@@ -51,7 +97,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-18T18:03:42+00:00",
       "last_seen": "2026-12-18T18:03:42+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "15f39d5eee656372bf0be6eacf5528ae52f111e9",
@@ -71,7 +117,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-18T17:57:14+00:00",
       "last_seen": "2026-12-18T17:57:14+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "f8f028211b7c0d6d58bd929d2ab4e5f90df8d339",
@@ -90,7 +136,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-18T17:57:12+00:00",
       "last_seen": "2026-12-18T17:57:12+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "f605b02616060acddc6ff786649a84beb825e4d2",
@@ -113,7 +159,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-18T17:44:12+00:00",
       "last_seen": "2026-12-18T17:44:12+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "332fe88ee167fb8cbdc80995b1de6000ed06dcd0",
@@ -10421,57 +10467,6 @@
       "sentiment": 0,
       "first_seen": "2026-12-17T01:37:33+00:00",
       "last_seen": "2026-12-17T01:37:33+00:00",
-      "count": 2
-    },
-    {
-      "signature": "8028bab2d570ff734b91ab14547e619526673dd5",
-      "title": "마켓레이더",
-      "sectors": [
-        "AI인프라",
-        "거시/정책",
-        "로봇",
-        "미국빅테크",
-        "반도체",
-        "양자"
-      ],
-      "keywords": [
-        "aapl",
-        "ai",
-        "mu",
-        "nvda",
-        "규제",
-        "금리",
-        "데이터센터",
-        "로봇",
-        "반도체",
-        "양자컴"
-      ],
-      "tickers": [
-        "000660.KS"
-      ],
-      "source_urls": [
-        "https://t.me/chel3337/36835",
-        "https://t.me/dreago_news_ch/335841"
-      ],
-      "materiality": 32,
-      "sentiment": 0,
-      "first_seen": "2026-12-16T23:46:59+00:00",
-      "last_seen": "2026-12-17T01:37:11+00:00",
-      "count": 3
-    },
-    {
-      "signature": "167d1040c20c6685bdc473b3c0a525fbbdf698c2",
-      "title": "아주좋은꼬리달린 \"코스피 주봉\" 파워 GOOG",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/sharpha/60201"
-      ],
-      "materiality": 3,
-      "sentiment": 0,
-      "first_seen": "2026-12-17T01:36:24+00:00",
-      "last_seen": "2026-12-17T01:36:24+00:00",
       "count": 2
     }
   ]
