@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T12:48:05+09:00",
+  "updated_at": "2026-12-18T19:18:49+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -28319,7 +28319,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-16T03:05:23+09:00",
@@ -28333,7 +28333,10 @@
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-17T05:09:56+09:00"
+      "learned_at": "2026-12-17T05:09:56+09:00",
+      "outcome": "stop_observed",
+      "closed_at": "2026-12-18T19:18:49+09:00",
+      "final_return_pct": -2.2149
     },
     {
       "id": "629ff9d31a72976b",
@@ -28582,7 +28585,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-17T05:09:56+09:00",
@@ -28596,7 +28599,10 @@
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-17T20:13:14+09:00"
+      "learned_at": "2026-12-17T20:13:14+09:00",
+      "outcome": "stop_observed",
+      "closed_at": "2026-12-18T19:18:49+09:00",
+      "final_return_pct": -2.2506
     },
     {
       "id": "d9cf434b6696fc90",
@@ -29148,7 +29154,13 @@
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
       "status": "open",
-      "evaluations": {},
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2026-12-18T19:18:49+09:00",
+          "price": 145.66,
+          "return_pct": 0.113
+        }
+      },
       "learned_24h": false
     },
     {
@@ -29203,7 +29215,13 @@
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
       "status": "open",
-      "evaluations": {},
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2026-12-18T19:18:49+09:00",
+          "price": 663.62,
+          "return_pct": 0.163
+        }
+      },
       "learned_24h": false
     }
   ]
