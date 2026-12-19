@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T03:44:38+09:00",
+  "updated_at": "2026-12-19T10:27:11+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -29287,7 +29287,13 @@
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
       "status": "open",
-      "evaluations": {},
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2026-12-19T10:27:11+09:00",
+          "price": 149.1238,
+          "return_pct": 0.694
+        }
+      },
       "learned_24h": false
     },
     {
@@ -29341,7 +29347,13 @@
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
       "status": "open",
-      "evaluations": {},
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2026-12-19T10:27:11+09:00",
+          "price": 679.2612,
+          "return_pct": 0.6045
+        }
+      },
       "learned_24h": false
     },
     {
@@ -29375,6 +29387,177 @@
       "reason": "글로벌 레짐 +0.20, 모멘텀 +1.41, 뉴스 +0.00",
       "news_evidence": [],
       "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2026-12-19T10:27:11+09:00",
+          "price": 137.0,
+          "return_pct": 0.1133
+        }
+      },
+      "learned_24h": false
+    },
+    {
+      "id": "b9f37ea74e8726db",
+      "created_at": "2026-12-19T10:27:11+09:00",
+      "slot": "morning",
+      "ticker": "SOXX",
+      "asset": "미국 반도체",
+      "direction": "LONG",
+      "entry_price": 149.1238,
+      "entry_zone": [
+        148.378181,
+        149.869419
+      ],
+      "stop_price": 137.193896,
+      "target_price": 172.983608,
+      "score": 10.171,
+      "components": {
+        "momentum": 4.0,
+        "regime": 0.0,
+        "news": 3.821173725994455,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +4.00, regime +0.00, news +3.82, defensive +0.00",
+      "weights": {
+        "momentum": 1.1099,
+        "regime": 0.7315,
+        "news": 1.5,
+        "defensive": 0.8946
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +4.00, 뉴스 +3.82 / 연결 뉴스: 🌎 글로벌 뉴스 브리핑; 미국 기업 섹터별 소식 정리",
+      "news_evidence": [
+        {
+          "title": "🌎 글로벌 뉴스 브리핑",
+          "urls": [
+            "https://t.me/insidertracking/72013",
+            "https://t.me/insidertracking/72019"
+          ],
+          "last_seen": "2026-12-18T21:58:04+00:00"
+        },
+        {
+          "title": "미국 기업 섹터별 소식 정리",
+          "urls": [
+            "https://t.me/insidertracking/72014",
+            "https://t.me/insidertracking/72025"
+          ],
+          "last_seen": "2026-12-18T22:06:21+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "4edaa06a7d5b64fb",
+      "created_at": "2026-12-19T10:27:11+09:00",
+      "slot": "morning",
+      "ticker": "QQQ",
+      "asset": "나스닥100",
+      "direction": "LONG",
+      "entry_price": 679.2612,
+      "entry_zone": [
+        675.864894,
+        682.657506
+      ],
+      "stop_price": 648.278809,
+      "target_price": 741.225983,
+      "score": 7.645,
+      "components": {
+        "momentum": 2.294415825204031,
+        "regime": 0.0,
+        "news": 3.3986451582088306,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +2.29, regime +0.00, news +3.40, defensive +0.00",
+      "weights": {
+        "momentum": 1.1099,
+        "regime": 0.7315,
+        "news": 1.5,
+        "defensive": 0.8946
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +2.29, 뉴스 +3.40 / 연결 뉴스: 🌎 글로벌 뉴스 브리핑; 미국 기업 섹터별 소식 정리",
+      "news_evidence": [
+        {
+          "title": "🌎 글로벌 뉴스 브리핑",
+          "urls": [
+            "https://t.me/insidertracking/72013",
+            "https://t.me/insidertracking/72019"
+          ],
+          "last_seen": "2026-12-18T21:58:04+00:00"
+        },
+        {
+          "title": "미국 기업 섹터별 소식 정리",
+          "urls": [
+            "https://t.me/insidertracking/72014",
+            "https://t.me/insidertracking/72025"
+          ],
+          "last_seen": "2026-12-18T22:06:21+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "468df4cba8e4d51c",
+      "created_at": "2026-12-19T10:27:11+09:00",
+      "slot": "morning",
+      "ticker": "GLD",
+      "asset": "금",
+      "direction": "LONG",
+      "entry_price": 334.9,
+      "entry_zone": [
+        333.2255,
+        336.5745
+      ],
+      "stop_price": 324.141033,
+      "target_price": 356.417933,
+      "score": 2.081,
+      "components": {
+        "momentum": -0.23259229713118024,
+        "regime": 0.2,
+        "news": 1.461897208442998,
+        "defensive": 0.0
+      },
+      "component_text": "momentum -0.23, regime +0.20, news +1.46, defensive +0.00",
+      "weights": {
+        "momentum": 1.1099,
+        "regime": 0.7315,
+        "news": 1.5,
+        "defensive": 0.8946
+      },
+      "reason": "글로벌 레짐 +0.20, 모멘텀 -0.23, 뉴스 +1.46 / 연결 뉴스: 🌎 글로벌 뉴스 브리핑; 뉴욕연은 윌리엄스 \"AI 붐이 인플레 자극\", 추가 긴축 시사 2026-12-19",
+      "news_evidence": [
+        {
+          "title": "🌎 글로벌 뉴스 브리핑",
+          "urls": [
+            "https://t.me/insidertracking/72013",
+            "https://t.me/insidertracking/72019"
+          ],
+          "last_seen": "2026-12-18T21:58:04+00:00"
+        },
+        {
+          "title": "뉴욕연은 윌리엄스 \"AI 붐이 인플레 자극\", 추가 긴축 시사 2026-12-19",
+          "urls": [
+            "https://naver.me/FqIFbNhq",
+            "https://t.me/aicorporateanalysisdeepdive/14837"
+          ],
+          "last_seen": "2026-12-18T23:50:23+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
