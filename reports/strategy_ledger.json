@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T02:25:31+09:00",
+  "updated_at": "2026-12-20T02:48:08+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -29609,6 +29609,169 @@
           "return_pct": -0.2717
         }
       },
+      "learned_24h": false
+    },
+    {
+      "id": "a173a965fbbabc6a",
+      "created_at": "2026-12-20T02:48:08+09:00",
+      "slot": "evening",
+      "ticker": "SOXX",
+      "asset": "미국 반도체",
+      "direction": "LONG",
+      "entry_price": 148.74,
+      "entry_zone": [
+        147.9963,
+        149.4837
+      ],
+      "stop_price": 136.8408,
+      "target_price": 172.5384,
+      "score": 6.095,
+      "components": {
+        "momentum": 3.3540317800016597,
+        "regime": 0.0,
+        "news": 1.582083980633148,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +3.35, regime +0.00, news +1.58, defensive +0.00",
+      "weights": {
+        "momentum": 1.1098,
+        "regime": 0.7299,
+        "news": 1.5,
+        "defensive": 0.893
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +3.35, 뉴스 +1.58 / 연결 뉴스: 🌎 글로벌 뉴스 브리핑; 🌎 글로벌 뉴스 브리핑",
+      "news_evidence": [
+        {
+          "title": "🌎 글로벌 뉴스 브리핑",
+          "urls": [
+            "https://t.me/insidertracking/72013",
+            "https://t.me/insidertracking/72019"
+          ],
+          "last_seen": "2026-12-18T21:58:04+00:00"
+        },
+        {
+          "title": "🌎 글로벌 뉴스 브리핑",
+          "urls": [
+            "https://t.me/insidertracking/72059"
+          ],
+          "last_seen": "2026-12-19T09:23:23+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "a678ff7dbc81633d",
+      "created_at": "2026-12-20T02:48:08+09:00",
+      "slot": "evening",
+      "ticker": "QQQ",
+      "asset": "나스닥100",
+      "direction": "LONG",
+      "entry_price": 677.9,
+      "entry_zone": [
+        674.5105,
+        681.2895
+      ],
+      "stop_price": 647.624933,
+      "target_price": 738.450134,
+      "score": 4.501,
+      "components": {
+        "momentum": 2.096230841958862,
+        "regime": 0.0,
+        "news": 1.4498334130504165,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +2.10, regime +0.00, news +1.45, defensive +0.00",
+      "weights": {
+        "momentum": 1.1098,
+        "regime": 0.7299,
+        "news": 1.5,
+        "defensive": 0.893
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +2.10, 뉴스 +1.45 / 연결 뉴스: 🌎 글로벌 뉴스 브리핑; 🌎 글로벌 뉴스 브리핑",
+      "news_evidence": [
+        {
+          "title": "🌎 글로벌 뉴스 브리핑",
+          "urls": [
+            "https://t.me/insidertracking/72013",
+            "https://t.me/insidertracking/72019"
+          ],
+          "last_seen": "2026-12-18T21:58:04+00:00"
+        },
+        {
+          "title": "🌎 글로벌 뉴스 브리핑",
+          "urls": [
+            "https://t.me/insidertracking/72059"
+          ],
+          "last_seen": "2026-12-19T09:23:23+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "817c3c22d2608287",
+      "created_at": "2026-12-20T02:48:08+09:00",
+      "slot": "evening",
+      "ticker": "USO",
+      "asset": "원유",
+      "direction": "LONG",
+      "entry_price": 136.62,
+      "entry_zone": [
+        135.9369,
+        137.3031
+      ],
+      "stop_price": 130.773096,
+      "target_price": 148.313807,
+      "score": 1.628,
+      "components": {
+        "momentum": 1.3238487792714415,
+        "regime": 0.2,
+        "news": 0.0088,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +1.32, regime +0.20, news +0.01, defensive +0.00",
+      "weights": {
+        "momentum": 1.1098,
+        "regime": 0.7299,
+        "news": 1.5,
+        "defensive": 0.893
+      },
+      "reason": "글로벌 레짐 +0.20, 모멘텀 +1.32, 뉴스 +0.01 / 연결 뉴스: 🔔 “내년에도 원화 강세·저유가”라는데 … 그렇다면 4종목 나눠 담아 볼까 https://dreago.kr/news/f618ab; 🔔 역대급 실적 소식에 주식 샀더니 주가는 ‘뚝뚝’…“도대체 이유가 뭐죠?” https://dreago.kr/news/d53f12",
+      "news_evidence": [
+        {
+          "title": "🔔 “내년에도 원화 강세·저유가”라는데 … 그렇다면 4종목 나눠 담아 볼까 https://dreago.kr/news/f618ab",
+          "urls": [
+            "https://dreago.kr/news/f618ab",
+            "https://t.me/dreago_news_ch/337148"
+          ],
+          "last_seen": "2026-12-18T21:03:45+00:00"
+        },
+        {
+          "title": "🔔 역대급 실적 소식에 주식 샀더니 주가는 ‘뚝뚝’…“도대체 이유가 뭐죠?” https://dreago.kr/news/d53f12",
+          "urls": [
+            "https://dreago.kr/news/d53f12",
+            "https://t.me/dreago_news_ch/337209"
+          ],
+          "last_seen": "2026-12-19T01:32:32+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
       "learned_24h": false
     }
   ]
