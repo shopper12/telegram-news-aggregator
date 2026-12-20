@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T03:12:10+09:00",
+  "updated_at": "2026-12-20T09:44:58+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -28670,7 +28670,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-17T13:31:38+09:00",
@@ -28681,10 +28681,18 @@
           "evaluated_at": "2026-12-18T10:40:15+09:00",
           "price": 145.4956,
           "return_pct": 5.9537
+        },
+        "72h": {
+          "evaluated_at": "2026-12-20T09:44:58+09:00",
+          "price": 148.74,
+          "return_pct": 8.3163
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-18T10:40:15+09:00"
+      "learned_at": "2026-12-18T10:40:15+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-20T09:44:58+09:00",
+      "final_return_pct": 8.3163
     },
     {
       "id": "53e073e4caa7879f",
@@ -28736,7 +28744,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-17T13:31:38+09:00",
@@ -28747,10 +28755,18 @@
           "evaluated_at": "2026-12-18T10:40:15+09:00",
           "price": 662.54,
           "return_pct": 3.5235
+        },
+        "72h": {
+          "evaluated_at": "2026-12-20T09:44:58+09:00",
+          "price": 677.9,
+          "return_pct": 5.9235
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-18T10:40:15+09:00"
+      "learned_at": "2026-12-18T10:40:15+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-20T09:44:58+09:00",
+      "final_return_pct": 5.9235
     },
     {
       "id": "21fc80ddb51ee943",
@@ -28786,7 +28802,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-17T13:31:38+09:00",
@@ -28797,10 +28813,18 @@
           "evaluated_at": "2026-12-18T10:40:15+09:00",
           "price": 30.34,
           "return_pct": -0.4593
+        },
+        "72h": {
+          "evaluated_at": "2026-12-20T09:44:58+09:00",
+          "price": 30.49,
+          "return_pct": 0.0328
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-18T10:40:15+09:00"
+      "learned_at": "2026-12-18T10:40:15+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-20T09:44:58+09:00",
+      "final_return_pct": 0.0328
     },
     {
       "id": "3e8c1eb511be3730",
@@ -29320,9 +29344,15 @@
           "evaluated_at": "2026-12-19T10:27:11+09:00",
           "price": 149.1238,
           "return_pct": 0.694
+        },
+        "24h": {
+          "evaluated_at": "2026-12-20T09:44:58+09:00",
+          "price": 148.74,
+          "return_pct": 0.4349
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-20T09:44:58+09:00"
     },
     {
       "id": "cbcddadb5b334ceb",
@@ -29380,9 +29410,15 @@
           "evaluated_at": "2026-12-19T10:27:11+09:00",
           "price": 679.2612,
           "return_pct": 0.6045
+        },
+        "24h": {
+          "evaluated_at": "2026-12-20T09:44:58+09:00",
+          "price": 677.9,
+          "return_pct": 0.4029
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-20T09:44:58+09:00"
     },
     {
       "id": "6c726cf602a4f988",
@@ -29424,9 +29460,15 @@
           "evaluated_at": "2026-12-19T10:27:11+09:00",
           "price": 137.0,
           "return_pct": 0.1133
+        },
+        "24h": {
+          "evaluated_at": "2026-12-20T09:44:58+09:00",
+          "price": 136.62,
+          "return_pct": -0.1644
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-20T09:44:58+09:00"
     },
     {
       "id": "b9f37ea74e8726db",
@@ -29662,7 +29704,13 @@
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
       "status": "open",
-      "evaluations": {},
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2026-12-20T09:44:58+09:00",
+          "price": 148.74,
+          "return_pct": 0.0
+        }
+      },
       "learned_24h": false
     },
     {
@@ -29716,7 +29764,13 @@
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
       "status": "open",
-      "evaluations": {},
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2026-12-20T09:44:58+09:00",
+          "price": 677.9,
+          "return_pct": 0.0
+        }
+      },
       "learned_24h": false
     },
     {
@@ -29757,6 +29811,169 @@
           ],
           "last_seen": "2026-12-18T21:03:45+00:00"
         },
+        {
+          "title": "🔔 역대급 실적 소식에 주식 샀더니 주가는 ‘뚝뚝’…“도대체 이유가 뭐죠?” https://dreago.kr/news/d53f12",
+          "urls": [
+            "https://dreago.kr/news/d53f12",
+            "https://t.me/dreago_news_ch/337209"
+          ],
+          "last_seen": "2026-12-19T01:32:32+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2026-12-20T09:44:58+09:00",
+          "price": 136.62,
+          "return_pct": 0.0
+        }
+      },
+      "learned_24h": false
+    },
+    {
+      "id": "7519679b42ed26e7",
+      "created_at": "2026-12-20T09:44:58+09:00",
+      "slot": "morning",
+      "ticker": "SOXX",
+      "asset": "미국 반도체",
+      "direction": "LONG",
+      "entry_price": 148.74,
+      "entry_zone": [
+        147.9963,
+        149.4837
+      ],
+      "stop_price": 136.8408,
+      "target_price": 172.5384,
+      "score": 4.717,
+      "components": {
+        "momentum": 3.3540317800016597,
+        "regime": 0.0,
+        "news": 0.6625482569031714,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +3.35, regime +0.00, news +0.66, defensive +0.00",
+      "weights": {
+        "momentum": 1.11,
+        "regime": 0.7283,
+        "news": 1.5,
+        "defensive": 0.8914
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +3.35, 뉴스 +0.66 / 연결 뉴스: 美 은행들, AI 에이전트 송금 사고 책임 고객에게 넘기는 약관 도입 2026-12-20; EU, 테슬라 주행 보조 기술 승인으로 유럽 시장 확대 기대 https://m.stock.naver.com/investment/…",
+      "news_evidence": [
+        {
+          "title": "美 은행들, AI 에이전트 송금 사고 책임 고객에게 넘기는 약관 도입 2026-12-20",
+          "urls": [
+            "https://sedaily.com/article/20128788",
+            "https://t.me/aicorporateanalysisdeepdive/14844"
+          ],
+          "last_seen": "2026-12-20T00:26:59+00:00"
+        },
+        {
+          "title": "EU, 테슬라 주행 보조 기술 승인으로 유럽 시장 확대 기대 https://m.stock.naver.com/investment/…",
+          "urls": [
+            "https://m.stock.naver.com/investment/news/mainnews/011/0004694607",
+            "https://t.me/moneythemestock/67820"
+          ],
+          "last_seen": "2026-12-19T11:22:56+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "0c50303e3634f4a7",
+      "created_at": "2026-12-20T09:44:58+09:00",
+      "slot": "morning",
+      "ticker": "QQQ",
+      "asset": "나스닥100",
+      "direction": "LONG",
+      "entry_price": 677.9,
+      "entry_zone": [
+        674.5105,
+        681.2895
+      ],
+      "stop_price": 647.624933,
+      "target_price": 738.450134,
+      "score": 3.519,
+      "components": {
+        "momentum": 2.096230841958862,
+        "regime": 0.0,
+        "news": 0.7948131828156714,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +2.10, regime +0.00, news +0.79, defensive +0.00",
+      "weights": {
+        "momentum": 1.11,
+        "regime": 0.7283,
+        "news": 1.5,
+        "defensive": 0.8914
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +2.10, 뉴스 +0.79 / 연결 뉴스: 美 은행들, AI 에이전트 송금 사고 책임 고객에게 넘기는 약관 도입 2026-12-20; EU, 테슬라 주행 보조 기술 승인으로 유럽 시장 확대 기대 https://m.stock.naver.com/investment/…",
+      "news_evidence": [
+        {
+          "title": "美 은행들, AI 에이전트 송금 사고 책임 고객에게 넘기는 약관 도입 2026-12-20",
+          "urls": [
+            "https://sedaily.com/article/20128788",
+            "https://t.me/aicorporateanalysisdeepdive/14844"
+          ],
+          "last_seen": "2026-12-20T00:26:59+00:00"
+        },
+        {
+          "title": "EU, 테슬라 주행 보조 기술 승인으로 유럽 시장 확대 기대 https://m.stock.naver.com/investment/…",
+          "urls": [
+            "https://m.stock.naver.com/investment/news/mainnews/011/0004694607",
+            "https://t.me/moneythemestock/67820"
+          ],
+          "last_seen": "2026-12-19T11:22:56+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "64b5ac807852bd30",
+      "created_at": "2026-12-20T09:44:58+09:00",
+      "slot": "morning",
+      "ticker": "USO",
+      "asset": "원유",
+      "direction": "LONG",
+      "entry_price": 136.62,
+      "entry_zone": [
+        135.9369,
+        137.3031
+      ],
+      "stop_price": 130.773096,
+      "target_price": 148.313807,
+      "score": 1.615,
+      "components": {
+        "momentum": 1.3238487792714415,
+        "regime": 0.2,
+        "news": 0.0,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +1.32, regime +0.20, news +0.00, defensive +0.00",
+      "weights": {
+        "momentum": 1.11,
+        "regime": 0.7283,
+        "news": 1.5,
+        "defensive": 0.8914
+      },
+      "reason": "글로벌 레짐 +0.20, 모멘텀 +1.32, 뉴스 +0.00 / 연결 뉴스: 🔔 역대급 실적 소식에 주식 샀더니 주가는 ‘뚝뚝’…“도대체 이유가 뭐죠?” https://dreago.kr/news/d53f12",
+      "news_evidence": [
         {
           "title": "🔔 역대급 실적 소식에 주식 샀더니 주가는 ‘뚝뚝’…“도대체 이유가 뭐죠?” https://dreago.kr/news/d53f12",
           "urls": [
