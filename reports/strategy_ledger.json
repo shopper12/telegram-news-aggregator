@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T02:34:45+09:00",
+  "updated_at": "2026-12-21T02:53:50+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -29751,9 +29751,15 @@
           "evaluated_at": "2026-12-20T09:44:58+09:00",
           "price": 148.74,
           "return_pct": 0.0
+        },
+        "24h": {
+          "evaluated_at": "2026-12-21T02:53:50+09:00",
+          "price": 148.74,
+          "return_pct": 0.0
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-21T02:53:50+09:00"
     },
     {
       "id": "a678ff7dbc81633d",
@@ -29811,9 +29817,15 @@
           "evaluated_at": "2026-12-20T09:44:58+09:00",
           "price": 677.9,
           "return_pct": 0.0
+        },
+        "24h": {
+          "evaluated_at": "2026-12-21T02:53:50+09:00",
+          "price": 677.9,
+          "return_pct": 0.0
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-21T02:53:50+09:00"
     },
     {
       "id": "817c3c22d2608287",
@@ -29872,9 +29884,15 @@
           "evaluated_at": "2026-12-20T09:44:58+09:00",
           "price": 136.62,
           "return_pct": 0.0
+        },
+        "24h": {
+          "evaluated_at": "2026-12-21T02:53:50+09:00",
+          "price": 136.62,
+          "return_pct": 0.0
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-21T02:53:50+09:00"
     },
     {
       "id": "7519679b42ed26e7",
@@ -30049,6 +30067,154 @@
           "return_pct": 0.0
         }
       },
+      "learned_24h": false
+    },
+    {
+      "id": "fea0d0704edca052",
+      "created_at": "2026-12-21T02:53:50+09:00",
+      "slot": "evening",
+      "ticker": "SOXX",
+      "asset": "미국 반도체",
+      "direction": "LONG",
+      "entry_price": 148.74,
+      "entry_zone": [
+        147.9963,
+        149.4837
+      ],
+      "stop_price": 136.8408,
+      "target_price": 172.5384,
+      "score": 4.096,
+      "components": {
+        "momentum": 3.3540317800016597,
+        "regime": 0.0,
+        "news": 0.2490626694068287,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +3.35, regime +0.00, news +0.25, defensive +0.00",
+      "weights": {
+        "momentum": 1.1098,
+        "regime": 0.7251,
+        "news": 1.5,
+        "defensive": 0.8882
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +3.35, 뉴스 +0.25 / 연결 뉴스: [단독] LG전자, 메타 인스타그램 전용 칩 만든다…브로드컴 대신 수주 2026.12.20; 🔔 전문가 \"AI 투자·금리 불확실성에 상반기 주춤…하반기 증시 개선 기대\" https://dreago.kr/news/1679d8",
+      "news_evidence": [
+        {
+          "title": "[단독] LG전자, 메타 인스타그램 전용 칩 만든다…브로드컴 대신 수주 2026.12.20",
+          "urls": [
+            "https://hankyung.com/article/202612201143i",
+            "https://t.me/aicorporateanalysisdeepdive/14857"
+          ],
+          "last_seen": "2026-12-20T08:50:17+00:00"
+        },
+        {
+          "title": "🔔 전문가 \"AI 투자·금리 불확실성에 상반기 주춤…하반기 증시 개선 기대\" https://dreago.kr/news/1679d8",
+          "urls": [
+            "https://dreago.kr/news/1679d8",
+            "https://t.me/dreago_news_ch/337557"
+          ],
+          "last_seen": "2026-12-20T15:08:25+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "29d8a9b47f78b830",
+      "created_at": "2026-12-21T02:53:50+09:00",
+      "slot": "evening",
+      "ticker": "QQQ",
+      "asset": "나스닥100",
+      "direction": "LONG",
+      "entry_price": 677.9,
+      "entry_zone": [
+        674.5105,
+        681.2895
+      ],
+      "stop_price": 647.624933,
+      "target_price": 738.450134,
+      "score": 2.626,
+      "components": {
+        "momentum": 2.096230841958862,
+        "regime": 0.0,
+        "news": 0.1995340724508102,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +2.10, regime +0.00, news +0.20, defensive +0.00",
+      "weights": {
+        "momentum": 1.1098,
+        "regime": 0.7251,
+        "news": 1.5,
+        "defensive": 0.8882
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +2.10, 뉴스 +0.20 / 연결 뉴스: [단독] LG전자, 메타 인스타그램 전용 칩 만든다…브로드컴 대신 수주 2026.12.20; 🔔 전문가 \"AI 투자·금리 불확실성에 상반기 주춤…하반기 증시 개선 기대\" https://dreago.kr/news/1679d8",
+      "news_evidence": [
+        {
+          "title": "[단독] LG전자, 메타 인스타그램 전용 칩 만든다…브로드컴 대신 수주 2026.12.20",
+          "urls": [
+            "https://hankyung.com/article/202612201143i",
+            "https://t.me/aicorporateanalysisdeepdive/14857"
+          ],
+          "last_seen": "2026-12-20T08:50:17+00:00"
+        },
+        {
+          "title": "🔔 전문가 \"AI 투자·금리 불확실성에 상반기 주춤…하반기 증시 개선 기대\" https://dreago.kr/news/1679d8",
+          "urls": [
+            "https://dreago.kr/news/1679d8",
+            "https://t.me/dreago_news_ch/337557"
+          ],
+          "last_seen": "2026-12-20T15:08:25+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "9134bd09e533f5cf",
+      "created_at": "2026-12-21T02:53:50+09:00",
+      "slot": "evening",
+      "ticker": "USO",
+      "asset": "원유",
+      "direction": "LONG",
+      "entry_price": 136.62,
+      "entry_zone": [
+        135.9369,
+        137.3031
+      ],
+      "stop_price": 130.773096,
+      "target_price": 148.313807,
+      "score": 1.614,
+      "components": {
+        "momentum": 1.3238487792714415,
+        "regime": 0.2,
+        "news": 0.0,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +1.32, regime +0.20, news +0.00, defensive +0.00",
+      "weights": {
+        "momentum": 1.1098,
+        "regime": 0.7251,
+        "news": 1.5,
+        "defensive": 0.8882
+      },
+      "reason": "글로벌 레짐 +0.20, 모멘텀 +1.32, 뉴스 +0.00",
+      "news_evidence": [],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
       "learned_24h": false
     }
   ]
