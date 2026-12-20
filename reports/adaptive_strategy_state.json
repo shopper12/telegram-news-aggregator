@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T09:44:58+09:00",
+  "updated_at": "2026-12-20T10:36:06+09:00",
   "weights": {
-    "momentum": 1.11,
-    "regime": 0.7283,
+    "momentum": 1.1099,
+    "regime": 0.7267,
     "news": 1.5,
-    "defensive": 0.8914
+    "defensive": 0.8898
   },
   "stats": {
-    "evaluated_24h": 411,
+    "evaluated_24h": 414,
     "wins_24h": 154,
-    "losses_24h": 114,
+    "losses_24h": 117,
     "flat_24h": 143,
-    "average_return_24h_pct": 0.1446,
+    "average_return_24h_pct": 0.1418,
     "average_win_24h_pct": 1.8499,
-    "average_loss_24h_pct": -1.9774,
-    "payoff_ratio_24h": 0.9355,
+    "average_loss_24h_pct": -1.933,
+    "payoff_ratio_24h": 0.957,
     "max_drawdown_24h_pct": 55.9126,
     "weight_adjustment_active": true,
     "weight_min_samples": 200,
@@ -23,19 +23,19 @@
   },
   "asset_stats": {
     "QQQ": {
-      "evaluated": 73,
+      "evaluated": 74,
       "wins": 31,
-      "average_return_pct": 0.3164
+      "average_return_pct": 0.3094
     },
     "SOXX": {
-      "evaluated": 84,
+      "evaluated": 85,
       "wins": 33,
-      "average_return_pct": 0.3029
+      "average_return_pct": 0.2963
     },
     "GLD": {
-      "evaluated": 61,
+      "evaluated": 62,
       "wins": 24,
-      "average_return_pct": 0.1443
+      "average_return_pct": 0.1376
     },
     "EWY": {
       "evaluated": 96,
@@ -64,15 +64,11 @@
     }
   },
   "last_run": {
-    "timestamp": "2026-12-20T09:44:58+09:00",
-    "kind": "strategy_morning",
-    "slot": "morning",
+    "timestamp": "2026-12-20T10:36:06+09:00",
+    "kind": "regular",
+    "slot": null,
     "regime": "mixed",
     "regime_score": 0.582,
-    "recommendation_ids": [
-      "7519679b42ed26e7",
-      "0c50303e3634f4a7",
-      "64b5ac807852bd30"
-    ]
+    "recommendation_ids": []
   }
 }
