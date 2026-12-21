@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T03:14:02+09:00",
+  "updated_at": "2026-12-21T10:49:21+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -29097,7 +29097,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-18T10:40:15+09:00",
@@ -29108,10 +29108,18 @@
           "evaluated_at": "2026-12-19T03:44:38+09:00",
           "price": 148.18,
           "return_pct": 0.6282
+        },
+        "72h": {
+          "evaluated_at": "2026-12-21T10:49:21+09:00",
+          "price": 148.74,
+          "return_pct": 1.0085
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-19T03:44:38+09:00"
+      "learned_at": "2026-12-19T03:44:38+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-21T10:49:21+09:00",
+      "final_return_pct": 1.0085
     },
     {
       "id": "d62f7202ef17172b",
@@ -29162,7 +29170,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-18T10:40:15+09:00",
@@ -29173,10 +29181,18 @@
           "evaluated_at": "2026-12-19T03:44:38+09:00",
           "price": 675.75,
           "return_pct": 1.5761
+        },
+        "72h": {
+          "evaluated_at": "2026-12-21T10:49:21+09:00",
+          "price": 677.9,
+          "return_pct": 1.8992
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-19T03:44:38+09:00"
+      "learned_at": "2026-12-19T03:44:38+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-21T10:49:21+09:00",
+      "final_return_pct": 1.8992
     },
     {
       "id": "0fcfe82b2af907f0",
@@ -29229,7 +29245,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-18T19:18:49+09:00",
@@ -29240,10 +29256,18 @@
           "evaluated_at": "2026-12-19T10:50:29+09:00",
           "price": 149.1238,
           "return_pct": 2.4937
+        },
+        "72h": {
+          "evaluated_at": "2026-12-21T10:49:21+09:00",
+          "price": 148.74,
+          "return_pct": 2.2299
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-19T10:50:29+09:00"
+      "learned_at": "2026-12-19T10:50:29+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-21T10:49:21+09:00",
+      "final_return_pct": 2.2299
     },
     {
       "id": "a5743579bbb539da",
@@ -29296,7 +29320,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-18T19:18:49+09:00",
@@ -29307,10 +29331,18 @@
           "evaluated_at": "2026-12-19T10:50:29+09:00",
           "price": 679.2612,
           "return_pct": 2.5238
+        },
+        "72h": {
+          "evaluated_at": "2026-12-21T10:49:21+09:00",
+          "price": 677.9,
+          "return_pct": 2.3184
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-19T10:50:29+09:00"
+      "learned_at": "2026-12-19T10:50:29+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-21T10:49:21+09:00",
+      "final_return_pct": 2.3184
     },
     {
       "id": "39dcec8d5359d84c",
@@ -29951,9 +29983,15 @@
           "evaluated_at": "2026-12-20T18:42:21+09:00",
           "price": 148.74,
           "return_pct": 0.0
+        },
+        "24h": {
+          "evaluated_at": "2026-12-21T10:49:21+09:00",
+          "price": 148.74,
+          "return_pct": 0.0
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-21T10:49:21+09:00"
     },
     {
       "id": "0c50303e3634f4a7",
@@ -30012,9 +30050,15 @@
           "evaluated_at": "2026-12-20T18:42:21+09:00",
           "price": 677.9,
           "return_pct": 0.0
+        },
+        "24h": {
+          "evaluated_at": "2026-12-21T10:49:21+09:00",
+          "price": 677.9,
+          "return_pct": 0.0
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-21T10:49:21+09:00"
     },
     {
       "id": "64b5ac807852bd30",
@@ -30065,9 +30109,15 @@
           "evaluated_at": "2026-12-20T18:42:21+09:00",
           "price": 136.62,
           "return_pct": 0.0
+        },
+        "24h": {
+          "evaluated_at": "2026-12-21T10:49:21+09:00",
+          "price": 136.62,
+          "return_pct": 0.0
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-21T10:49:21+09:00"
     },
     {
       "id": "fea0d0704edca052",
@@ -30121,7 +30171,13 @@
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
       "status": "open",
-      "evaluations": {},
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2026-12-21T10:49:21+09:00",
+          "price": 148.74,
+          "return_pct": 0.0
+        }
+      },
       "learned_24h": false
     },
     {
@@ -30176,7 +30232,13 @@
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
       "status": "open",
-      "evaluations": {},
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2026-12-21T10:49:21+09:00",
+          "price": 677.9,
+          "return_pct": 0.0
+        }
+      },
       "learned_24h": false
     },
     {
@@ -30214,7 +30276,13 @@
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
       "status": "open",
-      "evaluations": {},
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2026-12-21T10:49:21+09:00",
+          "price": 136.62,
+          "return_pct": 0.0
+        }
+      },
       "learned_24h": false
     }
   ]
