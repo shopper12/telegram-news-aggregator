@@ -1,7 +1,229 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T06:51:08+09:00",
+  "updated_at": "2026-12-22T07:04:02+09:00",
   "events": [
+    {
+      "signature": "ca85cfed583ba09e193fce1e8bcb03684f517116",
+      "title": "이거 관련해서 자세하게 풀어드리겠습니다.",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/insidertracking/72210"
+      ],
+      "materiality": 2,
+      "sentiment": 0,
+      "first_seen": "2026-12-21T21:57:04+00:00",
+      "last_seen": "2026-12-21T21:57:04+00:00",
+      "count": 1
+    },
+    {
+      "signature": "afeb8679030c099ea303e7882949626695c6e704",
+      "title": "🔔 JP모건자산운용, AI 칩 금융 약정 2025년의 9배 넘어 https://dreago.kr/news/4dd4c2",
+      "sectors": [
+        "AI인프라"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/4dd4c2",
+        "https://t.me/dreago_news_ch/338462"
+      ],
+      "materiality": 6,
+      "sentiment": 0,
+      "first_seen": "2026-12-21T21:54:11+00:00",
+      "last_seen": "2026-12-21T21:54:11+00:00",
+      "count": 1
+    },
+    {
+      "signature": "24116d06eebc382105c97046490d1d8104e38af5",
+      "title": "속보: 미국 하원이 AI 칩 수출통제 패키지 법안을 331 대 0, 만장일치로 통과시켰다. 상원이 일요일 새벽 먼저 가결한 데 …",
+      "sectors": [
+        "AI인프라",
+        "거시/정책",
+        "반도체"
+      ],
+      "keywords": [
+        "ai",
+        "규제",
+        "반도체"
+      ],
+      "tickers": [
+        "DUV"
+      ],
+      "source_urls": [
+        "https://t.me/TNBfolio/72461"
+      ],
+      "materiality": 25,
+      "sentiment": -1,
+      "first_seen": "2026-12-21T21:52:09+00:00",
+      "last_seen": "2026-12-21T21:52:09+00:00",
+      "count": 1
+    },
+    {
+      "signature": "82a7c3c626c14b5fbbbf070fde8a67735132cf63",
+      "title": "🔔 뉴욕증시, 기술주 강세에 나흘째 상승 https://dreago.kr/news/89c30e",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/89c30e",
+        "https://t.me/dreago_news_ch/338461"
+      ],
+      "materiality": 4,
+      "sentiment": 2,
+      "first_seen": "2026-12-21T21:51:56+00:00",
+      "last_seen": "2026-12-21T21:51:56+00:00",
+      "count": 1
+    },
+    {
+      "signature": "952226d868f2c584946e1a9780f5bca0413d96b9",
+      "title": "속보: 미국 캔자스주가 주 노동부",
+      "sectors": [
+        "AI인프라"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "tickers": [
+        "KDOL"
+      ],
+      "source_urls": [
+        "https://t.me/TNBfolio/72460"
+      ],
+      "materiality": 13,
+      "sentiment": 0,
+      "first_seen": "2026-12-21T21:50:38+00:00",
+      "last_seen": "2026-12-21T21:50:38+00:00",
+      "count": 1
+    },
+    {
+      "signature": "42e7f05bbacd22978a7d8711e642ab0a33e2bbda",
+      "title": "🔔 “AI가 코딩하자 신입 자리가 사라졌다”…기술직 채용 29%↓ https://dreago.kr/news/358b5c",
+      "sectors": [
+        "AI인프라"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/358b5c",
+        "https://t.me/dreago_news_ch/338460"
+      ],
+      "materiality": 6,
+      "sentiment": 0,
+      "first_seen": "2026-12-21T21:49:56+00:00",
+      "last_seen": "2026-12-21T21:49:56+00:00",
+      "count": 1
+    },
+    {
+      "signature": "39ec9725fe2d1e30bf1eb09cf6d9c17a17cd32cf",
+      "title": "🔔 [뉴욕 금·채권·달러] 미 PCE 앞두고 10년물 5%↑…달러·금 하락 https://dreago.kr/news/b7a42f",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/b7a42f",
+        "https://t.me/dreago_news_ch/338459"
+      ],
+      "materiality": 4,
+      "sentiment": -1,
+      "first_seen": "2026-12-21T21:49:41+00:00",
+      "last_seen": "2026-12-21T21:49:41+00:00",
+      "count": 1
+    },
+    {
+      "signature": "40b0a9f6b8d20854e226ad325352abdd905c5421",
+      "title": "🔔 “악성민원 스트레스, 수당으로 안될까”…금감원 ‘월 5만원’ 신설했다 https://dreago.kr/news/3335b9",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/3335b9",
+        "https://t.me/dreago_news_ch/338458"
+      ],
+      "materiality": 4,
+      "sentiment": 0,
+      "first_seen": "2026-12-21T21:48:41+00:00",
+      "last_seen": "2026-12-21T21:48:41+00:00",
+      "count": 1
+    },
+    {
+      "signature": "36452c37340f41de4a880b349fcebd77d3ee888c",
+      "title": "🔔 US Congress passes bill to ban prediction market bets on war, death h…",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/146f35",
+        "https://t.me/dreago_news_ch/338457"
+      ],
+      "materiality": 4,
+      "sentiment": 0,
+      "first_seen": "2026-12-21T21:47:42+00:00",
+      "last_seen": "2026-12-21T21:47:42+00:00",
+      "count": 1
+    },
+    {
+      "signature": "cea409019023a539b8aad640598b3185d75f7581",
+      "title": "🔔 20년 중 17번 코스피 이겼다…코스닥 '28일' 주목하는 이유",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/13ec40",
+        "https://t.me/dreago_news_ch/338455"
+      ],
+      "materiality": 4,
+      "sentiment": 0,
+      "first_seen": "2026-12-21T21:47:41+00:00",
+      "last_seen": "2026-12-21T21:47:41+00:00",
+      "count": 1
+    },
+    {
+      "signature": "9bd77c29eff36615a440226dadcab5a681468839",
+      "title": "🔔 삼전닉스 이익 전망 꺾였지만…\"주가에 이미 반영됐다\" [분석+] https://dreago.kr/news/6f040c",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "005930.KS",
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://dreago.kr/news/6f040c",
+        "https://t.me/dreago_news_ch/338456"
+      ],
+      "materiality": 5,
+      "sentiment": 0,
+      "first_seen": "2026-12-21T21:47:41+00:00",
+      "last_seen": "2026-12-21T21:47:41+00:00",
+      "count": 1
+    },
     {
       "signature": "ece5528761a37569524738183398a6668a82132d",
       "title": "유럽 은행·세무당국 줄줄이 해킹…\"현금 챙겨라\" https://n.news.naver.com/article/055/0001412…",
@@ -21,7 +243,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:46:20+00:00",
       "last_seen": "2026-12-21T21:46:20+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "64d9aef33b454d19e50ba72ad8c750dae671bac1",
@@ -40,7 +262,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:45:27+00:00",
       "last_seen": "2026-12-21T21:45:27+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "4f82973bb79c0c09ee74a0a7b612fcea6ddee70e",
@@ -59,7 +281,7 @@
       "sentiment": 1,
       "first_seen": "2026-12-21T21:45:26+00:00",
       "last_seen": "2026-12-21T21:45:26+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "ff33968d1cd8e6b2ffa77e6525e58c4067ea249f",
@@ -78,7 +300,7 @@
       "sentiment": -1,
       "first_seen": "2026-12-21T21:43:11+00:00",
       "last_seen": "2026-12-21T21:43:11+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "04f4b16f5ad5dc12ff5adb59e36e7f952bf0fbfc",
@@ -98,7 +320,7 @@
       "sentiment": 2,
       "first_seen": "2026-12-21T21:41:11+00:00",
       "last_seen": "2026-12-21T21:41:11+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "591295c05a04b4a9b1a86bbd8704609e62b85703",
@@ -121,7 +343,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:38:56+00:00",
       "last_seen": "2026-12-21T21:38:56+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "a99a8de78cf6425744ca9c42c9b2787f71c0ba5b",
@@ -136,7 +358,7 @@
       "sentiment": -1,
       "first_seen": "2026-12-21T21:35:31+00:00",
       "last_seen": "2026-12-21T21:35:31+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "65e060c7ccf9e2a6ec9c3523d267720131bb1523",
@@ -155,7 +377,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:34:42+00:00",
       "last_seen": "2026-12-21T21:34:42+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "fe772ded8f9cc7d713d55b551bcfc370cde32c6b",
@@ -174,7 +396,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:34:40+00:00",
       "last_seen": "2026-12-21T21:34:40+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "2acbff810c04cf851ac258700f59b929f577b8b1",
@@ -194,7 +416,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:33:26+00:00",
       "last_seen": "2026-12-21T21:33:26+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "de26bdbc212bcdb5348df970d33e85273d28d4f3",
@@ -209,7 +431,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:32:37+00:00",
       "last_seen": "2026-12-21T21:32:37+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "83efe4bb099d024fcaf9016106689d091a047cf7",
@@ -224,7 +446,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:32:19+00:00",
       "last_seen": "2026-12-21T21:32:19+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "9d8033d29485404168687563c0dc60f3954debc1",
@@ -239,7 +461,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:31:35+00:00",
       "last_seen": "2026-12-21T21:31:35+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "4a2e170181468160479348560114a861bc5da2fb",
@@ -256,7 +478,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:29:58+00:00",
       "last_seen": "2026-12-21T21:29:58+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "0e299288bc53ad6bce196e49d49af590e24d5456",
@@ -273,7 +495,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:27:14+00:00",
       "last_seen": "2026-12-21T21:27:14+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "d6b6ac3717aabaee1c970a5fd494a5dc598e2c02",
@@ -288,7 +510,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:26:37+00:00",
       "last_seen": "2026-12-21T21:26:37+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "7155f5ae8f2641cd21c0932d65638fee05585bfa",
@@ -311,7 +533,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:25:56+00:00",
       "last_seen": "2026-12-21T21:25:56+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "e6f7e45f6b50dfad2cd0b68eb3973dab9ff7748e",
@@ -326,7 +548,7 @@
       "sentiment": -1,
       "first_seen": "2026-12-21T21:24:31+00:00",
       "last_seen": "2026-12-21T21:24:31+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "8c36f88aa29c3d3c5d2ce0b8da2b33132b362c0b",
@@ -345,7 +567,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:24:04+00:00",
       "last_seen": "2026-12-21T21:24:04+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "ed57a1d0002c4c751e7fc1975ad86ea0d365a5a6",
@@ -360,7 +582,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:23:35+00:00",
       "last_seen": "2026-12-21T21:23:35+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "11e300c5e79d29814608c2993bb2153ab4ed2d9c",
@@ -375,7 +597,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:20:57+00:00",
       "last_seen": "2026-12-21T21:20:57+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "bee7bf6309c2171c8cd4173c3ce050cab473facd",
@@ -393,7 +615,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:19:45+00:00",
       "last_seen": "2026-12-21T21:19:45+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "15408ab00b3aaa832c71d29dd267d4b617f2e397",
@@ -440,7 +662,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:19:27+00:00",
       "last_seen": "2026-12-21T21:19:27+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "f969357d2248dc2230939960fee37ae65614f272",
@@ -459,7 +681,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:19:26+00:00",
       "last_seen": "2026-12-21T21:19:26+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "c2f92e208cb92a178a3f6ac9dccf3fbd065e22f5",
@@ -481,6 +703,40 @@
       "count": 2
     },
     {
+      "signature": "eec0565922634a789db9ed39bd70b65d4acb5e47",
+      "title": "미국 레딧 관심도 앤트로픽→엔비디아→마이크론",
+      "sectors": [
+        "미국빅테크",
+        "반도체"
+      ],
+      "keywords": [
+        "googl",
+        "micron",
+        "mu",
+        "nvda",
+        "nvidia",
+        "엔비디아"
+      ],
+      "tickers": [
+        "ANT",
+        "ASTS",
+        "GOOG",
+        "GOOGL",
+        "GOOGM",
+        "GOOGN",
+        "NVDA",
+        "QQQ"
+      ],
+      "source_urls": [
+        "https://t.me/insidertracking/72191"
+      ],
+      "materiality": 11,
+      "sentiment": 0,
+      "first_seen": "2026-12-21T21:18:47+00:00",
+      "last_seen": "2026-12-21T21:18:47+00:00",
+      "count": 1
+    },
+    {
       "signature": "6db1e5fb0859557ef3c5a4cd28a73747c1a88430",
       "title": "🔔 “8년 동안 아르바이트 한 번 안 하네요”...이런 미취업 청년 ‘6명 중 1명’ https://dreago.kr/news/…",
       "sectors": [],
@@ -497,7 +753,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:18:25+00:00",
       "last_seen": "2026-12-21T21:18:25+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "c5d73012a8bc0648b9b0e45fdf5fa4b449aba995",
@@ -534,7 +790,7 @@
       "sentiment": 3,
       "first_seen": "2026-12-21T21:06:13+00:00",
       "last_seen": "2026-12-21T21:17:12+00:00",
-      "count": 4
+      "count": 5
     },
     {
       "signature": "b81026dbbfdb7e5eac5d6750b83cd900fd15b6e4",
@@ -553,7 +809,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:17:11+00:00",
       "last_seen": "2026-12-21T21:17:11+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "cecc33cded0ecc5ddea743abfaf432d1443e1804",
@@ -592,7 +848,7 @@
       "sentiment": 1,
       "first_seen": "2026-12-21T21:14:57+00:00",
       "last_seen": "2026-12-21T21:14:57+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "6f42dbc5de86d4235d2a664bb84099bb8fc1bd7c",
@@ -634,7 +890,7 @@
       "sentiment": 3,
       "first_seen": "2026-12-21T21:14:12+00:00",
       "last_seen": "2026-12-21T21:14:12+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "a349f84928a7437f7f581486b839888d7c984162",
@@ -653,7 +909,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:13:57+00:00",
       "last_seen": "2026-12-21T21:13:57+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "90623874908f826fc6cfa6eedaf82551d3b32b72",
@@ -672,7 +928,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:13:56+00:00",
       "last_seen": "2026-12-21T21:13:56+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "7fd9cb3e1dec7fbc834643e7dde2ef0ac072f62a",
@@ -691,7 +947,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:12:57+00:00",
       "last_seen": "2026-12-21T21:12:57+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "dace35d89e678d18eed645e635488c843071ee1c",
@@ -714,7 +970,7 @@
       "sentiment": 1,
       "first_seen": "2026-12-21T21:12:55+00:00",
       "last_seen": "2026-12-21T21:12:55+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "7ad6188399fb8f08deed2d5b863ea7a42b47d73d",
@@ -729,7 +985,7 @@
       "sentiment": -1,
       "first_seen": "2026-12-21T21:10:45+00:00",
       "last_seen": "2026-12-21T21:10:45+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "063ee5625107110418be70bdfb8a83011f574cfc",
@@ -744,7 +1000,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:10:04+00:00",
       "last_seen": "2026-12-21T21:10:04+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "0dc07ded09a9c9c7acae2f2218b09f360f255849",
@@ -766,7 +1022,7 @@
       "sentiment": 1,
       "first_seen": "2026-12-21T21:09:42+00:00",
       "last_seen": "2026-12-21T21:09:42+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "2cb5615fe8668c12c403a282dc239bbeead40453",
@@ -781,7 +1037,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:09:01+00:00",
       "last_seen": "2026-12-21T21:09:01+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "9fb9b5379516e5438c16e3263fddb9ec916a0a41",
@@ -804,7 +1060,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:08:42+00:00",
       "last_seen": "2026-12-21T21:08:42+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "a184517b2ba2f2468dd3ca7f6932de170b8eb87d",
@@ -823,7 +1079,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:08:41+00:00",
       "last_seen": "2026-12-21T21:08:41+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "eab0c5ff7b8b0d2a4a82df9619ed21b3bef74d66",
@@ -847,7 +1103,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:08:41+00:00",
       "last_seen": "2026-12-21T21:08:41+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "b7cf7af37ecfef125de4fb18e6d5d0f12ab166f5",
@@ -862,7 +1118,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:07:47+00:00",
       "last_seen": "2026-12-21T21:07:47+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "badb76877d150cdba52bc0b4754e08d5cd0e350f",
@@ -877,7 +1133,7 @@
       "sentiment": -1,
       "first_seen": "2026-12-21T21:07:01+00:00",
       "last_seen": "2026-12-21T21:07:01+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "3314f793d870adc708b657fce6e1be59cdd3071b",
@@ -900,7 +1156,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:06:27+00:00",
       "last_seen": "2026-12-21T21:06:27+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "1dd57923188a6cf729b3720422535e2090147646",
@@ -919,7 +1175,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:06:26+00:00",
       "last_seen": "2026-12-21T21:06:26+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "72039d29e9820851efdf9920af0e0fb38f0cd5bf",
@@ -960,7 +1216,7 @@
       "sentiment": -1,
       "first_seen": "2026-12-21T21:04:29+00:00",
       "last_seen": "2026-12-21T21:04:29+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "336bf37322b53400912d71508f88a8c08df4ea05",
@@ -979,7 +1235,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:04:16+00:00",
       "last_seen": "2026-12-21T21:04:16+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "9b9bc2d444d1e3887f311dd92b275fcb1eecd7be",
@@ -998,7 +1254,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:04:14+00:00",
       "last_seen": "2026-12-21T21:04:14+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "1766d1fcce01f15e6e8217037e570d5574138309",
@@ -1017,7 +1273,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:04:12+00:00",
       "last_seen": "2026-12-21T21:04:12+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "d112b6b98c82bc5db52046dccf0811088f7b4a4a",
@@ -1040,7 +1296,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:04:11+00:00",
       "last_seen": "2026-12-21T21:04:11+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "6368cbaacc2690d17cfdba3a2d92aa792169551b",
@@ -1059,7 +1315,7 @@
       "sentiment": -1,
       "first_seen": "2026-12-21T21:02:14+00:00",
       "last_seen": "2026-12-21T21:02:14+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "8dec8861cc3cfce3ad813ed8ceeea1ab51525147",
@@ -1079,7 +1335,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:02:12+00:00",
       "last_seen": "2026-12-21T21:02:12+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "36c4eb4591b28dcdbb70e4614f1cd4befa025465",
@@ -1098,7 +1354,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:02:11+00:00",
       "last_seen": "2026-12-21T21:02:11+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "6b32bf5cbc3e73cd0f78e4c426cf32645c2bbc2f",
@@ -1125,7 +1381,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-21T21:02:10+00:00",
       "last_seen": "2026-12-21T21:02:10+00:00",
-      "count": 2
+      "count": 3
     },
     {
       "signature": "d938b7486a333a4c732cf136b1db35ef684e5bd1",
@@ -10047,257 +10303,6 @@
       "sentiment": 1,
       "first_seen": "2026-12-19T07:07:57+00:00",
       "last_seen": "2026-12-19T07:07:57+00:00",
-      "count": 1
-    },
-    {
-      "signature": "826674f6de234df6b6b3f0479f1995a88285bb5f",
-      "title": "🔔 \"댓글 남기면 추첨후 안심키링을\"…한샘, 이벤트 https://dreago.kr/news/694647",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "NWS",
-        "NWSA"
-      ],
-      "source_urls": [
-        "https://dreago.kr/news/694647",
-        "https://t.me/dreago_news_ch/337253"
-      ],
-      "materiality": 4,
-      "sentiment": 0,
-      "first_seen": "2026-12-19T07:05:56+00:00",
-      "last_seen": "2026-12-19T07:05:56+00:00",
-      "count": 1
-    },
-    {
-      "signature": "3275f319de9bc42e22f7f233209b9809a625558c",
-      "title": "🔔 [저녁 뉴스브리핑] 트럼프, 리사 쿡 해임 의사 재확인 外 https://dreago.kr/news/23b16c",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "NWS",
-        "NWSA"
-      ],
-      "source_urls": [
-        "https://dreago.kr/news/23b16c",
-        "https://t.me/dreago_news_ch/337252"
-      ],
-      "materiality": 4,
-      "sentiment": 0,
-      "first_seen": "2026-12-19T07:03:44+00:00",
-      "last_seen": "2026-12-19T07:03:44+00:00",
-      "count": 1
-    },
-    {
-      "signature": "e26aaa471d29cd4faf5fefb90af65d5348ab2180",
-      "title": "日 SMBC 앱 불법 조작해 예금 무단 인출, 피해 잇따라 2026-12-19",
-      "sectors": [
-        "AI인프라",
-        "거시/정책",
-        "미국빅테크"
-      ],
-      "keywords": [
-        "ai",
-        "fed",
-        "애플"
-      ],
-      "tickers": [
-        "NWS",
-        "NWSA",
-        "SMBC"
-      ],
-      "source_urls": [
-        "https://news.yahoo.co.jp/articles/4fed5173dbd2e8f394e556a44a2f671a8d8c44c7",
-        "https://t.me/aicorporateanalysisdeepdive/14842"
-      ],
-      "materiality": 13,
-      "sentiment": 0,
-      "first_seen": "2026-12-19T07:03:38+00:00",
-      "last_seen": "2026-12-19T07:03:38+00:00",
-      "count": 1
-    },
-    {
-      "signature": "92de41d683549476194d0c645e303b8ca126075d",
-      "title": "🔔 ‘한국은행 지방 이전 논란’에 입장 밝힌 BIS…“정치적 간섭 없어야” https://dreago.kr/news/d09caa",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "NWS",
-        "NWSA"
-      ],
-      "source_urls": [
-        "https://dreago.kr/news/d09caa",
-        "https://t.me/dreago_news_ch/337249"
-      ],
-      "materiality": 4,
-      "sentiment": 0,
-      "first_seen": "2026-12-19T06:56:10+00:00",
-      "last_seen": "2026-12-19T06:56:10+00:00",
-      "count": 1
-    },
-    {
-      "signature": "a9b5c934e151dfe4571fa71a7fc8ff98b18bd818",
-      "title": "🔔 아디다스에 운동화 사러 갔다가 '깜짝'…강남서 무슨 일이",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "NWS",
-        "NWSA"
-      ],
-      "source_urls": [
-        "https://dreago.kr/news/8effb0",
-        "https://t.me/dreago_news_ch/337248"
-      ],
-      "materiality": 4,
-      "sentiment": 0,
-      "first_seen": "2026-12-19T06:55:14+00:00",
-      "last_seen": "2026-12-19T06:55:14+00:00",
-      "count": 1
-    },
-    {
-      "signature": "8459a4dd6babe49df758c7b51cce04689a5a725a",
-      "title": "🔔 올리브영 가방이 무신사 입장권으로…'1등'을 광고에 쓰는 법",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "FFIV",
-        "NWS",
-        "NWSA"
-      ],
-      "source_urls": [
-        "https://dreago.kr/news/9a28f5",
-        "https://t.me/dreago_news_ch/337227"
-      ],
-      "materiality": 5,
-      "sentiment": 0,
-      "first_seen": "2026-12-19T03:37:45+00:00",
-      "last_seen": "2026-12-19T03:37:45+00:00",
-      "count": 1
-    },
-    {
-      "signature": "aef4b97cb1adfdf9b3e1cb378ff14537c7c99be1",
-      "title": "🔔 [알트 현물 ETF] HYPE·ZEC 2종 순유입...나머지는 보합 https://dreago.kr/news/9a4945",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "FTEC",
-        "NWS",
-        "NWSA",
-        "ZZZTT"
-      ],
-      "source_urls": [
-        "https://dreago.kr/news/9a4945",
-        "https://t.me/dreago_news_ch/337226"
-      ],
-      "materiality": 6,
-      "sentiment": 1,
-      "first_seen": "2026-12-19T03:31:31+00:00",
-      "last_seen": "2026-12-19T03:31:31+00:00",
-      "count": 1
-    },
-    {
-      "signature": "68a54a21229f8256a27573656bbf1b8dddfe6866",
-      "title": "🔔 이셋, 마이크로소프트 웹 서버 취약점 공격 2600만건 차단 https://dreago.kr/news/f7352b",
-      "sectors": [
-        "AI인프라",
-        "미국빅테크"
-      ],
-      "keywords": [
-        "마이크로소프트",
-        "서버"
-      ],
-      "tickers": [
-        "NWS",
-        "NWSA"
-      ],
-      "source_urls": [
-        "https://dreago.kr/news/f7352b",
-        "https://t.me/dreago_news_ch/337225"
-      ],
-      "materiality": 8,
-      "sentiment": 0,
-      "first_seen": "2026-12-19T03:23:01+00:00",
-      "last_seen": "2026-12-19T03:23:01+00:00",
-      "count": 1
-    },
-    {
-      "signature": "7569514eb78f68a00672d15946e3cc08a61280fa",
-      "title": "🔔 비트코인 양자 대응 업그레이드 논의…선택권·기존 호환성에 무게 https://dreago.kr/news/22c65d",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "NWS",
-        "NWSA"
-      ],
-      "source_urls": [
-        "https://dreago.kr/news/22c65d",
-        "https://t.me/dreago_news_ch/337224"
-      ],
-      "materiality": 4,
-      "sentiment": 0,
-      "first_seen": "2026-12-19T03:16:16+00:00",
-      "last_seen": "2026-12-19T03:16:16+00:00",
-      "count": 1
-    },
-    {
-      "signature": "d159cdbc6f787e5458222fce5c007a8d70cff08c",
-      "title": "🔔 EU 제22차 대러 제재에 쿠코인 포함…키르기스스탄 암호화폐 업체도 거래 금지 https://dreago.kr/news/3f…",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "FFIV",
-        "NWS",
-        "NWSA"
-      ],
-      "source_urls": [
-        "https://dreago.kr/news/3f56a6",
-        "https://t.me/dreago_news_ch/337223"
-      ],
-      "materiality": 5,
-      "sentiment": -1,
-      "first_seen": "2026-12-19T03:07:45+00:00",
-      "last_seen": "2026-12-19T03:07:45+00:00",
-      "count": 1
-    },
-    {
-      "signature": "24e499beb98f67ef0348a2f9ccb2d15e379e119a",
-      "title": "🔔 뉴욕증시 사흘째 상승…23일 밤 美 물가가 연말 랠리 가른다",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "NWS",
-        "NWSA"
-      ],
-      "source_urls": [
-        "https://dreago.kr/news/373295",
-        "https://t.me/dreago_news_ch/337222"
-      ],
-      "materiality": 4,
-      "sentiment": 1,
-      "first_seen": "2026-12-19T03:05:31+00:00",
-      "last_seen": "2026-12-19T03:05:31+00:00",
-      "count": 1
-    },
-    {
-      "signature": "0c99bfb1cb1aae3683c5e7abf205391e3bea825b",
-      "title": "🔔 압타바이오 \"신장질환 신약 미국 특허 등록 결정\" https://dreago.kr/news/ac244e",
-      "sectors": [
-        "바이오"
-      ],
-      "keywords": [
-        "신약"
-      ],
-      "tickers": [
-        "NWS",
-        "NWSA"
-      ],
-      "source_urls": [
-        "https://dreago.kr/news/ac244e",
-        "https://t.me/dreago_news_ch/337221"
-      ],
-      "materiality": 6,
-      "sentiment": 0,
-      "first_seen": "2026-12-19T03:04:45+00:00",
-      "last_seen": "2026-12-19T03:04:45+00:00",
       "count": 1
     }
   ]
