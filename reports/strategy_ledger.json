@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T20:31:04+09:00",
+  "updated_at": "2026-12-22T05:25:37+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -29394,7 +29394,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-19T10:27:11+09:00",
@@ -29405,10 +29405,18 @@
           "evaluated_at": "2026-12-20T09:44:58+09:00",
           "price": 148.74,
           "return_pct": 0.4349
+        },
+        "72h": {
+          "evaluated_at": "2026-12-22T05:25:37+09:00",
+          "price": 145.49,
+          "return_pct": -1.7597
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-20T09:44:58+09:00"
+      "learned_at": "2026-12-20T09:44:58+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-22T05:25:37+09:00",
+      "final_return_pct": -1.7597
     },
     {
       "id": "cbcddadb5b334ceb",
@@ -29460,7 +29468,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-19T10:27:11+09:00",
@@ -29471,10 +29479,18 @@
           "evaluated_at": "2026-12-20T09:44:58+09:00",
           "price": 677.9,
           "return_pct": 0.4029
+        },
+        "72h": {
+          "evaluated_at": "2026-12-22T05:25:37+09:00",
+          "price": 676.8,
+          "return_pct": 0.2399
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-20T09:44:58+09:00"
+      "learned_at": "2026-12-20T09:44:58+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-22T05:25:37+09:00",
+      "final_return_pct": 0.2399
     },
     {
       "id": "6c726cf602a4f988",
@@ -29510,7 +29526,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-19T10:27:11+09:00",
@@ -29521,10 +29537,18 @@
           "evaluated_at": "2026-12-20T09:44:58+09:00",
           "price": 136.62,
           "return_pct": -0.1644
+        },
+        "72h": {
+          "evaluated_at": "2026-12-22T05:25:37+09:00",
+          "price": 137.84,
+          "return_pct": 0.7271
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-20T09:44:58+09:00"
+      "learned_at": "2026-12-20T09:44:58+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-22T05:25:37+09:00",
+      "final_return_pct": 0.7271
     },
     {
       "id": "b9f37ea74e8726db",
@@ -30176,9 +30200,15 @@
           "evaluated_at": "2026-12-21T10:49:21+09:00",
           "price": 148.74,
           "return_pct": 0.0
+        },
+        "24h": {
+          "evaluated_at": "2026-12-22T05:25:37+09:00",
+          "price": 145.49,
+          "return_pct": -2.185
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-22T05:25:37+09:00"
     },
     {
       "id": "29d8a9b47f78b830",
@@ -30237,9 +30267,15 @@
           "evaluated_at": "2026-12-21T10:49:21+09:00",
           "price": 677.9,
           "return_pct": 0.0
+        },
+        "24h": {
+          "evaluated_at": "2026-12-22T05:25:37+09:00",
+          "price": 676.8,
+          "return_pct": -0.1623
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-22T05:25:37+09:00"
     },
     {
       "id": "9134bd09e533f5cf",
@@ -30281,9 +30317,15 @@
           "evaluated_at": "2026-12-21T10:49:21+09:00",
           "price": 136.62,
           "return_pct": 0.0
+        },
+        "24h": {
+          "evaluated_at": "2026-12-22T05:25:37+09:00",
+          "price": 137.84,
+          "return_pct": 0.893
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-22T05:25:37+09:00"
     }
   ]
 }
