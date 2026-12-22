@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T07:04:02+09:00",
+  "updated_at": "2026-12-22T12:31:25+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -29601,7 +29601,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-19T18:52:10+09:00",
@@ -29612,10 +29612,18 @@
           "evaluated_at": "2026-12-20T10:36:06+09:00",
           "price": 148.74,
           "return_pct": -0.2574
+        },
+        "72h": {
+          "evaluated_at": "2026-12-22T12:31:25+09:00",
+          "price": 147.52,
+          "return_pct": -1.0755
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-20T10:36:06+09:00"
+      "learned_at": "2026-12-20T10:36:06+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-22T12:31:25+09:00",
+      "final_return_pct": -1.0755
     },
     {
       "id": "4edaa06a7d5b64fb",
@@ -29668,7 +29676,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-19T18:52:10+09:00",
@@ -29679,10 +29687,18 @@
           "evaluated_at": "2026-12-20T10:36:06+09:00",
           "price": 677.9,
           "return_pct": -0.2004
+        },
+        "72h": {
+          "evaluated_at": "2026-12-22T12:31:25+09:00",
+          "price": 677.99,
+          "return_pct": -0.1871
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-20T10:36:06+09:00"
+      "learned_at": "2026-12-20T10:36:06+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-22T12:31:25+09:00",
+      "final_return_pct": -0.1871
     },
     {
       "id": "468df4cba8e4d51c",
@@ -29735,7 +29751,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-19T18:52:10+09:00",
@@ -29746,10 +29762,18 @@
           "evaluated_at": "2026-12-20T10:36:06+09:00",
           "price": 333.99,
           "return_pct": -0.2717
+        },
+        "72h": {
+          "evaluated_at": "2026-12-22T12:31:25+09:00",
+          "price": 331.29,
+          "return_pct": -1.0779
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-20T10:36:06+09:00"
+      "learned_at": "2026-12-20T10:36:06+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-22T12:31:25+09:00",
+      "final_return_pct": -1.0779
     },
     {
       "id": "a173a965fbbabc6a",
@@ -30482,6 +30506,168 @@
         }
       ],
       "price_source": "Yahoo Finance extended-hours",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "7f6aef9e070373bb",
+      "created_at": "2026-12-22T12:31:25+09:00",
+      "slot": "morning",
+      "ticker": "SOXX",
+      "asset": "미국 반도체",
+      "direction": "LONG",
+      "entry_price": 147.52,
+      "entry_zone": [
+        146.7824,
+        148.2576
+      ],
+      "stop_price": 136.494668,
+      "target_price": 169.570664,
+      "score": 10.833,
+      "components": {
+        "momentum": 3.0544217349803446,
+        "regime": 2.0,
+        "news": 4.0,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +3.05, regime +2.00, news +4.00, defensive +0.00",
+      "weights": {
+        "momentum": 1.1095,
+        "regime": 0.7219,
+        "news": 1.5,
+        "defensive": 0.885
+      },
+      "reason": "글로벌 레짐 +2.00, 모멘텀 +3.05, 뉴스 +4.00 / 연결 뉴스: 미국 기업 섹터별 소식 정리; 🇺🇸 미국 증시 마감 브리핑 📅 2026년 12월 22일",
+      "news_evidence": [
+        {
+          "title": "미국 기업 섹터별 소식 정리",
+          "urls": [
+            "https://t.me/insidertracking/72188"
+          ],
+          "last_seen": "2026-12-21T21:14:12+00:00"
+        },
+        {
+          "title": "🇺🇸 미국 증시 마감 브리핑 📅 2026년 12월 22일",
+          "urls": [
+            "https://t.me/insidertracking",
+            "https://t.me/insidertracking/72180"
+          ],
+          "last_seen": "2026-12-21T21:17:12+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "fe8708c79256f4b2",
+      "created_at": "2026-12-22T12:31:25+09:00",
+      "slot": "morning",
+      "ticker": "QQQ",
+      "asset": "나스닥100",
+      "direction": "LONG",
+      "entry_price": 677.99,
+      "entry_zone": [
+        674.60005,
+        681.37995
+      ],
+      "stop_price": 656.991763,
+      "target_price": 719.986474,
+      "score": 9.352,
+      "components": {
+        "momentum": 1.719945463354444,
+        "regime": 2.0,
+        "news": 4.0,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +1.72, regime +2.00, news +4.00, defensive +0.00",
+      "weights": {
+        "momentum": 1.1095,
+        "regime": 0.7219,
+        "news": 1.5,
+        "defensive": 0.885
+      },
+      "reason": "글로벌 레짐 +2.00, 모멘텀 +1.72, 뉴스 +4.00 / 연결 뉴스: 미국 기업 섹터별 소식 정리; 🇺🇸 미국 증시 마감 브리핑 📅 2026년 12월 22일",
+      "news_evidence": [
+        {
+          "title": "미국 기업 섹터별 소식 정리",
+          "urls": [
+            "https://t.me/insidertracking/72188"
+          ],
+          "last_seen": "2026-12-21T21:14:12+00:00"
+        },
+        {
+          "title": "🇺🇸 미국 증시 마감 브리핑 📅 2026년 12월 22일",
+          "urls": [
+            "https://t.me/insidertracking",
+            "https://t.me/insidertracking/72180"
+          ],
+          "last_seen": "2026-12-21T21:17:12+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "14f6f6267555d2d7",
+      "created_at": "2026-12-22T12:31:25+09:00",
+      "slot": "morning",
+      "ticker": "GLD",
+      "asset": "금",
+      "direction": "LONG",
+      "entry_price": 331.29,
+      "entry_zone": [
+        329.63355,
+        332.94645
+      ],
+      "stop_price": 322.252602,
+      "target_price": 349.364796,
+      "score": 2.856,
+      "components": {
+        "momentum": -0.41453356831677657,
+        "regime": -0.7,
+        "news": 2.547550953855637,
+        "defensive": 0.0
+      },
+      "component_text": "momentum -0.41, regime -0.70, news +2.55, defensive +0.00",
+      "weights": {
+        "momentum": 1.1095,
+        "regime": 0.7219,
+        "news": 1.5,
+        "defensive": 0.885
+      },
+      "reason": "글로벌 레짐 -0.70, 모멘텀 -0.41, 뉴스 +2.55 / 연결 뉴스: 미국 기업 섹터별 소식 정리; 🇺🇸 미국 증시 마감 브리핑 📅 2026년 12월 22일",
+      "news_evidence": [
+        {
+          "title": "미국 기업 섹터별 소식 정리",
+          "urls": [
+            "https://t.me/insidertracking/72188"
+          ],
+          "last_seen": "2026-12-21T21:14:12+00:00"
+        },
+        {
+          "title": "🇺🇸 미국 증시 마감 브리핑 📅 2026년 12월 22일",
+          "urls": [
+            "https://t.me/insidertracking",
+            "https://t.me/insidertracking/72180"
+          ],
+          "last_seen": "2026-12-21T21:17:12+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
