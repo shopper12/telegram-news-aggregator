@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-23T05:18:34+09:00",
+  "updated_at": "2026-12-23T11:15:43+09:00",
   "weights": {
     "momentum": 1.1095,
     "regime": 0.7219,
@@ -64,9 +64,9 @@
     }
   },
   "last_run": {
-    "timestamp": "2026-12-23T05:18:34+09:00",
-    "kind": "regular",
-    "slot": null,
+    "timestamp": "2026-12-23T11:15:43+09:00",
+    "kind": "strategy_morning",
+    "slot": "morning",
     "regime": "mixed",
     "regime_score": 0.0,
     "recommendation_ids": []
