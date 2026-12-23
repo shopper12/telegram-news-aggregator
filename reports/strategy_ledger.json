@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T04:25:03+09:00",
+  "updated_at": "2026-12-24T04:41:02+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -30988,6 +30988,169 @@
           "return_pct": 0.8883
         }
       },
+      "learned_24h": false
+    },
+    {
+      "id": "c456175f933bb9c5",
+      "created_at": "2026-12-24T04:41:02+09:00",
+      "slot": "evening",
+      "ticker": "EWY",
+      "asset": "한국 주식",
+      "direction": "LONG",
+      "entry_price": 126.72,
+      "entry_zone": [
+        126.0864,
+        127.3536
+      ],
+      "stop_price": 119.579098,
+      "target_price": 141.001804,
+      "score": 4.353,
+      "components": {
+        "momentum": 1.8544419932165979,
+        "regime": 0.0,
+        "news": 1.5319640183530094,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +1.85, regime +0.00, news +1.53, defensive +0.00",
+      "weights": {
+        "momentum": 1.1083,
+        "regime": 0.7185,
+        "news": 1.5,
+        "defensive": 0.8818
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +1.85, 뉴스 +1.53 / 연결 뉴스: 마켓레이더; 메리츠증권 – 2027년 반도체 산업 전망 Prolonged Upcycle – 메모리 상승 사이클의 연장 2026년 하반기 반도…",
+      "news_evidence": [
+        {
+          "title": "마켓레이더",
+          "urls": [
+            "https://t.me/chel3337/36886",
+            "https://t.me/sharpha/60587"
+          ],
+          "last_seen": "2026-12-23T02:13:14+00:00"
+        },
+        {
+          "title": "메리츠증권 – 2027년 반도체 산업 전망 Prolonged Upcycle – 메모리 상승 사이클의 연장 2026년 하반기 반도…",
+          "urls": [
+            "https://t.me/insidertracking/72294",
+            "https://t.me/sharpha/60586"
+          ],
+          "last_seen": "2026-12-23T02:09:13+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "5586097558767232",
+      "created_at": "2026-12-24T04:41:02+09:00",
+      "slot": "evening",
+      "ticker": "QQQ",
+      "asset": "나스닥100",
+      "direction": "LONG",
+      "entry_price": 675.07,
+      "entry_zone": [
+        671.69465,
+        678.44535
+      ],
+      "stop_price": 654.655346,
+      "target_price": 715.899309,
+      "score": 3.816,
+      "components": {
+        "momentum": 2.0974671172935975,
+        "regime": 0.0,
+        "news": 0.9940435231891203,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +2.10, regime +0.00, news +0.99, defensive +0.00",
+      "weights": {
+        "momentum": 1.1083,
+        "regime": 0.7185,
+        "news": 1.5,
+        "defensive": 0.8818
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +2.10, 뉴스 +0.99 / 연결 뉴스: 마켓레이더; 메리츠증권 – 2027년 반도체 산업 전망 Prolonged Upcycle – 메모리 상승 사이클의 연장 2026년 하반기 반도…",
+      "news_evidence": [
+        {
+          "title": "마켓레이더",
+          "urls": [
+            "https://t.me/chel3337/36886",
+            "https://t.me/sharpha/60587"
+          ],
+          "last_seen": "2026-12-23T02:13:14+00:00"
+        },
+        {
+          "title": "메리츠증권 – 2027년 반도체 산업 전망 Prolonged Upcycle – 메모리 상승 사이클의 연장 2026년 하반기 반도…",
+          "urls": [
+            "https://t.me/insidertracking/72294",
+            "https://t.me/sharpha/60586"
+          ],
+          "last_seen": "2026-12-23T02:09:13+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "073cf6fd2ade867b",
+      "created_at": "2026-12-24T04:41:02+09:00",
+      "slot": "evening",
+      "ticker": "USO",
+      "asset": "원유",
+      "direction": "LONG",
+      "entry_price": 137.34,
+      "entry_zone": [
+        136.6533,
+        138.0267
+      ],
+      "stop_price": 131.932907,
+      "target_price": 148.154186,
+      "score": 2.338,
+      "components": {
+        "momentum": 1.9797171743450048,
+        "regime": 0.2,
+        "news": 0.0,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +1.98, regime +0.20, news +0.00, defensive +0.00",
+      "weights": {
+        "momentum": 1.1083,
+        "regime": 0.7185,
+        "news": 1.5,
+        "defensive": 0.8818
+      },
+      "reason": "글로벌 레짐 +0.20, 모멘텀 +1.98, 뉴스 +0.00 / 연결 뉴스: 제목 : 엔비디아 반도체, 이란 군사용 드론서 발견…우회 수출 우려 *연합인포맥스* 시킹알파는 “중동 지역에서 미군을 겨냥하는 …; 뉴욕타임스에 따르면 미국 정보당국이 최근 중동 지역의 미군 시설을 공격한 이란제 드론 내부에서 수출이 금지된 엔비디아 젯슨",
+      "news_evidence": [
+        {
+          "title": "제목 : 엔비디아 반도체, 이란 군사용 드론서 발견…우회 수출 우려 *연합인포맥스* 시킹알파는 “중동 지역에서 미군을 겨냥하는 …",
+          "urls": [
+            "https://t.me/kwusa/62018"
+          ],
+          "last_seen": "2026-12-23T00:48:10+00:00"
+        },
+        {
+          "title": "뉴욕타임스에 따르면 미국 정보당국이 최근 중동 지역의 미군 시설을 공격한 이란제 드론 내부에서 수출이 금지된 엔비디아 젯슨",
+          "urls": [
+            "https://t.me/insidertracking/72279"
+          ],
+          "last_seen": "2026-12-22T21:53:29+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
       "learned_24h": false
     }
   ]
