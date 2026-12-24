@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T04:20:26+09:00",
+  "updated_at": "2026-12-25T04:38:33+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -31364,6 +31364,108 @@
           "return_pct": 0.3936
         }
       },
+      "learned_24h": false
+    },
+    {
+      "id": "6f69222d67de3355",
+      "created_at": "2026-12-25T04:38:33+09:00",
+      "slot": "evening",
+      "ticker": "QQQ",
+      "asset": "나스닥100",
+      "direction": "LONG",
+      "entry_price": 679.751,
+      "entry_zone": [
+        676.352245,
+        683.149755
+      ],
+      "stop_price": 659.686182,
+      "target_price": 719.880636,
+      "score": 4.499,
+      "components": {
+        "momentum": 1.5763578275575905,
+        "regime": 0.0,
+        "news": 1.8356015015760418,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +1.58, regime +0.00, news +1.84, defensive +0.00",
+      "weights": {
+        "momentum": 1.1076,
+        "regime": 0.7167,
+        "news": 1.5,
+        "defensive": 0.8802
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +1.58, 뉴스 +1.84 / 연결 뉴스: 미국 기업 섹터별 소식 정리; [키움 글로벌 ETF 김진영] 🌏글로벌 ETF Daily (12/24) (12/23 종가기준) (Daily Return) 📈 주…",
+      "news_evidence": [
+        {
+          "title": "미국 기업 섹터별 소식 정리",
+          "urls": [
+            "https://t.me/insidertracking/72322",
+            "https://t.me/insidertracking/72336"
+          ],
+          "last_seen": "2026-12-23T21:27:56+00:00"
+        },
+        {
+          "title": "[키움 글로벌 ETF 김진영] 🌏글로벌 ETF Daily (12/24) (12/23 종가기준) (Daily Return) 📈 주…",
+          "urls": [
+            "https://buly.kr/3jBb5ja",
+            "https://buly.kr/8Tu3Zkn"
+          ],
+          "last_seen": "2026-12-23T23:00:49+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "bcb741e7be9b2d77",
+      "created_at": "2026-12-25T04:38:33+09:00",
+      "slot": "evening",
+      "ticker": "BTC-USD",
+      "asset": "비트코인",
+      "direction": "LONG",
+      "entry_price": 48501.32,
+      "entry_zone": [
+        48258.8134,
+        48743.8266
+      ],
+      "stop_price": 45429.858458,
+      "target_price": 54644.243085,
+      "score": 2.175,
+      "components": {
+        "momentum": 1.9480039123320543,
+        "regime": 0.0,
+        "news": 0.01138029618229167,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +1.95, regime +0.00, news +0.01, defensive +0.00",
+      "weights": {
+        "momentum": 1.1076,
+        "regime": 0.7167,
+        "news": 1.5,
+        "defensive": 0.8802
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +1.95, 뉴스 +0.01 / 연결 뉴스: 비트맥스, 비트코인 전량 매각 영향에 3거래일 연속 상한가 https://m.stock.naver.com/investment/n…",
+      "news_evidence": [
+        {
+          "title": "비트맥스, 비트코인 전량 매각 영향에 3거래일 연속 상한가 https://m.stock.naver.com/investment/n…",
+          "urls": [
+            "https://m.stock.naver.com/investment/news/flashnews/008/0005459799",
+            "https://t.me/moneythemestock/67966"
+          ],
+          "last_seen": "2026-12-24T00:36:31+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
       "learned_24h": false
     }
   ]
