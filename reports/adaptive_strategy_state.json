@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "updated_at": "2026-12-24T04:52:28+09:00",
+  "updated_at": "2026-12-24T11:34:50+09:00",
   "weights": {
-    "momentum": 1.1083,
-    "regime": 0.7185,
+    "momentum": 1.1076,
+    "regime": 0.7167,
     "news": 1.5,
-    "defensive": 0.8818
+    "defensive": 0.8802
   },
   "stats": {
-    "evaluated_24h": 429,
-    "wins_24h": 155,
-    "losses_24h": 124,
+    "evaluated_24h": 432,
+    "wins_24h": 157,
+    "losses_24h": 125,
     "flat_24h": 150,
-    "average_return_24h_pct": 0.1068,
-    "average_win_24h_pct": 1.8437,
-    "average_loss_24h_pct": -1.9338,
-    "payoff_ratio_24h": 0.9534,
+    "average_return_24h_pct": 0.1029,
+    "average_win_24h_pct": 1.8365,
+    "average_loss_24h_pct": -1.9496,
+    "payoff_ratio_24h": 0.942,
     "max_drawdown_24h_pct": 55.9126,
     "weight_adjustment_active": true,
     "weight_min_samples": 200,
@@ -23,14 +23,14 @@
   },
   "asset_stats": {
     "QQQ": {
-      "evaluated": 79,
-      "wins": 31,
-      "average_return_pct": 0.2577
+      "evaluated": 80,
+      "wins": 32,
+      "average_return_pct": 0.2712
     },
     "SOXX": {
-      "evaluated": 90,
-      "wins": 33,
-      "average_return_pct": 0.1643
+      "evaluated": 91,
+      "wins": 34,
+      "average_return_pct": 0.1759
     },
     "GLD": {
       "evaluated": 64,
@@ -43,9 +43,9 @@
       "average_return_pct": -0.18
     },
     "USO": {
-      "evaluated": 47,
+      "evaluated": 48,
       "wins": 18,
-      "average_return_pct": 0.3198
+      "average_return_pct": 0.2319
     },
     "BTC-USD": {
       "evaluated": 17,
@@ -64,11 +64,15 @@
     }
   },
   "last_run": {
-    "timestamp": "2026-12-24T04:52:28+09:00",
-    "kind": "regular",
-    "slot": null,
-    "regime": "mixed",
-    "regime_score": 0.373,
-    "recommendation_ids": []
+    "timestamp": "2026-12-24T11:34:50+09:00",
+    "kind": "strategy_morning",
+    "slot": "morning",
+    "regime": "risk_on",
+    "regime_score": 0.94,
+    "recommendation_ids": [
+      "d15cae3373543cd8",
+      "48a1b73301b93c19",
+      "36998c890f47e697"
+    ]
   }
 }

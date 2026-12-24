@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T04:52:28+09:00",
+  "updated_at": "2026-12-24T11:34:50+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -30874,9 +30874,15 @@
           "evaluated_at": "2026-12-23T11:56:49+09:00",
           "price": 670.34,
           "return_pct": 0.4782
+        },
+        "24h": {
+          "evaluated_at": "2026-12-24T11:34:50+09:00",
+          "price": 676.0785,
+          "return_pct": 1.3383
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-24T11:34:50+09:00"
     },
     {
       "id": "97d3d026dd4b1f38",
@@ -30927,9 +30933,15 @@
           "evaluated_at": "2026-12-23T11:56:49+09:00",
           "price": 142.4,
           "return_pct": -0.0632
+        },
+        "24h": {
+          "evaluated_at": "2026-12-24T11:34:50+09:00",
+          "price": 136.931,
+          "return_pct": -3.9013
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-24T11:34:50+09:00"
     },
     {
       "id": "de5d1da584bad7e8",
@@ -30986,9 +30998,15 @@
           "evaluated_at": "2026-12-23T11:56:49+09:00",
           "price": 141.4,
           "return_pct": 0.8883
+        },
+        "24h": {
+          "evaluated_at": "2026-12-24T11:34:50+09:00",
+          "price": 141.861,
+          "return_pct": 1.2172
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-24T11:34:50+09:00"
     },
     {
       "id": "c456175f933bb9c5",
@@ -31042,7 +31060,13 @@
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
       "status": "open",
-      "evaluations": {},
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2026-12-24T11:34:50+09:00",
+          "price": 126.64,
+          "return_pct": -0.0631
+        }
+      },
       "learned_24h": false
     },
     {
@@ -31097,7 +31121,13 @@
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
       "status": "open",
-      "evaluations": {},
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2026-12-24T11:34:50+09:00",
+          "price": 676.0785,
+          "return_pct": 0.1494
+        }
+      },
       "learned_24h": false
     },
     {
@@ -31146,6 +31176,168 @@
         }
       ],
       "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2026-12-24T11:34:50+09:00",
+          "price": 136.931,
+          "return_pct": -0.2978
+        }
+      },
+      "learned_24h": false
+    },
+    {
+      "id": "d15cae3373543cd8",
+      "created_at": "2026-12-24T11:34:50+09:00",
+      "slot": "morning",
+      "ticker": "SOXX",
+      "asset": "미국 반도체",
+      "direction": "LONG",
+      "entry_price": 141.861,
+      "entry_zone": [
+        141.151695,
+        142.570305
+      ],
+      "stop_price": 131.954941,
+      "target_price": 161.673118,
+      "score": 10.514,
+      "components": {
+        "momentum": 2.781722614532984,
+        "regime": 2.0,
+        "news": 4.0,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +2.78, regime +2.00, news +4.00, defensive +0.00",
+      "weights": {
+        "momentum": 1.1076,
+        "regime": 0.7167,
+        "news": 1.5,
+        "defensive": 0.8802
+      },
+      "reason": "글로벌 레짐 +2.00, 모멘텀 +2.78, 뉴스 +4.00 / 연결 뉴스: 미국 기업 섹터별 소식 정리; [키움 글로벌 ETF 김진영] 🌏글로벌 ETF Daily (12/24) (12/23 종가기준) (Daily Return) 📈 주…",
+      "news_evidence": [
+        {
+          "title": "미국 기업 섹터별 소식 정리",
+          "urls": [
+            "https://t.me/insidertracking/72322",
+            "https://t.me/insidertracking/72336"
+          ],
+          "last_seen": "2026-12-23T21:27:56+00:00"
+        },
+        {
+          "title": "[키움 글로벌 ETF 김진영] 🌏글로벌 ETF Daily (12/24) (12/23 종가기준) (Daily Return) 📈 주…",
+          "urls": [
+            "https://buly.kr/3jBb5ja",
+            "https://buly.kr/8Tu3Zkn"
+          ],
+          "last_seen": "2026-12-23T23:00:49+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "48a1b73301b93c19",
+      "created_at": "2026-12-24T11:34:50+09:00",
+      "slot": "morning",
+      "ticker": "QQQ",
+      "asset": "나스닥100",
+      "direction": "LONG",
+      "entry_price": 676.0785,
+      "entry_zone": [
+        672.698107,
+        679.458892
+      ],
+      "stop_price": 655.549568,
+      "target_price": 717.136363,
+      "score": 10.303,
+      "components": {
+        "momentum": 2.591138938799764,
+        "regime": 2.0,
+        "news": 4.0,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +2.59, regime +2.00, news +4.00, defensive +0.00",
+      "weights": {
+        "momentum": 1.1076,
+        "regime": 0.7167,
+        "news": 1.5,
+        "defensive": 0.8802
+      },
+      "reason": "글로벌 레짐 +2.00, 모멘텀 +2.59, 뉴스 +4.00 / 연결 뉴스: 미국 기업 섹터별 소식 정리; [키움 글로벌 ETF 김진영] 🌏글로벌 ETF Daily (12/24) (12/23 종가기준) (Daily Return) 📈 주…",
+      "news_evidence": [
+        {
+          "title": "미국 기업 섹터별 소식 정리",
+          "urls": [
+            "https://t.me/insidertracking/72322",
+            "https://t.me/insidertracking/72336"
+          ],
+          "last_seen": "2026-12-23T21:27:56+00:00"
+        },
+        {
+          "title": "[키움 글로벌 ETF 김진영] 🌏글로벌 ETF Daily (12/24) (12/23 종가기준) (Daily Return) 📈 주…",
+          "urls": [
+            "https://buly.kr/3jBb5ja",
+            "https://buly.kr/8Tu3Zkn"
+          ],
+          "last_seen": "2026-12-23T23:00:49+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "36998c890f47e697",
+      "created_at": "2026-12-24T11:34:50+09:00",
+      "slot": "morning",
+      "ticker": "USO",
+      "asset": "원유",
+      "direction": "LONG",
+      "entry_price": 136.931,
+      "entry_zone": [
+        136.246345,
+        137.615655
+      ],
+      "stop_price": 131.211549,
+      "target_price": 148.369902,
+      "score": 3.7,
+      "components": {
+        "momentum": 3.2917601824453664,
+        "regime": 0.4,
+        "news": -0.15485878333958333,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +3.29, regime +0.40, news -0.15, defensive +0.00",
+      "weights": {
+        "momentum": 1.1076,
+        "regime": 0.7167,
+        "news": 1.5,
+        "defensive": 0.8802
+      },
+      "reason": "글로벌 레짐 +0.40, 모멘텀 +3.29, 뉴스 -0.15 / 연결 뉴스: # VIX변동성지표 200일선 이탈후 추가하락하며 박스권 하단으로 안정됨 # WTI유가 20일선 재차 소폭이탈하며 81불대로 안…",
+      "news_evidence": [
+        {
+          "title": "# VIX변동성지표 200일선 이탈후 추가하락하며 박스권 하단으로 안정됨 # WTI유가 20일선 재차 소폭이탈하며 81불대로 안…",
+          "urls": [
+            "https://t.me/stockgrandmaster/12688"
+          ],
+          "last_seen": "2026-12-23T23:13:43+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
