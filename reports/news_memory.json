@@ -1,7 +1,100 @@
 {
   "version": 2,
-  "updated_at": "2026-12-25T13:26:37+09:00",
+  "updated_at": "2026-12-25T20:44:35+09:00",
   "events": [
+    {
+      "signature": "3f1a553bd2f8e6896c0df7751cbe74453ad7325d",
+      "title": "🌎 글로벌 뉴스 브리핑",
+      "sectors": [
+        "AI인프라",
+        "거시/정책",
+        "반도체",
+        "조선"
+      ],
+      "keywords": [
+        "ai",
+        "관세",
+        "금리",
+        "반도체",
+        "정책",
+        "조선"
+      ],
+      "tickers": [
+        "019680.KS",
+        "205500.KQ",
+        "227420.KQ"
+      ],
+      "source_urls": [
+        "https://t.me/insidertracking/72435"
+      ],
+      "materiality": 21,
+      "sentiment": 1,
+      "first_seen": "2026-12-25T11:33:58+00:00",
+      "last_seen": "2026-12-25T11:33:58+00:00",
+      "count": 1
+    },
+    {
+      "signature": "51a81831ae7bb0b3abab7d8fae459e912993463b",
+      "title": "#AI #셜로킹 https://www.hankyung.com/article/2026122387641 ‘AI 셜로킹",
+      "sectors": [
+        "AI인프라",
+        "미국빅테크"
+      ],
+      "keywords": [
+        "ai",
+        "애플"
+      ],
+      "tickers": [
+        "OS"
+      ],
+      "source_urls": [
+        "https://hankyung.com/article/2026122387641",
+        "https://t.me/FastStockNewsUSA/25464",
+        "https://t.me/c/1208429502/129966"
+      ],
+      "materiality": 9,
+      "sentiment": 1,
+      "first_seen": "2026-12-25T10:57:23+00:00",
+      "last_seen": "2026-12-25T10:57:23+00:00",
+      "count": 2
+    },
+    {
+      "signature": "9ed13f25e80d0f5d17ca72c91e34f86782f3fddc",
+      "title": "트럼프, 대중국 AI 반도체 수출통제 법안 서명 예고 NBC·Reuters·Bloomberg·FT 종합 정리 1. 4개 외신 공…",
+      "sectors": [
+        "AI인프라",
+        "거시/정책",
+        "바이오",
+        "반도체"
+      ],
+      "keywords": [
+        "ai",
+        "gpu",
+        "규제",
+        "데이터센터",
+        "반도체",
+        "정책",
+        "허가"
+      ],
+      "tickers": [
+        "205500.KQ",
+        "ATI",
+        "FT",
+        "NWS",
+        "NWSA",
+        "XP",
+        "XPO"
+      ],
+      "source_urls": [
+        "https://t.me/cyber_rangers/19384",
+        "https://x.com/DrNHJ/status/2136276604909502891?Ki=tWfscgOcZ9jbUSiFFXw&s=20"
+      ],
+      "materiality": 31,
+      "sentiment": 0,
+      "first_seen": "2026-12-25T10:50:27+00:00",
+      "last_seen": "2026-12-25T10:50:27+00:00",
+      "count": 1
+    },
     {
       "signature": "4c24cb0431bcd84f58a214be34b17139c545e3cd",
       "title": "개인적인 의견이나 정치적 해석 없이, 미국 의회조사국의 최신 보고서에 명시된 팩트와 내용만 정리해드렸습니다. 📺 https://…",
@@ -10818,101 +10911,6 @@
       "sentiment": 1,
       "first_seen": "2026-12-22T23:41:14+00:00",
       "last_seen": "2026-12-22T23:41:14+00:00",
-      "count": 2
-    },
-    {
-      "signature": "aba001f09d8ddc341ce6b6c1738aaf897abdd4ba",
-      "title": "속보: 트럼프 대통령이 의회를 통과한 반도체 수출통제 법안 서명에 망설이는 모습을 보였다. 그는 월스트리트저널",
-      "sectors": [
-        "AI인프라",
-        "거시/정책",
-        "미국빅테크",
-        "바이오",
-        "반도체"
-      ],
-      "keywords": [
-        "amd",
-        "sk하이닉스",
-        "규제",
-        "데이터센터",
-        "반도체",
-        "삼성전자",
-        "엔비디아",
-        "허가"
-      ],
-      "tickers": [
-        "000660.KS",
-        "005930.KS",
-        "AMAT",
-        "ATI",
-        "KLAC",
-        "LRCX",
-        "WSJ",
-        "XP"
-      ],
-      "source_urls": [
-        "https://t.me/TNBfolio/72481",
-        "https://t.me/sharpha/60540"
-      ],
-      "materiality": 35,
-      "sentiment": -3,
-      "first_seen": "2026-12-22T23:29:57+00:00",
-      "last_seen": "2026-12-22T23:40:55+00:00",
-      "count": 3
-    },
-    {
-      "signature": "4f78d1c1d7750ce6ef29b08d9f3f5f43389ae912",
-      "title": "삼성전자 서울 R&D 캠퍼스, 국내 최초 스마트빌딩 인증 플래티넘 획득 https://n.news.naver.com/mnews/…",
-      "sectors": [
-        "반도체"
-      ],
-      "keywords": [
-        "삼성전자"
-      ],
-      "tickers": [
-        "005930.KS",
-        "035420.KS",
-        "NNBR",
-        "NWS",
-        "NWSA"
-      ],
-      "source_urls": [
-        "https://n.news.naver.com/mnews/article/003/0014401126",
-        "https://t.me/moneythemestock/67917"
-      ],
-      "materiality": 9,
-      "sentiment": 0,
-      "first_seen": "2026-12-22T23:37:56+00:00",
-      "last_seen": "2026-12-22T23:37:56+00:00",
-      "count": 2
-    },
-    {
-      "signature": "6549097d119181281997cd63a1fa899e80709d11",
-      "title": "美 대중 제재 강화로 반도체 장비업체들의 중국 매출 위험 확대 https://m.stock.naver.com/investment…",
-      "sectors": [
-        "미국빅테크",
-        "반도체"
-      ],
-      "keywords": [
-        "amd",
-        "반도체",
-        "엔비디아"
-      ],
-      "tickers": [
-        "035420.KS",
-        "AMD",
-        "KLAC",
-        "NWS",
-        "NWSA"
-      ],
-      "source_urls": [
-        "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2859893",
-        "https://t.me/moneythemestock/67916"
-      ],
-      "materiality": 11,
-      "sentiment": -1,
-      "first_seen": "2026-12-22T23:37:54+00:00",
-      "last_seen": "2026-12-22T23:37:54+00:00",
       "count": 2
     }
   ]
