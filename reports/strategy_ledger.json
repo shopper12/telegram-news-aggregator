@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T04:08:51+09:00",
+  "updated_at": "2026-12-26T04:25:42+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -31745,6 +31745,99 @@
           "return_pct": 0.0
         }
       },
+      "learned_24h": false
+    },
+    {
+      "id": "5cfe1803e82c3633",
+      "created_at": "2026-12-26T04:25:42+09:00",
+      "slot": "evening",
+      "ticker": "BTC-USD",
+      "asset": "비트코인",
+      "direction": "LONG",
+      "entry_price": 49383.58,
+      "entry_zone": [
+        49136.6621,
+        49630.4979
+      ],
+      "stop_price": 46380.585023,
+      "target_price": 55389.569954,
+      "score": 3.31,
+      "components": {
+        "momentum": 2.992933005304862,
+        "regime": 0.0,
+        "news": 0.0,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +2.99, regime +0.00, news +0.00, defensive +0.00",
+      "weights": {
+        "momentum": 1.106,
+        "regime": 0.7132,
+        "news": 1.5,
+        "defensive": 0.877
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +2.99, 뉴스 +0.00",
+      "news_evidence": [],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "fca6d5c4118f009e",
+      "created_at": "2026-12-26T04:25:42+09:00",
+      "slot": "evening",
+      "ticker": "QQQ",
+      "asset": "나스닥100",
+      "direction": "LONG",
+      "entry_price": 680.84,
+      "entry_zone": [
+        677.4358,
+        684.2442
+      ],
+      "stop_price": 660.743037,
+      "target_price": 721.033926,
+      "score": 2.392,
+      "components": {
+        "momentum": 1.3447387870343899,
+        "regime": 0.0,
+        "news": 0.6034641004086343,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +1.34, regime +0.00, news +0.60, defensive +0.00",
+      "weights": {
+        "momentum": 1.106,
+        "regime": 0.7132,
+        "news": 1.5,
+        "defensive": 0.877
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +1.34, 뉴스 +0.60 / 연결 뉴스: 🇺🇸 미국 증시 마감 브리핑 📅 2026년 12월 25일; 미국 기업 섹터별 소식 정리",
+      "news_evidence": [
+        {
+          "title": "🇺🇸 미국 증시 마감 브리핑 📅 2026년 12월 25일",
+          "urls": [
+            "https://t.me/insidertracking",
+            "https://t.me/insidertracking/72399"
+          ],
+          "last_seen": "2026-12-24T22:21:30+00:00"
+        },
+        {
+          "title": "미국 기업 섹터별 소식 정리",
+          "urls": [
+            "https://t.me/insidertracking/72395",
+            "https://t.me/insidertracking/72405"
+          ],
+          "last_seen": "2026-12-24T22:19:01+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
       "learned_24h": false
     }
   ]
