@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T02:54:54+09:00",
+  "updated_at": "2026-12-27T03:17:13+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -32009,6 +32009,98 @@
           "return_pct": 0.0
         }
       },
+      "learned_24h": false
+    },
+    {
+      "id": "dc4a0f027575bfa2",
+      "created_at": "2026-12-27T03:17:13+09:00",
+      "slot": "evening",
+      "ticker": "BTC-USD",
+      "asset": "비트코인",
+      "direction": "LONG",
+      "entry_price": 49554.43,
+      "entry_zone": [
+        49306.65785,
+        49802.20215
+      ],
+      "stop_price": 46838.176019,
+      "target_price": 54986.937963,
+      "score": 3.156,
+      "components": {
+        "momentum": 2.857726270144498,
+        "regime": 0.0,
+        "news": 0.0,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +2.86, regime +0.00, news +0.00, defensive +0.00",
+      "weights": {
+        "momentum": 1.1044,
+        "regime": 0.7098,
+        "news": 1.5,
+        "defensive": 0.8738
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +2.86, 뉴스 +0.00",
+      "news_evidence": [],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "68274343816bbacc",
+      "created_at": "2026-12-27T03:17:13+09:00",
+      "slot": "evening",
+      "ticker": "QQQ",
+      "asset": "나스닥100",
+      "direction": "LONG",
+      "entry_price": 680.84,
+      "entry_zone": [
+        677.4358,
+        684.2442
+      ],
+      "stop_price": 660.743037,
+      "target_price": 721.033926,
+      "score": 1.679,
+      "components": {
+        "momentum": 1.3447387870343899,
+        "regime": 0.0,
+        "news": 0.12897930802833335,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +1.34, regime +0.00, news +0.13, defensive +0.00",
+      "weights": {
+        "momentum": 1.1044,
+        "regime": 0.7098,
+        "news": 1.5,
+        "defensive": 0.8738
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +1.34, 뉴스 +0.13 / 연결 뉴스: 오늘의 충격적인 통계: 미국 AI 데이터센터 전기공의 연봉이 이르면 2029년 9월 처음으로 100만 달러를 돌파할 수 있다고 …; 손정의 700조 AI 승부수 제동…美 AI 데이터센터 자회사 상장 보류 https://naver.me/GgUnHA9i 소프트뱅크…",
+      "news_evidence": [
+        {
+          "title": "오늘의 충격적인 통계: 미국 AI 데이터센터 전기공의 연봉이 이르면 2029년 9월 처음으로 100만 달러를 돌파할 수 있다고 …",
+          "urls": [
+            "https://t.me/TNBfolio/72521"
+          ],
+          "last_seen": "2026-12-26T16:10:50+00:00"
+        },
+        {
+          "title": "손정의 700조 AI 승부수 제동…美 AI 데이터센터 자회사 상장 보류 https://naver.me/GgUnHA9i 소프트뱅크…",
+          "urls": [
+            "https://naver.me/GgUnHA9i",
+            "https://t.me/cyber_rangers/19387"
+          ],
+          "last_seen": "2026-12-26T01:09:07+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
       "learned_24h": false
     }
   ]
