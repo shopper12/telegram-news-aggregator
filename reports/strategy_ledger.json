@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T04:41:19+09:00",
+  "updated_at": "2026-12-26T11:13:44+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -30916,7 +30916,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-23T11:56:49+09:00",
@@ -30927,10 +30927,18 @@
           "evaluated_at": "2026-12-24T11:34:50+09:00",
           "price": 676.0785,
           "return_pct": 1.3383
+        },
+        "72h": {
+          "evaluated_at": "2026-12-26T11:13:44+09:00",
+          "price": 680.84,
+          "return_pct": 2.052
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-24T11:34:50+09:00"
+      "learned_at": "2026-12-24T11:34:50+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-26T11:13:44+09:00",
+      "final_return_pct": 2.052
     },
     {
       "id": "97d3d026dd4b1f38",
@@ -31043,7 +31051,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-23T11:56:49+09:00",
@@ -31054,10 +31062,18 @@
           "evaluated_at": "2026-12-24T11:34:50+09:00",
           "price": 141.861,
           "return_pct": 1.2172
+        },
+        "72h": {
+          "evaluated_at": "2026-12-26T11:13:44+09:00",
+          "price": 141.76,
+          "return_pct": 1.1452
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-24T11:34:50+09:00"
+      "learned_at": "2026-12-24T11:34:50+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-26T11:13:44+09:00",
+      "final_return_pct": 1.1452
     },
     {
       "id": "c456175f933bb9c5",
@@ -31794,7 +31810,13 @@
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
       "status": "open",
-      "evaluations": {},
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2026-12-26T11:13:44+09:00",
+          "price": 49917.17,
+          "return_pct": 1.0805
+        }
+      },
       "learned_24h": false
     },
     {
@@ -31842,6 +31864,113 @@
             "https://t.me/insidertracking/72405"
           ],
           "last_seen": "2026-12-24T22:19:01+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2026-12-26T11:13:44+09:00",
+          "price": 680.84,
+          "return_pct": 0.0
+        }
+      },
+      "learned_24h": false
+    },
+    {
+      "id": "830574c3362e3a23",
+      "created_at": "2026-12-26T11:13:44+09:00",
+      "slot": "morning",
+      "ticker": "BTC-USD",
+      "asset": "비트코인",
+      "direction": "LONG",
+      "entry_price": 49917.17,
+      "entry_zone": [
+        49667.58415,
+        50166.75585
+      ],
+      "stop_price": 46879.885559,
+      "target_price": 55991.738883,
+      "score": 3.889,
+      "components": {
+        "momentum": 3.565526140906038,
+        "regime": 0.0,
+        "news": -0.03424031566296296,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +3.57, regime +0.00, news -0.03, defensive +0.00",
+      "weights": {
+        "momentum": 1.1052,
+        "regime": 0.7115,
+        "news": 1.5,
+        "defensive": 0.8754
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +3.57, 뉴스 -0.03 / 연결 뉴스: 🔔 주요 뉴스 비트코인·이더리움 ETF, 올해 92억6000만달러 순유출 https://dreago.kr/~nxCZfr- ASM…",
+      "news_evidence": [
+        {
+          "title": "🔔 주요 뉴스 비트코인·이더리움 ETF, 올해 92억6000만달러 순유출 https://dreago.kr/~nxCZfr- ASM…",
+          "urls": [
+            "https://dreago.kr/~nI1bIVD",
+            "https://dreago.kr/~nxCZfr-"
+          ],
+          "last_seen": "2026-12-25T12:30:04+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "8efb90ed67b7f39d",
+      "created_at": "2026-12-26T11:13:44+09:00",
+      "slot": "morning",
+      "ticker": "QQQ",
+      "asset": "나스닥100",
+      "direction": "LONG",
+      "entry_price": 680.84,
+      "entry_zone": [
+        677.4358,
+        684.2442
+      ],
+      "stop_price": 660.743037,
+      "target_price": 721.033926,
+      "score": 2.038,
+      "components": {
+        "momentum": 1.3447387870343899,
+        "regime": 0.0,
+        "news": 0.36817731392046293,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +1.34, regime +0.00, news +0.37, defensive +0.00",
+      "weights": {
+        "momentum": 1.1052,
+        "regime": 0.7115,
+        "news": 1.5,
+        "defensive": 0.8754
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +1.34, 뉴스 +0.37 / 연결 뉴스: [단독] 삼성전기, 부산 MLCC 라인에 8000억 투입 기사 내용; 손정의 700조 AI 승부수 제동…美 AI 데이터센터 자회사 상장 보류 https://naver.me/GgUnHA9i 소프트뱅크…",
+      "news_evidence": [
+        {
+          "title": "[단독] 삼성전기, 부산 MLCC 라인에 8000억 투입 기사 내용",
+          "urls": [
+            "https://t.me/Yeouido_Lab/39455"
+          ],
+          "last_seen": "2026-12-25T10:00:36+00:00"
+        },
+        {
+          "title": "손정의 700조 AI 승부수 제동…美 AI 데이터센터 자회사 상장 보류 https://naver.me/GgUnHA9i 소프트뱅크…",
+          "urls": [
+            "https://naver.me/GgUnHA9i",
+            "https://t.me/cyber_rangers/19387"
+          ],
+          "last_seen": "2026-12-26T01:09:07+00:00"
         }
       ],
       "price_source": "Yahoo Finance regular-session snapshot",
