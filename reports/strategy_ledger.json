@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T03:18:50+09:00",
+  "updated_at": "2026-12-28T03:33:27+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -32315,6 +32315,52 @@
           "return_pct": 0.0
         }
       },
+      "learned_24h": false
+    },
+    {
+      "id": "1d620fbe79a0cc4e",
+      "created_at": "2026-12-28T03:33:27+09:00",
+      "slot": "evening",
+      "ticker": "BTC-USD",
+      "asset": "비트코인",
+      "direction": "LONG",
+      "entry_price": 50158.1,
+      "entry_zone": [
+        49907.3095,
+        50408.8905
+      ],
+      "stop_price": 47408.741238,
+      "target_price": 55656.817524,
+      "score": 2.04,
+      "components": {
+        "momentum": 1.9062475738197593,
+        "regime": 0.0,
+        "news": -0.04000000000000001,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +1.91, regime +0.00, news -0.04, defensive +0.00",
+      "weights": {
+        "momentum": 1.1016,
+        "regime": 0.7047,
+        "news": 1.5,
+        "defensive": 0.869
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +1.91, 뉴스 -0.04 / 연결 뉴스: 📰 주요 뉴스 1. 美 규제당국, 스테이블코인 규칙 확정…클래리티 법안 절차 동의안 부결 2. 비트코인 ETF 11월 최대 순유…",
+      "news_evidence": [
+        {
+          "title": "📰 주요 뉴스 1. 美 규제당국, 스테이블코인 규칙 확정…클래리티 법안 절차 동의안 부결 2. 비트코인 ETF 11월 최대 순유…",
+          "urls": [
+            "https://t.me/dreago_news_ch/338711"
+          ],
+          "last_seen": "2026-12-26T22:30:01+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
       "learned_24h": false
     }
   ]
