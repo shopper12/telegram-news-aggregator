@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T03:43:54+09:00",
+  "updated_at": "2026-12-27T10:24:00+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -31126,7 +31126,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-24T11:34:50+09:00",
@@ -31137,10 +31137,18 @@
           "evaluated_at": "2026-12-25T04:53:24+09:00",
           "price": 126.23,
           "return_pct": -0.3867
+        },
+        "72h": {
+          "evaluated_at": "2026-12-27T10:24:00+09:00",
+          "price": 126.69,
+          "return_pct": -0.0237
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-25T04:53:24+09:00"
+      "learned_at": "2026-12-25T04:53:24+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-27T10:24:00+09:00",
+      "final_return_pct": -0.0237
     },
     {
       "id": "5586097558767232",
@@ -31193,7 +31201,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-24T11:34:50+09:00",
@@ -31204,10 +31212,18 @@
           "evaluated_at": "2026-12-25T04:53:24+09:00",
           "price": 679.6,
           "return_pct": 0.671
+        },
+        "72h": {
+          "evaluated_at": "2026-12-27T10:24:00+09:00",
+          "price": 680.84,
+          "return_pct": 0.8547
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-25T04:53:24+09:00"
+      "learned_at": "2026-12-25T04:53:24+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-27T10:24:00+09:00",
+      "final_return_pct": 0.8547
     },
     {
       "id": "073cf6fd2ade867b",
@@ -31258,7 +31274,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-24T11:34:50+09:00",
@@ -31269,10 +31285,18 @@
           "evaluated_at": "2026-12-25T04:53:24+09:00",
           "price": 136.68,
           "return_pct": -0.4806
+        },
+        "72h": {
+          "evaluated_at": "2026-12-27T10:24:00+09:00",
+          "price": 136.02,
+          "return_pct": -0.9611
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-25T04:53:24+09:00"
+      "learned_at": "2026-12-25T04:53:24+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-27T10:24:00+09:00",
+      "final_return_pct": -0.9611
     },
     {
       "id": "d15cae3373543cd8",
@@ -31833,9 +31857,15 @@
           "evaluated_at": "2026-12-26T11:13:44+09:00",
           "price": 49917.17,
           "return_pct": 1.0805
+        },
+        "24h": {
+          "evaluated_at": "2026-12-27T10:24:00+09:00",
+          "price": 49278.16,
+          "return_pct": -0.2135
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-27T10:24:00+09:00"
     },
     {
       "id": "fca6d5c4118f009e",
@@ -31894,9 +31924,15 @@
           "evaluated_at": "2026-12-26T11:13:44+09:00",
           "price": 680.84,
           "return_pct": 0.0
+        },
+        "24h": {
+          "evaluated_at": "2026-12-27T10:24:00+09:00",
+          "price": 680.84,
+          "return_pct": 0.0
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-27T10:24:00+09:00"
     },
     {
       "id": "830574c3362e3a23",
@@ -32046,7 +32082,13 @@
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
       "status": "open",
-      "evaluations": {},
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2026-12-27T10:24:00+09:00",
+          "price": 49278.16,
+          "return_pct": -0.5575
+        }
+      },
       "learned_24h": false
     },
     {
@@ -32093,6 +32135,118 @@
             "https://t.me/cyber_rangers/19387"
           ],
           "last_seen": "2026-12-26T01:09:07+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2026-12-27T10:24:00+09:00",
+          "price": 680.84,
+          "return_pct": 0.0
+        }
+      },
+      "learned_24h": false
+    },
+    {
+      "id": "bb36fb59f9262c62",
+      "created_at": "2026-12-27T10:24:00+09:00",
+      "slot": "morning",
+      "ticker": "BTC-USD",
+      "asset": "비트코인",
+      "direction": "LONG",
+      "entry_price": 49278.16,
+      "entry_zone": [
+        49031.7692,
+        49524.5508
+      ],
+      "stop_price": 46568.656007,
+      "target_price": 54697.167986,
+      "score": 2.565,
+      "components": {
+        "momentum": 2.5630406214208037,
+        "regime": 0.0,
+        "news": -0.17583510825925927,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +2.56, regime +0.00, news -0.18, defensive +0.00",
+      "weights": {
+        "momentum": 1.1035,
+        "regime": 0.7081,
+        "news": 1.5,
+        "defensive": 0.8722
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +2.56, 뉴스 -0.18 / 연결 뉴스: 📰 주요 뉴스 1. 美 규제당국, 스테이블코인 규칙 확정…클래리티 법안 절차 동의안 부결 2. 비트코인 ETF 11월 최대 순유…; 🚨 북한 해커, 가상자산 탈취 작전에 AI 활용 흔적",
+      "news_evidence": [
+        {
+          "title": "📰 주요 뉴스 1. 美 규제당국, 스테이블코인 규칙 확정…클래리티 법안 절차 동의안 부결 2. 비트코인 ETF 11월 최대 순유…",
+          "urls": [
+            "https://t.me/dreago_news_ch/338711"
+          ],
+          "last_seen": "2026-12-26T22:30:01+00:00"
+        },
+        {
+          "title": "🚨 북한 해커, 가상자산 탈취 작전에 AI 활용 흔적",
+          "urls": [
+            "https://t.me/dreago_news_ch/338710"
+          ],
+          "last_seen": "2026-12-26T15:30:48+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "d865d5b863406481",
+      "created_at": "2026-12-27T10:24:00+09:00",
+      "slot": "morning",
+      "ticker": "QQQ",
+      "asset": "나스닥100",
+      "direction": "LONG",
+      "entry_price": 680.84,
+      "entry_zone": [
+        677.4358,
+        684.2442
+      ],
+      "stop_price": 660.743037,
+      "target_price": 721.033926,
+      "score": 2.422,
+      "components": {
+        "momentum": 1.3447387870343899,
+        "regime": 0.0,
+        "news": 0.6253991952796297,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +1.34, regime +0.00, news +0.63, defensive +0.00",
+      "weights": {
+        "momentum": 1.1035,
+        "regime": 0.7081,
+        "news": 1.5,
+        "defensive": 0.8722
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +1.34, 뉴스 +0.63 / 연결 뉴스: ⚡️ 2027년 증시 전망 요약 2027년은 상반기 금리 인상 부담으로 변동성이 확대되고, 하반기 긴축 종료 기대와 함께 실적주…; SK하이닉스, 차세대 AI 메모리 HBM4E 조기 대량생산 돌입 SK하이닉스가 차세대 인공지능 메모리인 HBM4E 대량생산을 예…",
+      "news_evidence": [
+        {
+          "title": "⚡️ 2027년 증시 전망 요약 2027년은 상반기 금리 인상 부담으로 변동성이 확대되고, 하반기 긴축 종료 기대와 함께 실적주…",
+          "urls": [
+            "https://t.me/pikachu_aje/8672"
+          ],
+          "last_seen": "2026-12-26T09:52:51+00:00"
+        },
+        {
+          "title": "SK하이닉스, 차세대 AI 메모리 HBM4E 조기 대량생산 돌입 SK하이닉스가 차세대 인공지능 메모리인 HBM4E 대량생산을 예…",
+          "urls": [
+            "https://t.me/insidertracking/72485"
+          ],
+          "last_seen": "2026-12-27T00:18:47+00:00"
         }
       ],
       "price_source": "Yahoo Finance regular-session snapshot",
