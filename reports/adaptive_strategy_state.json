@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "updated_at": "2026-12-28T02:29:15+09:00",
+  "updated_at": "2026-12-28T03:18:50+09:00",
   "weights": {
-    "momentum": 1.1025,
-    "regime": 0.7064,
+    "momentum": 1.1016,
+    "regime": 0.7047,
     "news": 1.5,
-    "defensive": 0.8706
+    "defensive": 0.869
   },
   "stats": {
-    "evaluated_24h": 447,
-    "wins_24h": 160,
+    "evaluated_24h": 449,
+    "wins_24h": 161,
     "losses_24h": 130,
-    "flat_24h": 157,
-    "average_return_24h_pct": 0.1004,
-    "average_win_24h_pct": 1.8226,
+    "flat_24h": 158,
+    "average_return_24h_pct": 0.103,
+    "average_win_24h_pct": 1.8198,
     "average_loss_24h_pct": -1.8973,
-    "payoff_ratio_24h": 0.9606,
+    "payoff_ratio_24h": 0.9592,
     "max_drawdown_24h_pct": 55.9126,
     "weight_adjustment_active": true,
     "weight_min_samples": 200,
@@ -23,9 +23,9 @@
   },
   "asset_stats": {
     "QQQ": {
-      "evaluated": 86,
+      "evaluated": 87,
       "wins": 34,
-      "average_return_pct": 0.27
+      "average_return_pct": 0.2669
     },
     "SOXX": {
       "evaluated": 93,
@@ -48,9 +48,9 @@
       "average_return_pct": 0.1997
     },
     "BTC-USD": {
-      "evaluated": 20,
-      "wins": 7,
-      "average_return_pct": 0.4955
+      "evaluated": 21,
+      "wins": 8,
+      "average_return_pct": 0.5376
     },
     "UUP": {
       "evaluated": 17,
@@ -64,7 +64,7 @@
     }
   },
   "last_run": {
-    "timestamp": "2026-12-28T02:29:15+09:00",
+    "timestamp": "2026-12-28T03:18:50+09:00",
     "kind": "regular",
     "slot": null,
     "regime": "mixed",
