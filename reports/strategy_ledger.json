@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T08:13:17+09:00",
+  "updated_at": "2026-12-29T08:34:50+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -32562,6 +32562,116 @@
           "return_pct": -3.2441
         }
       },
+      "learned_24h": false
+    },
+    {
+      "id": "1d20cf0cccc9e422",
+      "created_at": "2026-12-29T08:34:50+09:00",
+      "slot": "evening",
+      "ticker": "EWY",
+      "asset": "한국 주식",
+      "direction": "LONG",
+      "entry_price": 125.2,
+      "entry_zone": [
+        124.574,
+        125.826
+      ],
+      "stop_price": 119.140982,
+      "target_price": 137.318035,
+      "score": 5.834,
+      "components": {
+        "momentum": -0.10049416979008445,
+        "regime": 0.0,
+        "news": 3.9633211546123843,
+        "defensive": 0.0
+      },
+      "component_text": "momentum -0.10, regime +0.00, news +3.96, defensive +0.00",
+      "weights": {
+        "momentum": 1.0995,
+        "regime": 0.7013,
+        "news": 1.5,
+        "defensive": 0.8658
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 -0.10, 뉴스 +3.96 / 연결 뉴스: [조용한 연말은 없다, 쿠바와 배당락(12/29); [미래에셋 전기전자/IT하드웨어 박준서] 전기전자/IT하드웨어 주요 뉴스 정리 2026. 12. 29 (화) ■ 전기전자/IT하…",
+      "news_evidence": [
+        {
+          "title": "[조용한 연말은 없다, 쿠바와 배당락(12/29)",
+          "urls": [
+            "https://t.me/YeouidoStory2/121718",
+            "https://t.me/sharpha/60804"
+          ],
+          "last_seen": "2026-12-28T23:16:15+00:00"
+        },
+        {
+          "title": "[미래에셋 전기전자/IT하드웨어 박준서] 전기전자/IT하드웨어 주요 뉴스 정리 2026. 12. 29 (화) ■ 전기전자/IT하…",
+          "urls": [
+            "https://han.gl/7MmFo",
+            "https://han.gl/FctcC"
+          ],
+          "last_seen": "2026-12-28T22:19:21+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "eb2c10d2ff3c8066",
+      "created_at": "2026-12-29T08:34:50+09:00",
+      "slot": "evening",
+      "ticker": "QQQ",
+      "asset": "나스닥100",
+      "direction": "LONG",
+      "entry_price": 679.17,
+      "entry_zone": [
+        675.77415,
+        682.56585
+      ],
+      "stop_price": 659.565859,
+      "target_price": 718.378283,
+      "score": 4.61,
+      "components": {
+        "momentum": 0.09765079933462183,
+        "regime": 0.0,
+        "news": 3.0015209131912033,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +0.10, regime +0.00, news +3.00, defensive +0.00",
+      "weights": {
+        "momentum": 1.0995,
+        "regime": 0.7013,
+        "news": 1.5,
+        "defensive": 0.8658
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +0.10, 뉴스 +3.00 / 연결 뉴스: [조용한 연말은 없다, 쿠바와 배당락(12/29); [미래에셋 전기전자/IT하드웨어 박준서] 전기전자/IT하드웨어 주요 뉴스 정리 2026. 12. 29 (화) ■ 전기전자/IT하…",
+      "news_evidence": [
+        {
+          "title": "[조용한 연말은 없다, 쿠바와 배당락(12/29)",
+          "urls": [
+            "https://t.me/YeouidoStory2/121718",
+            "https://t.me/sharpha/60804"
+          ],
+          "last_seen": "2026-12-28T23:16:15+00:00"
+        },
+        {
+          "title": "[미래에셋 전기전자/IT하드웨어 박준서] 전기전자/IT하드웨어 주요 뉴스 정리 2026. 12. 29 (화) ■ 전기전자/IT하…",
+          "urls": [
+            "https://han.gl/7MmFo",
+            "https://han.gl/FctcC"
+          ],
+          "last_seen": "2026-12-28T22:19:21+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
       "learned_24h": false
     }
   ]
