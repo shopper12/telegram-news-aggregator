@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T11:13:11+09:00",
+  "updated_at": "2026-12-28T11:36:55+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -31707,7 +31707,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-25T20:44:35+09:00",
@@ -31718,10 +31718,18 @@
           "evaluated_at": "2026-12-26T11:31:16+09:00",
           "price": 680.84,
           "return_pct": 0.0
+        },
+        "72h": {
+          "evaluated_at": "2026-12-28T11:36:55+09:00",
+          "price": 680.84,
+          "return_pct": 0.0
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-26T11:31:16+09:00"
+      "learned_at": "2026-12-26T11:31:16+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-28T11:36:55+09:00",
+      "final_return_pct": 0.0
     },
     {
       "id": "021c7ad49a62ac23",
@@ -31774,7 +31782,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-25T20:44:35+09:00",
@@ -31785,10 +31793,18 @@
           "evaluated_at": "2026-12-26T11:31:16+09:00",
           "price": 141.76,
           "return_pct": 0.0
+        },
+        "72h": {
+          "evaluated_at": "2026-12-28T11:36:55+09:00",
+          "price": 141.76,
+          "return_pct": 0.0
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-26T11:31:16+09:00"
+      "learned_at": "2026-12-26T11:31:16+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-28T11:36:55+09:00",
+      "final_return_pct": 0.0
     },
     {
       "id": "bec1d6b290c086bd",
@@ -31841,7 +31857,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-25T20:44:35+09:00",
@@ -31852,10 +31868,18 @@
           "evaluated_at": "2026-12-26T11:31:16+09:00",
           "price": 332.44,
           "return_pct": 0.0
+        },
+        "72h": {
+          "evaluated_at": "2026-12-28T11:36:55+09:00",
+          "price": 332.44,
+          "return_pct": 0.0
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-26T11:31:16+09:00"
+      "learned_at": "2026-12-26T11:31:16+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-28T11:36:55+09:00",
+      "final_return_pct": 0.0
     },
     {
       "id": "5cfe1803e82c3633",
