@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T03:46:49+09:00",
+  "updated_at": "2026-12-28T11:13:11+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -31565,7 +31565,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-25T11:27:49+09:00",
@@ -31576,10 +31576,18 @@
           "evaluated_at": "2026-12-26T04:41:19+09:00",
           "price": 680.84,
           "return_pct": 0.1602
+        },
+        "72h": {
+          "evaluated_at": "2026-12-28T11:13:11+09:00",
+          "price": 680.84,
+          "return_pct": 0.1602
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-26T04:41:19+09:00"
+      "learned_at": "2026-12-26T04:41:19+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-28T11:13:11+09:00",
+      "final_return_pct": 0.1602
     },
     {
       "id": "bcb741e7be9b2d77",
@@ -31624,7 +31632,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-25T11:27:49+09:00",
@@ -31635,10 +31643,18 @@
           "evaluated_at": "2026-12-26T04:41:19+09:00",
           "price": 49426.69,
           "return_pct": 1.9079
+        },
+        "72h": {
+          "evaluated_at": "2026-12-28T11:13:11+09:00",
+          "price": 48655.01,
+          "return_pct": 0.3169
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-26T04:41:19+09:00"
+      "learned_at": "2026-12-26T04:41:19+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-28T11:13:11+09:00",
+      "final_return_pct": 0.3169
     },
     {
       "id": "919067b996391af0",
@@ -32254,9 +32270,15 @@
           "evaluated_at": "2026-12-27T20:21:44+09:00",
           "price": 49714.28,
           "return_pct": 0.885
+        },
+        "24h": {
+          "evaluated_at": "2026-12-28T11:13:11+09:00",
+          "price": 48655.01,
+          "return_pct": -1.2646
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-28T11:13:11+09:00"
     },
     {
       "id": "d865d5b863406481",
@@ -32313,9 +32335,15 @@
           "evaluated_at": "2026-12-27T20:21:44+09:00",
           "price": 680.84,
           "return_pct": 0.0
+        },
+        "24h": {
+          "evaluated_at": "2026-12-28T11:13:11+09:00",
+          "price": 680.84,
+          "return_pct": 0.0
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-28T11:13:11+09:00"
     },
     {
       "id": "1d620fbe79a0cc4e",
@@ -32353,6 +32381,121 @@
             "https://t.me/dreago_news_ch/338711"
           ],
           "last_seen": "2026-12-26T22:30:01+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2026-12-28T11:13:11+09:00",
+          "price": 48655.01,
+          "return_pct": -2.9967
+        }
+      },
+      "learned_24h": false
+    },
+    {
+      "id": "1a38e660e583056c",
+      "created_at": "2026-12-28T11:13:11+09:00",
+      "slot": "morning",
+      "ticker": "QQQ",
+      "asset": "나스닥100",
+      "direction": "LONG",
+      "entry_price": 680.84,
+      "entry_zone": [
+        677.4358,
+        684.2442
+      ],
+      "stop_price": 660.743037,
+      "target_price": 721.033926,
+      "score": 7.48,
+      "components": {
+        "momentum": 1.3447387870343899,
+        "regime": 0.0,
+        "news": 4.0,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +1.34, regime +0.00, news +4.00, defensive +0.00",
+      "weights": {
+        "momentum": 1.1006,
+        "regime": 0.703,
+        "news": 1.5,
+        "defensive": 0.8674
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +1.34, 뉴스 +4.00 / 연결 뉴스: 반면 Nvidia는 트럼프 대통령의 수출 규제 강화 법안에 대한 거부권 행사 가능성과 SpaceX의 대규모 AI 반도체 구매 전망이 부각되며 3.0% 상승했음 미국 의회의 MATCH Act 통과로 중국향 반도체 장비; 🌎 글로벌 뉴스 브리핑",
+      "news_evidence": [
+        {
+          "title": "반면 Nvidia는 트럼프 대통령의 수출 규제 강화 법안에 대한 거부권 행사 가능성과 SpaceX의 대규모 AI 반도체 구매 전망이 부각되며 3.0% 상승했음 미국 의회의 MATCH Act 통과로 중국향 반도체 장비",
+          "urls": [
+            "https://t.me/YeouidoStory2/121620",
+            "https://vo.la/Saswgqf"
+          ],
+          "last_seen": "2026-12-27T23:10:28+00:00"
+        },
+        {
+          "title": "🌎 글로벌 뉴스 브리핑",
+          "urls": [
+            "https://t.me/insidertracking/72435",
+            "https://t.me/insidertracking/72443"
+          ],
+          "last_seen": "2026-12-27T21:47:39+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "6eb6415a26cc47c0",
+      "created_at": "2026-12-28T11:13:11+09:00",
+      "slot": "morning",
+      "ticker": "EWY",
+      "asset": "한국 주식",
+      "direction": "LONG",
+      "entry_price": 126.69,
+      "entry_zone": [
+        126.05655,
+        127.32345
+      ],
+      "stop_price": 119.701014,
+      "target_price": 140.667972,
+      "score": 6.694,
+      "components": {
+        "momentum": 0.6301484359060934,
+        "regime": 0.0,
+        "news": 4.0,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +0.63, regime +0.00, news +4.00, defensive +0.00",
+      "weights": {
+        "momentum": 1.1006,
+        "regime": 0.703,
+        "news": 1.5,
+        "defensive": 0.8674
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +0.63, 뉴스 +4.00 / 연결 뉴스: 반면 Nvidia는 트럼프 대통령의 수출 규제 강화 법안에 대한 거부권 행사 가능성과 SpaceX의 대규모 AI 반도체 구매 전망이 부각되며 3.0% 상승했음 미국 의회의 MATCH Act 통과로 중국향 반도체 장비; 12/28(월): 배당락 전 최종 매수일 · 대주주 양도세(50억 원) 회피 최종 매도일",
+      "news_evidence": [
+        {
+          "title": "반면 Nvidia는 트럼프 대통령의 수출 규제 강화 법안에 대한 거부권 행사 가능성과 SpaceX의 대규모 AI 반도체 구매 전망이 부각되며 3.0% 상승했음 미국 의회의 MATCH Act 통과로 중국향 반도체 장비",
+          "urls": [
+            "https://t.me/YeouidoStory2/121620",
+            "https://vo.la/Saswgqf"
+          ],
+          "last_seen": "2026-12-27T23:10:28+00:00"
+        },
+        {
+          "title": "12/28(월): 배당락 전 최종 매수일 · 대주주 양도세(50억 원) 회피 최종 매도일",
+          "urls": [
+            "https://t.me/sharpha/60644"
+          ],
+          "last_seen": "2026-12-28T00:22:53+00:00"
         }
       ],
       "price_source": "Yahoo Finance regular-session snapshot",
