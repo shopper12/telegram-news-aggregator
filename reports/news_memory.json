@@ -1,7 +1,146 @@
 {
   "version": 2,
-  "updated_at": "2026-12-30T05:56:57+09:00",
+  "updated_at": "2026-12-30T06:09:58+09:00",
   "events": [
+    {
+      "signature": "6313f024bacc09e2ff1b614e946adc7356459118",
+      "title": "🇺🇸 미국 증시 마감 브리핑 📅 2026년 12월 30일",
+      "sectors": [
+        "AI인프라",
+        "거시/정책",
+        "미국빅테크",
+        "반도체",
+        "양자",
+        "조선"
+      ],
+      "keywords": [
+        "ai",
+        "ai 인프라",
+        "amzn",
+        "googl",
+        "gpu",
+        "ionq",
+        "nvda",
+        "규제",
+        "금리",
+        "데이터센터"
+      ],
+      "tickers": [
+        "001680.KS",
+        "205500.KQ",
+        "217500.KQ",
+        "IONQ"
+      ],
+      "source_urls": [
+        "https://t.me/insidertracking",
+        "https://t.me/insidertracking/72703",
+        "https://t.me/insidertracking/72711"
+      ],
+      "materiality": 35,
+      "sentiment": 1,
+      "first_seen": "2026-12-29T20:57:01+00:00",
+      "last_seen": "2026-12-29T21:06:45+00:00",
+      "count": 2
+    },
+    {
+      "signature": "f800eefcc127122c7d337fac4a91d5f90dec0292",
+      "title": "공포 탐욕지수는 뉴트럴 52에서 49로 이동",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/insidertracking/72710"
+      ],
+      "materiality": 2,
+      "sentiment": 0,
+      "first_seen": "2026-12-29T21:03:51+00:00",
+      "last_seen": "2026-12-29T21:03:51+00:00",
+      "count": 1
+    },
+    {
+      "signature": "46b1e058744060898b4a0fa0885b65c5b13f9fdd",
+      "title": "코스피 야간선물 -2.4% 하락 마감",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/insidertracking/72709"
+      ],
+      "materiality": 2,
+      "sentiment": -1,
+      "first_seen": "2026-12-29T21:03:01+00:00",
+      "last_seen": "2026-12-29T21:03:01+00:00",
+      "count": 1
+    },
+    {
+      "signature": "1a3a537da6905b92ab1f06c5383874a62266c7e5",
+      "title": "2026년 12월 30일 미장 마감 📉 S&P 500",
+      "sectors": [
+        "거시/정책"
+      ],
+      "keywords": [
+        "금리"
+      ],
+      "tickers": [
+        "217500.KQ"
+      ],
+      "source_urls": [
+        "https://t.me/insidertracking/72708"
+      ],
+      "materiality": 9,
+      "sentiment": 0,
+      "first_seen": "2026-12-29T21:02:39+00:00",
+      "last_seen": "2026-12-29T21:02:39+00:00",
+      "count": 1
+    },
+    {
+      "signature": "e498170f33f035a4dee576f5856d47575c94f733",
+      "title": "트럼프가 쿠바 위기 이후 주식시장이 상승할꺼라는 포스트를 올렸네요 🥵",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/insidertracking/72707"
+      ],
+      "materiality": 2,
+      "sentiment": 1,
+      "first_seen": "2026-12-29T21:01:11+00:00",
+      "last_seen": "2026-12-29T21:01:11+00:00",
+      "count": 1
+    },
+    {
+      "signature": "677eaaf997b36b4ea7406bbc6ee66c5b3f09bbef",
+      "title": "이란은 필사적으로 합의를 원하고 있다. 이는 미국뿐만 아니라 전 세계에 역사적인 합의가 될 것이다. 그러나 민주당이 온갖 보복과…",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "205500.KQ",
+        "228670.KQ"
+      ],
+      "source_urls": [
+        "https://t.me/insidertracking/72705"
+      ],
+      "materiality": 4,
+      "sentiment": 0,
+      "first_seen": "2026-12-29T20:59:09+00:00",
+      "last_seen": "2026-12-29T20:59:09+00:00",
+      "count": 1
+    },
+    {
+      "signature": "1929f6a954d5c7dc6116f6e04a257b258c4e4056",
+      "title": "우리 협상팀이 아부다비에서 러시아와 우크라이나 간 협상을 통해 체결한 합의에 따라, 마지막 전쟁포로 1,400명",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/insidertracking/72704"
+      ],
+      "materiality": 2,
+      "sentiment": -1,
+      "first_seen": "2026-12-29T20:58:43+00:00",
+      "last_seen": "2026-12-29T20:58:43+00:00",
+      "count": 1
+    },
     {
       "signature": "8c7b47f18b27fcfd750f414cc54ad62944296b03",
       "title": "🌎 글로벌 뉴스 브리핑",
@@ -29,7 +168,7 @@
       "sentiment": 1,
       "first_seen": "2026-12-29T20:55:39+00:00",
       "last_seen": "2026-12-29T20:55:39+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "e0b1b197d9623be0f60d342cd83aa68af6fdca54",
@@ -58,7 +197,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-29T20:44:40+00:00",
       "last_seen": "2026-12-29T20:44:40+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "5dcfd94f4921b52da410d302e13ce248c4db704e",
@@ -81,7 +220,7 @@
       "sentiment": 0,
       "first_seen": "2026-12-29T20:44:38+00:00",
       "last_seen": "2026-12-29T20:44:38+00:00",
-      "count": 1
+      "count": 2
     },
     {
       "signature": "9ea82af5f889ca9590263081e30b97cc2090f533",
@@ -11045,162 +11184,6 @@
       "sentiment": -2,
       "first_seen": "2026-12-27T02:04:30+00:00",
       "last_seen": "2026-12-27T02:04:30+00:00",
-      "count": 1
-    },
-    {
-      "signature": "94db70b3cb7c6813bd7bb4adaaadb686b771f490",
-      "title": "도미니카공화국 당국이 이번 주 후반 쿠바로 향할 예정이던 선박 MV 그레이스호에서 디젤유 7만 갤런을 압수. 해당 선박은 하이나…",
-      "sectors": [
-        "조선"
-      ],
-      "keywords": [
-        "선박"
-      ],
-      "tickers": [
-        "228670.KQ"
-      ],
-      "source_urls": [
-        "https://t.me/insidertracking/72487"
-      ],
-      "materiality": 5,
-      "sentiment": 0,
-      "first_seen": "2026-12-27T02:00:22+00:00",
-      "last_seen": "2026-12-27T02:00:22+00:00",
-      "count": 1
-    },
-    {
-      "signature": "32843efe8d0c9606a77f32d5186aaf79c2e711b3",
-      "title": "🚨 오리온 협력사 포털 해킹…주민등록번호 등 개인정보 2440건 유출",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "271560.KS"
-      ],
-      "source_urls": [
-        "https://t.me/dreago_news_ch/338712"
-      ],
-      "materiality": 3,
-      "sentiment": -1,
-      "first_seen": "2026-12-27T01:46:35+00:00",
-      "last_seen": "2026-12-27T01:46:35+00:00",
-      "count": 1
-    },
-    {
-      "signature": "14f3b7c93298f8fddf57d6cfd47160cd05fbb874",
-      "title": "관세청 세관신고 사이트 해킹…입국자 86만명 개인정보 유출 https://n.news.naver.com/mnews/article…",
-      "sectors": [
-        "거시/정책"
-      ],
-      "keywords": [
-        "관세"
-      ],
-      "tickers": [
-        "035420.KS",
-        "NNBR",
-        "NWS",
-        "NWSA"
-      ],
-      "source_urls": [
-        "https://n.news.naver.com/mnews/article/020/0003772601?sid=101",
-        "https://n.news.naver.com/mnews/article/421/0009365443?sid=105",
-        "https://t.me/jeilstock/47896"
-      ],
-      "materiality": 12,
-      "sentiment": -2,
-      "first_seen": "2026-12-27T01:11:51+00:00",
-      "last_seen": "2026-12-27T01:11:51+00:00",
-      "count": 2
-    },
-    {
-      "signature": "16ed676b292d329b87e7b6bfc507f6d59c181570",
-      "title": "미국 남부사령부 임무와 관련해 항공기 약 30대가 플로리다에 도착했거나 이동 중인 것으로 파악됨. 이 가운데 공중급유기가 24대…",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/insidertracking/72486"
-      ],
-      "materiality": 2,
-      "sentiment": 0,
-      "first_seen": "2026-12-27T00:59:54+00:00",
-      "last_seen": "2026-12-27T00:59:54+00:00",
-      "count": 1
-    },
-    {
-      "signature": "8a7c22b8b2e13e0059ff3b33f4a0abe26d56e694",
-      "title": "SK하이닉스, 차세대 AI 메모리 HBM4E 조기 대량생산 돌입 SK하이닉스가 차세대 인공지능 메모리인 HBM4E 대량생산을 예…",
-      "sectors": [
-        "AI인프라",
-        "반도체"
-      ],
-      "keywords": [
-        "ai",
-        "hbm",
-        "sk하이닉스",
-        "메모리"
-      ],
-      "tickers": [
-        "000660.KS",
-        "205500.KQ",
-        "419120.KQ",
-        "452400.KQ"
-      ],
-      "source_urls": [
-        "https://t.me/insidertracking/72485"
-      ],
-      "materiality": 16,
-      "sentiment": 1,
-      "first_seen": "2026-12-27T00:18:47+00:00",
-      "last_seen": "2026-12-27T00:18:47+00:00",
-      "count": 1
-    },
-    {
-      "signature": "f39d208e729c3cdf2544849030255440f878dc12",
-      "title": "SK하이닉스, HBM4E 양산 돌입 및 글로벌 빅테크 고객 검증 본격화 https://n.news.naver.com/mnews/…",
-      "sectors": [
-        "AI인프라",
-        "반도체"
-      ],
-      "keywords": [
-        "ai",
-        "hbm",
-        "sk하이닉스",
-        "메모리",
-        "반도체"
-      ],
-      "tickers": [
-        "000660.KS",
-        "035420.KS",
-        "205500.KQ",
-        "419120.KQ",
-        "452400.KQ",
-        "NNBR",
-        "NWS",
-        "NWSA"
-      ],
-      "source_urls": [
-        "https://n.news.naver.com/mnews/article/119/0003170869",
-        "https://t.me/moneythemestock/68012"
-      ],
-      "materiality": 11,
-      "sentiment": 0,
-      "first_seen": "2026-12-26T23:42:40+00:00",
-      "last_seen": "2026-12-26T23:42:40+00:00",
-      "count": 1
-    },
-    {
-      "signature": "c13d1827df0dfb2636183dc54b5d3e887cb754fb",
-      "title": "사우디 전투기, 예멘 사나 대통령궁 공습",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/insidertracking/72483"
-      ],
-      "materiality": 2,
-      "sentiment": 0,
-      "first_seen": "2026-12-26T23:01:15+00:00",
-      "last_seen": "2026-12-26T23:01:15+00:00",
       "count": 1
     }
   ]
