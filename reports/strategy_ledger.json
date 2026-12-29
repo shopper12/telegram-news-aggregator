@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T05:34:58+09:00",
+  "updated_at": "2026-12-30T05:56:57+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -32728,6 +32728,60 @@
           "return_pct": -0.0736
         }
       },
+      "learned_24h": false
+    },
+    {
+      "id": "bf6672d379908c9f",
+      "created_at": "2026-12-30T05:56:57+09:00",
+      "slot": "evening",
+      "ticker": "QQQ",
+      "asset": "나스닥100",
+      "direction": "LONG",
+      "entry_price": 674.41,
+      "entry_zone": [
+        671.03795,
+        677.78205
+      ],
+      "stop_price": 655.360945,
+      "target_price": 712.508109,
+      "score": 2.09,
+      "components": {
+        "momentum": 0.03628349206538489,
+        "regime": 0.0,
+        "news": 1.366788163751262,
+        "defensive": 0.0
+      },
+      "component_text": "momentum +0.04, regime +0.00, news +1.37, defensive +0.00",
+      "weights": {
+        "momentum": 1.0983,
+        "regime": 0.6996,
+        "news": 1.5,
+        "defensive": 0.8642
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 +0.04, 뉴스 +1.37 / 연결 뉴스: 🌎 글로벌 뉴스 브리핑; ⚡️☁️ <The Economist> Is Oracle betting the house on OpenAI? – 3,000억 달러…",
+      "news_evidence": [
+        {
+          "title": "🌎 글로벌 뉴스 브리핑",
+          "urls": [
+            "https://t.me/insidertracking/72702"
+          ],
+          "last_seen": "2026-12-29T20:55:39+00:00"
+        },
+        {
+          "title": "⚡️☁️ <The Economist> Is Oracle betting the house on OpenAI? – 3,000억 달러…",
+          "urls": [
+            "https://economist.com/business/2026/12/15/is-oracle-betting-the-house-on-openai",
+            "https://t.me/sharpha/60954"
+          ],
+          "last_seen": "2026-12-29T05:09:47+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
       "learned_24h": false
     }
   ]

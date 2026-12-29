@@ -1,7 +1,88 @@
 {
   "version": 2,
-  "updated_at": "2026-12-30T05:34:58+09:00",
+  "updated_at": "2026-12-30T05:56:57+09:00",
   "events": [
+    {
+      "signature": "8c7b47f18b27fcfd750f414cc54ad62944296b03",
+      "title": "🌎 글로벌 뉴스 브리핑",
+      "sectors": [
+        "AI인프라",
+        "거시/정책"
+      ],
+      "keywords": [
+        "ai",
+        "fed",
+        "데이터센터",
+        "연준"
+      ],
+      "tickers": [
+        "095610.KQ",
+        "136490.KS",
+        "205500.KQ",
+        "267790.KQ",
+        "DNOW"
+      ],
+      "source_urls": [
+        "https://t.me/insidertracking/72702"
+      ],
+      "materiality": 21,
+      "sentiment": 1,
+      "first_seen": "2026-12-29T20:55:39+00:00",
+      "last_seen": "2026-12-29T20:55:39+00:00",
+      "count": 1
+    },
+    {
+      "signature": "e0b1b197d9623be0f60d342cd83aa68af6fdca54",
+      "title": "셀트리온, 자가면역 신약 후보 CT-P77 한·미 임상 1상 신청 https://n.news.naver.com/mnews/art…",
+      "sectors": [
+        "바이오"
+      ],
+      "keywords": [
+        "셀트리온",
+        "신약",
+        "임상"
+      ],
+      "tickers": [
+        "035420.KS",
+        "068270.KS",
+        "205500.KQ",
+        "NNBR",
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://n.news.naver.com/mnews/article/015/0005371129",
+        "https://t.me/moneythemestock/68109"
+      ],
+      "materiality": 9,
+      "sentiment": 0,
+      "first_seen": "2026-12-29T20:44:40+00:00",
+      "last_seen": "2026-12-29T20:44:40+00:00",
+      "count": 1
+    },
+    {
+      "signature": "5dcfd94f4921b52da410d302e13ce248c4db704e",
+      "title": "현대차·기아, 엔진 화재 결함 관련 미국 여러 주와 8,000만달러 합의 https://m.stock.naver.com/inve…",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "000270.KS",
+        "005380.KS",
+        "035420.KS",
+        "205500.KQ",
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://m.stock.naver.com/investment/news/worldnews/fnGuide/2865301",
+        "https://t.me/moneythemestock/68108"
+      ],
+      "materiality": 7,
+      "sentiment": 0,
+      "first_seen": "2026-12-29T20:44:38+00:00",
+      "last_seen": "2026-12-29T20:44:38+00:00",
+      "count": 1
+    },
     {
       "signature": "9ea82af5f889ca9590263081e30b97cc2090f533",
       "title": "[12.23] 종목별 증권사 투자의견 요약 정리\n출처: 하이불스 | 시각: 2026-12-22T23:43:16+00:00",
@@ -21,7 +102,7 @@
       "sentiment": 1,
       "first_seen": "2026-12-22T23:43:16+00:00",
       "last_seen": "2026-12-29T20:01:37+00:00",
-      "count": 25
+      "count": 26
     },
     {
       "signature": "ca8ea6c24cea5029d37f6885f476f6140ae490c8",
@@ -11121,72 +11202,6 @@
       "first_seen": "2026-12-26T23:01:15+00:00",
       "last_seen": "2026-12-26T23:01:15+00:00",
       "count": 1
-    },
-    {
-      "signature": "e9b7b107ddb109f5d819dab33ef1a0c62a1d1e15",
-      "title": "트럼프 발언 및 미국 정치 정리",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "205500.KQ"
-      ],
-      "source_urls": [
-        "https://t.me/insidertracking",
-        "https://t.me/insidertracking/72481"
-      ],
-      "materiality": 3,
-      "sentiment": 0,
-      "first_seen": "2026-12-26T22:32:45+00:00",
-      "last_seen": "2026-12-26T22:32:45+00:00",
-      "count": 1
-    },
-    {
-      "signature": "4c3bd70a3ae66d0dbba7631088fc6c18ab43e583",
-      "title": "📰 주요 뉴스 1. 美 규제당국, 스테이블코인 규칙 확정…클래리티 법안 절차 동의안 부결 2. 비트코인 ETF 11월 최대 순유…",
-      "sectors": [
-        "거시/정책"
-      ],
-      "keywords": [
-        "규제"
-      ],
-      "tickers": [
-        "FTEC",
-        "ZZZTT"
-      ],
-      "source_urls": [
-        "https://t.me/dreago_news_ch/338711"
-      ],
-      "materiality": 10,
-      "sentiment": -2,
-      "first_seen": "2026-12-26T22:30:01+00:00",
-      "last_seen": "2026-12-26T22:30:01+00:00",
-      "count": 1
-    },
-    {
-      "signature": "0e499816b045429377aec8947d509cf2497a8d97",
-      "title": "🌎 글로벌 뉴스 브리핑",
-      "sectors": [
-        "AI인프라",
-        "미국빅테크",
-        "조선"
-      ],
-      "keywords": [
-        "ai",
-        "선박",
-        "엔비디아"
-      ],
-      "tickers": [
-        "205500.KQ"
-      ],
-      "source_urls": [
-        "https://t.me/insidertracking/72470",
-        "https://t.me/insidertracking/72480"
-      ],
-      "materiality": 15,
-      "sentiment": 0,
-      "first_seen": "2026-12-26T11:16:14+00:00",
-      "last_seen": "2026-12-26T22:28:55+00:00",
-      "count": 2
     }
   ]
 }
