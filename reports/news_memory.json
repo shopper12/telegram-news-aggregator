@@ -1,7 +1,1120 @@
 {
   "version": 2,
-  "updated_at": "2026-12-30T12:17:21+09:00",
+  "updated_at": "2026-12-30T13:50:29+09:00",
   "events": [
+    {
+      "signature": "8ef34369394006ee409066f749141becc0c52da6",
+      "title": "✅ 로보티즈, CES 2027서 첫 단독 부스…휴머노이드 설계·코드 공개 https://zdnet.co.kr/view/?no=2…",
+      "sectors": [
+        "로봇"
+      ],
+      "keywords": [
+        "휴머노이드"
+      ],
+      "tickers": [
+        "108490.KQ"
+      ],
+      "source_urls": [
+        "https://t.me/c/1208429502/130110",
+        "https://zdnet.co.kr/view?no=20261230134013"
+      ],
+      "materiality": 13,
+      "sentiment": 1,
+      "first_seen": "2026-12-30T04:43:26+00:00",
+      "last_seen": "2026-12-30T04:43:26+00:00",
+      "count": 1
+    },
+    {
+      "signature": "be93f571db4e9caeb900714712a4036dde73288c",
+      "title": "🔥 비트코인 [월가 유동성 레이더] 미국 비트코인 할인 폭 줄었지만…기관 창구 거래 33.3% 급감",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "228670.KQ"
+      ],
+      "source_urls": [
+        "https://t.me/dreago_news_ch/339160",
+        "https://t.me/dreago_news_ch/339165"
+      ],
+      "materiality": 5,
+      "sentiment": 0,
+      "first_seen": "2026-12-30T04:33:37+00:00",
+      "last_seen": "2026-12-30T04:42:09+00:00",
+      "count": 2
+    },
+    {
+      "signature": "6c97ccbf79a1a8bc55363f68563acf5c6275a06d",
+      "title": "🔔 日 30년물 국채금리 4.140%로 상승",
+      "sectors": [
+        "거시/정책"
+      ],
+      "keywords": [
+        "금리"
+      ],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/dreago_news_ch/339164"
+      ],
+      "materiality": 8,
+      "sentiment": 1,
+      "first_seen": "2026-12-30T04:42:08+00:00",
+      "last_seen": "2026-12-30T04:42:08+00:00",
+      "count": 1
+    },
+    {
+      "signature": "8f0b423a99cb6de1dec83158bfc16350734dd81e",
+      "title": "무라타 사장 \"AI 수요 폭발…MLCC에 1조엔 투자, 다음 피크는 엣지·로봇\" 2026.12.29",
+      "sectors": [
+        "2차전지",
+        "AI인프라",
+        "로봇",
+        "미국빅테크"
+      ],
+      "keywords": [
+        "ai",
+        "데이터센터",
+        "로봇",
+        "배터리",
+        "서버",
+        "엔비디아"
+      ],
+      "tickers": [
+        "009150.KS",
+        "187870.KQ",
+        "205500.KQ"
+      ],
+      "source_urls": [
+        "https://t.me/aicorporateanalysisdeepdive/15137",
+        "https://youtu.be/wHvuum5QZYo"
+      ],
+      "materiality": 17,
+      "sentiment": 2,
+      "first_seen": "2026-12-30T04:41:38+00:00",
+      "last_seen": "2026-12-30T04:41:38+00:00",
+      "count": 1
+    },
+    {
+      "signature": "87535fc1916852dac01224c34d5c5a8d91cb8b45",
+      "title": "엑셀세라퓨틱스 수주공시",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "205500.KQ",
+        "373110.KQ"
+      ],
+      "source_urls": [
+        "http://spot.thinkpool.com/rd/20261230/1011629",
+        "https://t.me/rassiro_channel/315536"
+      ],
+      "materiality": 17,
+      "sentiment": 3,
+      "first_seen": "2026-12-30T04:40:08+00:00",
+      "last_seen": "2026-12-30T04:40:08+00:00",
+      "count": 1
+    },
+    {
+      "signature": "19704d1f98380a6d42ef4c7c745888dec111aee6",
+      "title": "테슬라 말레이시아 공식 계정 FSD(Supervised) V14가 곧 말레이시아에 출시",
+      "sectors": [
+        "미국빅테크"
+      ],
+      "keywords": [
+        "tsla",
+        "테슬라"
+      ],
+      "tickers": [
+        "228670.KQ",
+        "TSLA"
+      ],
+      "source_urls": [
+        "https://t.me/insidertracking/72758"
+      ],
+      "materiality": 6,
+      "sentiment": 1,
+      "first_seen": "2026-12-30T04:38:10+00:00",
+      "last_seen": "2026-12-30T04:38:10+00:00",
+      "count": 1
+    },
+    {
+      "signature": "90a353fe722c646523a417925682f4c943daaf0b",
+      "title": "오라클, 오픈AI 자체 AI 칩 구매 위해 브로드컴으로부터 최대 157억 달러 차입 : 오라클이 오픈AI와 브로드컴이 공동 개발…",
+      "sectors": [
+        "AI인프라",
+        "거시/정책",
+        "미국빅테크",
+        "반도체"
+      ],
+      "keywords": [
+        "ai",
+        "gpu",
+        "금리",
+        "데이터센터",
+        "엔비디아"
+      ],
+      "tickers": [
+        "001680.KS",
+        "205500.KQ"
+      ],
+      "source_urls": [
+        "https://t.me/FastStockNewsUSA/25499",
+        "https://t.me/Samsung_Global_AI_SW"
+      ],
+      "materiality": 27,
+      "sentiment": 1,
+      "first_seen": "2026-12-30T04:37:53+00:00",
+      "last_seen": "2026-12-30T04:37:53+00:00",
+      "count": 1
+    },
+    {
+      "signature": "725f3512316dc08d4cf78d8f96b5fe7b68dd4d4a",
+      "title": "🔔 새한마이크로텍, 올해 반도체 검사부품 관련 특허 5건 확보",
+      "sectors": [
+        "반도체"
+      ],
+      "keywords": [
+        "반도체"
+      ],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/dreago_news_ch/339163"
+      ],
+      "materiality": 4,
+      "sentiment": 0,
+      "first_seen": "2026-12-30T04:37:52+00:00",
+      "last_seen": "2026-12-30T04:37:52+00:00",
+      "count": 1
+    },
+    {
+      "signature": "9b3b78d3f59de93ef217255ebced2a8986e36926",
+      "title": "✅ 네이버, 두나무 지분교환 사실상 중단...교환비율 삭제하고 재협의 예고 https://n.news.naver.com/mnew…",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "035420.KS",
+        "NNBR",
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://n.news.naver.com/mnews/article/014/0005626602",
+        "https://t.me/c/1208429502/130109"
+      ],
+      "materiality": 6,
+      "sentiment": 1,
+      "first_seen": "2026-12-30T04:37:42+00:00",
+      "last_seen": "2026-12-30T04:37:42+00:00",
+      "count": 1
+    },
+    {
+      "signature": "41f92f1494b9c250871183130ef3d6670c7cbda0",
+      "title": "🔔 금융위, 보험 판매수수료 내년부터 최대 4년 분급",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/dreago_news_ch/339162"
+      ],
+      "materiality": 2,
+      "sentiment": 0,
+      "first_seen": "2026-12-30T04:37:39+00:00",
+      "last_seen": "2026-12-30T04:37:39+00:00",
+      "count": 1
+    },
+    {
+      "signature": "465d382493b8206f2b29055f081847da945a1bd9",
+      "title": "[단독] 삼성SDS가 만든 공무원용 '온AI' 운영…솔리데오 컨소시엄이 맡는다 2026.12.30",
+      "sectors": [
+        "AI인프라",
+        "거시/정책"
+      ],
+      "keywords": [
+        "ai",
+        "정책"
+      ],
+      "tickers": [
+        "001680.KS",
+        "205500.KQ"
+      ],
+      "source_urls": [
+        "http://inews24.com/view/9993524",
+        "https://t.me/aicorporateanalysisdeepdive/15136"
+      ],
+      "materiality": 33,
+      "sentiment": 1,
+      "first_seen": "2026-12-30T04:37:14+00:00",
+      "last_seen": "2026-12-30T04:37:14+00:00",
+      "count": 1
+    },
+    {
+      "signature": "8e6609eeaa4900b2fe70f99906859e25f25807ba",
+      "title": "🔔 엑셀세라퓨틱스, 4억 2,545만 4,545원 규모 공급계약…매출 대비 21.99%",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "205500.KQ",
+        "373110.KQ"
+      ],
+      "source_urls": [
+        "https://t.me/dreago_news_ch/339161"
+      ],
+      "materiality": 17,
+      "sentiment": 2,
+      "first_seen": "2026-12-30T04:36:05+00:00",
+      "last_seen": "2026-12-30T04:36:05+00:00",
+      "count": 1
+    },
+    {
+      "signature": "45fb812dbbca9ecc464d992af311a66f5ebec19d",
+      "title": "🔔 12월 29일 레버리지·인버스 ETF 양쪽으로 돈 몰려…상승 2662억·하락 1889억",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "FTEC",
+        "ZZZTT"
+      ],
+      "source_urls": [
+        "https://t.me/dreago_news_ch/339159"
+      ],
+      "materiality": 4,
+      "sentiment": 0,
+      "first_seen": "2026-12-30T04:31:27+00:00",
+      "last_seen": "2026-12-30T04:31:27+00:00",
+      "count": 1
+    },
+    {
+      "signature": "ad05bec504c5ec720529ffe3b4dd097ed5d9678f",
+      "title": "🚀 [KRX 상승률 TOP10] 2026-12-30 13:30 (KST)",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "0158J0.KQ",
+        "0161M0.KQ",
+        "026910.KQ",
+        "053030.KQ",
+        "060230.KQ",
+        "114190.KQ",
+        "123840.KQ",
+        "205500.KQ"
+      ],
+      "source_urls": [
+        "https://t.me/moneythemestock/68140"
+      ],
+      "materiality": 7,
+      "sentiment": 1,
+      "first_seen": "2026-12-30T04:30:03+00:00",
+      "last_seen": "2026-12-30T04:30:03+00:00",
+      "count": 1
+    },
+    {
+      "signature": "82301384b1922a03690b87d4a4431efe9da3843c",
+      "title": "26년 마지막 거래 마무리 잘 하시고 27년은 더 많은 자산 증식되시길!!",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/REDZONEMONEY/66859"
+      ],
+      "materiality": 2,
+      "sentiment": 0,
+      "first_seen": "2026-12-30T04:29:29+00:00",
+      "last_seen": "2026-12-30T04:29:29+00:00",
+      "count": 1
+    },
+    {
+      "signature": "8df8ad16d79ede061e4242269bf2a8ddec256146",
+      "title": "✅ 진양산업(+11.21%)",
+      "sectors": [
+        "AI인프라"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "tickers": [
+        "003780.KS",
+        "035420.KS",
+        "NNBR"
+      ],
+      "source_urls": [
+        "https://finance.naver.com/item/main.naver?code=003780",
+        "https://t.me/awake_realtimeCheck/66109",
+        "https://t.me/sharpha/61204"
+      ],
+      "materiality": 13,
+      "sentiment": 0,
+      "first_seen": "2026-12-30T04:28:38+00:00",
+      "last_seen": "2026-12-30T04:28:38+00:00",
+      "count": 1
+    },
+    {
+      "signature": "508a6b26d9e956549aa135269bf79aa959c3f124",
+      "title": "🔔 일본은행, 금리 1.5% 안팎…재무성 국채 189조엔 계획",
+      "sectors": [
+        "거시/정책"
+      ],
+      "keywords": [
+        "금리"
+      ],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/dreago_news_ch/339158"
+      ],
+      "materiality": 8,
+      "sentiment": 0,
+      "first_seen": "2026-12-30T04:27:08+00:00",
+      "last_seen": "2026-12-30T04:27:08+00:00",
+      "count": 1
+    },
+    {
+      "signature": "655b7a335a1327eed6ef384f3ea1e4797fbe6b2b",
+      "title": "🔥 NAVER 공정위, '조건부 승인' 뒤집고 결합 불허…네이버·두나무 \"글로벌 도전 제한\"(종합2보)",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "035420.KS"
+      ],
+      "source_urls": [
+        "https://t.me/dreago_news_ch/339148",
+        "https://t.me/dreago_news_ch/339151",
+        "https://t.me/dreago_news_ch/339157"
+      ],
+      "materiality": 10,
+      "sentiment": 1,
+      "first_seen": "2026-12-30T03:56:58+00:00",
+      "last_seen": "2026-12-30T04:27:07+00:00",
+      "count": 3
+    },
+    {
+      "signature": "99b3385a3f56639e727414e3cef5146acd48b060",
+      "title": "✅ 삼성전자, '美 FDA 승인' 보청기 기능 갤럭시 버즈에 추가 https://www.theguru.co.kr/news/art…",
+      "sectors": [
+        "바이오",
+        "반도체"
+      ],
+      "keywords": [
+        "fda",
+        "삼성전자"
+      ],
+      "tickers": [
+        "005930.KS",
+        "NWS",
+        "NWSA",
+        "YI"
+      ],
+      "source_urls": [
+        "https://t.me/c/1208429502/130108",
+        "https://theguru.co.kr/news/article.html?no=111700"
+      ],
+      "materiality": 16,
+      "sentiment": 2,
+      "first_seen": "2026-12-30T04:26:56+00:00",
+      "last_seen": "2026-12-30T04:26:56+00:00",
+      "count": 1
+    },
+    {
+      "signature": "84f4c6a51d45d6c2fbefb8b98f2ce06d53b1868c",
+      "title": "11월 한국 반도체 재고 전년동월대비 +45.7% 증가. 2023년 9월 이후 가장 빠른 속도 • 칩 생산 +21.5% 증가 v…",
+      "sectors": [
+        "반도체"
+      ],
+      "keywords": [
+        "반도체"
+      ],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/G2strategy/35603",
+        "https://t.me/sharpha/61203",
+        "https://x.com/wallstengine/status/2138055629763964982"
+      ],
+      "materiality": 4,
+      "sentiment": 1,
+      "first_seen": "2026-12-30T04:25:36+00:00",
+      "last_seen": "2026-12-30T04:25:36+00:00",
+      "count": 1
+    },
+    {
+      "signature": "c9a5550aab928c84c04bd7d53ad1e187d1d55720",
+      "title": "네이버와 두나무, 주식교환 방안 재협상… 기존 교환 비율 및 주식매수청구권 관련 내용 전면 삭제. 12월 30일 공정거래위원회가…",
+      "sectors": [
+        "거시/정책",
+        "바이오"
+      ],
+      "keywords": [
+        "규제",
+        "허가"
+      ],
+      "tickers": [
+        "205500.KQ"
+      ],
+      "source_urls": [
+        "https://t.me/insidertracking/72754"
+      ],
+      "materiality": 24,
+      "sentiment": 2,
+      "first_seen": "2026-12-30T04:24:12+00:00",
+      "last_seen": "2026-12-30T04:24:12+00:00",
+      "count": 1
+    },
+    {
+      "signature": "7715d32c05c921c5b2d1d832f82a43364575b7e1",
+      "title": "🔔 선거철 재정 확대 경쟁…국채시장 불안 키우나",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/dreago_news_ch/339156"
+      ],
+      "materiality": 2,
+      "sentiment": 1,
+      "first_seen": "2026-12-30T04:23:53+00:00",
+      "last_seen": "2026-12-30T04:23:53+00:00",
+      "count": 1
+    },
+    {
+      "signature": "33a4456d6aa1c50b8ce5c20d1f94c11a8225bd11",
+      "title": "🔔 조원태 \"안전에 타협 없다\"…통합 대한항공, 안전 경영 최우선",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "003490.KS",
+        "205500.KQ"
+      ],
+      "source_urls": [
+        "https://t.me/dreago_news_ch/339155"
+      ],
+      "materiality": 4,
+      "sentiment": 0,
+      "first_seen": "2026-12-30T04:23:52+00:00",
+      "last_seen": "2026-12-30T04:23:52+00:00",
+      "count": 1
+    },
+    {
+      "signature": "9e4ecfb1b8895014614e1fa12cc19941f6dda6d7",
+      "title": "🔔 한국은행, 내년 원·위안 시장조성 은행 10곳 선정",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "205500.KQ"
+      ],
+      "source_urls": [
+        "https://t.me/dreago_news_ch/339154"
+      ],
+      "materiality": 3,
+      "sentiment": 0,
+      "first_seen": "2026-12-30T04:22:52+00:00",
+      "last_seen": "2026-12-30T04:22:52+00:00",
+      "count": 1
+    },
+    {
+      "signature": "98545776ab5d1ce330d6463a6c1e82c59a646753",
+      "title": "✅ DSP 공급난에 광트랜시버 가격 상승... 1.6T 모듈 최대 30% 급등",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "DSP",
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://t.me/FastStockNews/130102",
+        "https://t.me/sharpha/61202",
+        "https://trendforce.com/news/2026/12/29/news-optical-transceiver-prices-climb-as-dsp-supply-tightens-with-1-6t-modules-reportedly-up-to-30-higher"
+      ],
+      "materiality": 11,
+      "sentiment": 3,
+      "first_seen": "2026-12-30T04:22:34+00:00",
+      "last_seen": "2026-12-30T04:22:34+00:00",
+      "count": 1
+    },
+    {
+      "signature": "ac514f4343ed28a971955d475bf89c0a288c4411",
+      "title": "[결산] 제약·바이오, 주요 '퍼스트 인 클래스' 신약후보 19개 출처:\n출처: 주식클라쓰 | 시각: 2026-12-30T04:19:32+00:00",
+      "sectors": [
+        "바이오"
+      ],
+      "keywords": [
+        "신약"
+      ],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://medipana.com/news/articleView.html?idxno=425395",
+        "https://t.me/Yeouido_Lab/39487",
+        "https://t.me/sharpha/61201"
+      ],
+      "materiality": 6,
+      "sentiment": 0,
+      "first_seen": "2026-12-30T04:19:32+00:00",
+      "last_seen": "2026-12-30T04:19:32+00:00",
+      "count": 1
+    },
+    {
+      "signature": "c88ae125813cf5577b62675d3ec957b9754f911d",
+      "title": "'바이오톡스텍' 52주 신고가 경신, 전일 기관 대량 순매수 http://spot.thinkpool.com/rd/20261230…",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "086040.KQ"
+      ],
+      "source_urls": [
+        "http://spot.thinkpool.com/rd/20261230/1011405",
+        "https://t.me/rassiro_channel/315535"
+      ],
+      "materiality": 3,
+      "sentiment": 2,
+      "first_seen": "2026-12-30T04:19:03+00:00",
+      "last_seen": "2026-12-30T04:19:03+00:00",
+      "count": 1
+    },
+    {
+      "signature": "7535228e610047cd6529dac6a2ad562b0cfd1e19",
+      "title": "🔔 토큰화 금 보유량 126만 온스…테더골드 비중 66%",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/dreago_news_ch/339153"
+      ],
+      "materiality": 2,
+      "sentiment": 0,
+      "first_seen": "2026-12-30T04:18:25+00:00",
+      "last_seen": "2026-12-30T04:18:25+00:00",
+      "count": 1
+    },
+    {
+      "signature": "f2dae31474e79fdd99f1ecd93b35f31404838928",
+      "title": "✅ 보스턴다이나믹스, 美 물류 로봇 특허 3건 공개…상업화 속도 https://zdnet.co.kr/view/?no=202612…",
+      "sectors": [
+        "로봇"
+      ],
+      "keywords": [
+        "로봇"
+      ],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/c/1208429502/130107",
+        "https://zdnet.co.kr/view?no=20261230120306"
+      ],
+      "materiality": 4,
+      "sentiment": 1,
+      "first_seen": "2026-12-30T04:16:46+00:00",
+      "last_seen": "2026-12-30T04:16:46+00:00",
+      "count": 1
+    },
+    {
+      "signature": "8d7ccb09a9ed4fc59c523cdbf16d649497e5fa0d",
+      "title": "✔️ KOSPI 오락·문화 업종의 경우 업종 내 대부분의 종목이 상승한 가운데, 시총 1위인 하이브(시총비중 58%)가 7% 넘게 상승하면서 업종지수의 상승을 주도. ✔️ KOSPI 금속 업종의 경우 업종 내 일부 ",
+      "sectors": [
+        "2차전지",
+        "바이오"
+      ],
+      "keywords": [
+        "삼성바이오",
+        "에코프로"
+      ],
+      "tickers": [
+        "000250.KQ",
+        "005490.KS",
+        "010130.KS",
+        "047770.KQ",
+        "086520.KQ",
+        "100790.KQ",
+        "207940.KS",
+        "352820.KS"
+      ],
+      "source_urls": [
+        "https://t.me/sharpha/61200",
+        "https://t.me/siglab/144220"
+      ],
+      "materiality": 11,
+      "sentiment": 0,
+      "first_seen": "2026-12-30T04:16:30+00:00",
+      "last_seen": "2026-12-30T04:16:30+00:00",
+      "count": 1
+    },
+    {
+      "signature": "503be5cda33508f3fbeadc83e00dc7d4cbdd1c60",
+      "title": "\"중국발 메모리 악재?\"…삼성전자 목표가 45만→32만원 뚝",
+      "sectors": [
+        "AI인프라",
+        "반도체"
+      ],
+      "keywords": [
+        "hbm",
+        "낸드",
+        "메모리",
+        "삼성전자",
+        "서버"
+      ],
+      "tickers": [
+        "005930.KS",
+        "205500.KQ"
+      ],
+      "source_urls": [
+        "https://t.me/chel3337/36933"
+      ],
+      "materiality": 14,
+      "sentiment": -3,
+      "first_seen": "2026-12-30T04:15:12+00:00",
+      "last_seen": "2026-12-30T04:15:12+00:00",
+      "count": 1
+    },
+    {
+      "signature": "698f52fd623a6140fcbbd7b021b5c8d7f03df454",
+      "title": "✅ 수능 전파차단·사립대 회생기준 법제화 추진 https://www.hangyo.com/news/article.html?no=1…",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://hangyo.com/news/article.html?no=110583",
+        "https://t.me/c/1208429502/130106"
+      ],
+      "materiality": 4,
+      "sentiment": 1,
+      "first_seen": "2026-12-30T04:15:06+00:00",
+      "last_seen": "2026-12-30T04:15:06+00:00",
+      "count": 1
+    },
+    {
+      "signature": "68602d5595b9da9ed808331072c2b647790298b3",
+      "title": "https://n.news.naver.com/mnews/article/032/0003492133?sid=101 글로벌과 경쟁해야…",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "035420.KS",
+        "NNBR",
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://n.news.naver.com/mnews/article/032/0003492133?sid=101",
+        "https://t.me/corevalue/48213"
+      ],
+      "materiality": 6,
+      "sentiment": 0,
+      "first_seen": "2026-12-30T04:14:22+00:00",
+      "last_seen": "2026-12-30T04:14:22+00:00",
+      "count": 1
+    },
+    {
+      "signature": "58f7f7afb882c69798cb15c26f12fea313c3285d",
+      "title": "구다이글로벌, 토리든 인수 추진…남은 변수는 상장 2026.12.30",
+      "sectors": [
+        "AI인프라",
+        "조선"
+      ],
+      "keywords": [
+        "ai",
+        "조선"
+      ],
+      "tickers": [
+        "051900.KS",
+        "090430.KS",
+        "205500.KQ",
+        "278470.KS",
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://newspim.com/news/view/20261230000058",
+        "https://t.me/aicorporateanalysisdeepdive/15135",
+        "https://t.me/sharpha/61199"
+      ],
+      "materiality": 17,
+      "sentiment": 0,
+      "first_seen": "2026-12-30T04:13:28+00:00",
+      "last_seen": "2026-12-30T04:13:28+00:00",
+      "count": 1
+    },
+    {
+      "signature": "b4277c1d0898365261073dd4b94b91d0e8b4b791",
+      "title": "트럼프, 바이오시밀러 규제 완화 3법 서명…국내 기업 '3중 호재' 도널드 트럼프 미국 대통령이 바이오시밀러 규제 완화 3법이 …",
+      "sectors": [
+        "거시/정책",
+        "바이오"
+      ],
+      "keywords": [
+        "fda",
+        "규제",
+        "바이오시밀러",
+        "삼성바이오",
+        "셀트리온",
+        "허가"
+      ],
+      "tickers": [
+        "0126Z0.KS",
+        "068270.KS",
+        "207940.KS",
+        "FDA"
+      ],
+      "source_urls": [
+        "https://biobookmedia.com/articles/11028",
+        "https://t.me/Yeouido_Lab/39490",
+        "https://t.me/jeilstock/47952"
+      ],
+      "materiality": 22,
+      "sentiment": 2,
+      "first_seen": "2026-12-30T03:56:38+00:00",
+      "last_seen": "2026-12-30T04:13:24+00:00",
+      "count": 2
+    },
+    {
+      "signature": "8c79a84408fc14bb9d13ecf42c8532f2e0351664",
+      "title": "NGS 시퀸싱 수요증가는 필연적이고 이미 대규모 시설에 자동화 라인과 최신 장비를 가지고 있는 기업들이 향후 1~3년 간 가장 …",
+      "sectors": [
+        "AI인프라"
+      ],
+      "keywords": [
+        "ai"
+      ],
+      "tickers": [
+        "033290.KQ",
+        "038290.KQ",
+        "NGS"
+      ],
+      "source_urls": [
+        "https://t.me/Yeouido_Lab/39489"
+      ],
+      "materiality": 7,
+      "sentiment": 1,
+      "first_seen": "2026-12-30T04:12:55+00:00",
+      "last_seen": "2026-12-30T04:12:55+00:00",
+      "count": 1
+    },
+    {
+      "signature": "17daf71bf366c6b8e8e1099b4b9a8b4c31cbf0c6",
+      "title": "Coinbase, Solana 입금 버그로 인한 8,750만 달러 손실 확인... 공격자의 초기 테스트 시점은 2025년 5월로…",
+      "sectors": [
+        "바이오"
+      ],
+      "keywords": [
+        "nda"
+      ],
+      "tickers": [
+        "095610.KQ",
+        "205500.KQ",
+        "ATI",
+        "HSDT"
+      ],
+      "source_urls": [
+        "https://t.me/KimchiTerminal/103650",
+        "https://t.me/sharpha/61198"
+      ],
+      "materiality": 8,
+      "sentiment": 0,
+      "first_seen": "2026-12-30T04:10:26+00:00",
+      "last_seen": "2026-12-30T04:10:26+00:00",
+      "count": 1
+    },
+    {
+      "signature": "2f1a2f4e1e978bab5ab970cbe35b42b8f0c5a251",
+      "title": "📊 정규장 테마·대장주 12/30 13:09 기준 · 거래대금(누적) 1. AI(인공지능) | +24.18%",
+      "sectors": [
+        "2차전지",
+        "AI인프라"
+      ],
+      "keywords": [
+        "2차전지",
+        "ai",
+        "데이터센터",
+        "에코프로"
+      ],
+      "tickers": [
+        "0015S0.KQ",
+        "0147B0.KQ",
+        "0158J0.KQ",
+        "0161M0.KQ",
+        "086520.KQ",
+        "095500.KQ",
+        "114190.KQ",
+        "187790.KQ"
+      ],
+      "source_urls": [
+        "https://t.me/moneythemestock/68139"
+      ],
+      "materiality": 11,
+      "sentiment": 0,
+      "first_seen": "2026-12-30T04:10:02+00:00",
+      "last_seen": "2026-12-30T04:10:02+00:00",
+      "count": 1
+    },
+    {
+      "signature": "02e7348f5f24fbf89ecb8c3a63177c521b2db53d",
+      "title": "✅ 동부건설, SK하이닉스 용인 반도체 클러스터 단독 수주 https://www.globalepic.co.kr/view.php?…",
+      "sectors": [
+        "반도체"
+      ],
+      "keywords": [
+        "sk하이닉스",
+        "반도체"
+      ],
+      "tickers": [
+        "000660.KS",
+        "005960.KS",
+        "452400.KQ",
+        "HPQ"
+      ],
+      "source_urls": [
+        "https://globalepic.co.kr/view.php?ud=20261230130037515548439a4874_29",
+        "https://t.me/c/1208429502/130105"
+      ],
+      "materiality": 23,
+      "sentiment": 2,
+      "first_seen": "2026-12-30T04:07:59+00:00",
+      "last_seen": "2026-12-30T04:07:59+00:00",
+      "count": 1
+    },
+    {
+      "signature": "d2cb5bf984e5f5b93a73240d21f7eb8747c86378",
+      "title": "네이버·두나무 빅딜 좌초…얽히고설킨 이해관계에 결별도 난항 예고",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "205500.KQ"
+      ],
+      "source_urls": [
+        "https://investchosun.com/site/data/html_dir/2026/12/30/2026123080071.html",
+        "https://t.me/sharpha/61197",
+        "https://t.me/siglab/144219"
+      ],
+      "materiality": 3,
+      "sentiment": -1,
+      "first_seen": "2026-12-30T04:07:24+00:00",
+      "last_seen": "2026-12-30T04:07:24+00:00",
+      "count": 1
+    },
+    {
+      "signature": "66cab589a8037b5741b505b0ee05c237bb12c0b0",
+      "title": "[주간베스트] AI·데이터센터 자본지출 전망 출처:\n출처: 주식클라쓰 | 시각: 2026-12-30T04:04:22+00:00",
+      "sectors": [
+        "AI인프라"
+      ],
+      "keywords": [
+        "ai",
+        "데이터센터"
+      ],
+      "tickers": [
+        "ATI",
+        "NNBR"
+      ],
+      "source_urls": [
+        "https://moneystation.net/post/131700",
+        "https://t.me/sharpha/61196",
+        "https://t.me/siglab/144218"
+      ],
+      "materiality": 6,
+      "sentiment": 0,
+      "first_seen": "2026-12-30T04:04:22+00:00",
+      "last_seen": "2026-12-30T04:04:22+00:00",
+      "count": 1
+    },
+    {
+      "signature": "00953e2891664394b607d99f11016163c4ef9b78",
+      "title": "🔔 도수치료, 자동차보험 선별집중심사 신규 지정…8개 공개",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/dreago_news_ch/339152"
+      ],
+      "materiality": 2,
+      "sentiment": 0,
+      "first_seen": "2026-12-30T04:03:30+00:00",
+      "last_seen": "2026-12-30T04:03:30+00:00",
+      "count": 1
+    },
+    {
+      "signature": "1c49a3b6e47a3c88d0d9edbace7931fe67af6943",
+      "title": "🔔 [비트코인은 지금] 4만7000달러대 하락…거래량 감소·극도의 공포 지속",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/dreago_news_ch/339150"
+      ],
+      "materiality": 2,
+      "sentiment": -2,
+      "first_seen": "2026-12-30T04:01:14+00:00",
+      "last_seen": "2026-12-30T04:01:14+00:00",
+      "count": 1
+    },
+    {
+      "signature": "2de41a71efba98cd660d8a9f4c8d239cf13b86ce",
+      "title": "🔔 네이버 기업결합 불허...두나무 주가 25% 급락",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "190510.KQ"
+      ],
+      "source_urls": [
+        "https://t.me/dreago_news_ch/339149"
+      ],
+      "materiality": 3,
+      "sentiment": -2,
+      "first_seen": "2026-12-30T04:01:13+00:00",
+      "last_seen": "2026-12-30T04:01:13+00:00",
+      "count": 1
+    },
+    {
+      "signature": "b2c9583f4f644a8b86727b0ca991e1692ddad3a8",
+      "title": "공정위 불허에 네이버 \"깊은 유감\"…업계 \"디지털자산 혁신 위축\"(종합) 원화코인 선점 전략 수정 불가피 네이버 \"두나무와 사업…",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "205500.KQ"
+      ],
+      "source_urls": [
+        "https://t.me/chel3337/36932"
+      ],
+      "materiality": 3,
+      "sentiment": 1,
+      "first_seen": "2026-12-30T04:00:33+00:00",
+      "last_seen": "2026-12-30T04:00:33+00:00",
+      "count": 1
+    },
+    {
+      "signature": "6186ec30199a0181237bcc081ff91a9502270388",
+      "title": "✅",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://mk.co.kr/news/business/12245925",
+        "https://t.me/c/1208429502/130104"
+      ],
+      "materiality": 12,
+      "sentiment": 1,
+      "first_seen": "2026-12-30T03:58:04+00:00",
+      "last_seen": "2026-12-30T03:58:04+00:00",
+      "count": 1
+    },
+    {
+      "signature": "e89a5910e4ed360178d5563655c0593ce2128af5",
+      "title": "🔔 OSL그룹, 스테이블코인 ‘은행 보완재’로 제시",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/dreago_news_ch/339147"
+      ],
+      "materiality": 2,
+      "sentiment": 0,
+      "first_seen": "2026-12-30T03:54:44+00:00",
+      "last_seen": "2026-12-30T03:54:44+00:00",
+      "count": 1
+    },
+    {
+      "signature": "db8552470a5395c2ac3bc577606e66ecdeab1646",
+      "title": "🔔 네이버·두나무, 주식교환계약 재협의 나선다",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/dreago_news_ch/339146"
+      ],
+      "materiality": 9,
+      "sentiment": 1,
+      "first_seen": "2026-12-30T03:51:27+00:00",
+      "last_seen": "2026-12-30T03:51:27+00:00",
+      "count": 1
+    },
+    {
+      "signature": "7b8e023311c45d35709b65661329e66b27a796bf",
+      "title": "[주요주주 지분공시]김진용 대표이사, 풍강의 지분율 1.6% 확대\n출처: 씽크풀 | 시각: 2026-12-30T03:50:02+00:00",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "093380.KQ"
+      ],
+      "source_urls": [
+        "http://spot.thinkpool.com/rd/20261230/1011316",
+        "https://t.me/rassiro_channel/315533"
+      ],
+      "materiality": 9,
+      "sentiment": 1,
+      "first_seen": "2026-12-30T03:50:02+00:00",
+      "last_seen": "2026-12-30T03:50:02+00:00",
+      "count": 1
+    },
+    {
+      "signature": "f0d413ec04d98a9c251caaaeec7db4a821e2e8a7",
+      "title": "[주요주주 지분공시]럭스후버엘엘씨, 파이온엑스의 지분율 2.4% 축소\n출처: 씽크풀 | 시각: 2026-12-30T03:50:02+00:00",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "900100.KQ"
+      ],
+      "source_urls": [
+        "http://spot.thinkpool.com/rd/20261230/1011317",
+        "https://t.me/rassiro_channel/315534"
+      ],
+      "materiality": 9,
+      "sentiment": -1,
+      "first_seen": "2026-12-30T03:50:02+00:00",
+      "last_seen": "2026-12-30T03:50:02+00:00",
+      "count": 1
+    },
+    {
+      "signature": "06dafd0af33ac5f9b3a05a63eb2e648a414dd352",
+      "title": "🔔 비트겟, 연말 주식·ETF 선물 22종 배당 정산 완료",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "FTEC",
+        "ZZZTT"
+      ],
+      "source_urls": [
+        "https://t.me/dreago_news_ch/339145"
+      ],
+      "materiality": 4,
+      "sentiment": 1,
+      "first_seen": "2026-12-30T03:48:15+00:00",
+      "last_seen": "2026-12-30T03:48:15+00:00",
+      "count": 1
+    },
+    {
+      "signature": "d7ae9af07ad9b028c389a0e4e68766b188770836",
+      "title": "🔔 에이브, 체인링크 한도 680만개로 낮추고 cbBTC 확대",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [],
+      "source_urls": [
+        "https://t.me/dreago_news_ch/339144"
+      ],
+      "materiality": 2,
+      "sentiment": 1,
+      "first_seen": "2026-12-30T03:48:14+00:00",
+      "last_seen": "2026-12-30T03:48:14+00:00",
+      "count": 1
+    },
+    {
+      "signature": "962a9630013d492ec21bd333688c95dea4f48b03",
+      "title": "✅",
+      "sectors": [],
+      "keywords": [],
+      "tickers": [
+        "035420.KS",
+        "NNBR",
+        "NWS",
+        "NWSA"
+      ],
+      "source_urls": [
+        "https://n.news.naver.com/mnews/article/029/0003067040",
+        "https://t.me/c/1208429502/130103"
+      ],
+      "materiality": 14,
+      "sentiment": 0,
+      "first_seen": "2026-12-30T03:47:54+00:00",
+      "last_seen": "2026-12-30T03:47:54+00:00",
+      "count": 1
+    },
     {
       "signature": "fa801919fddff7f98ce1383c5b012d04fb4c47f0",
       "title": "[주요주주 지분공시]서룡전자(주), 성호전자의 지분율 0.65% 축소\n출처: 씽크풀 | 시각: 2026-12-30T03:00:04+00:00",
@@ -10091,1141 +11204,6 @@
       "sentiment": 0,
       "first_seen": "2026-12-28T13:41:19+00:00",
       "last_seen": "2026-12-28T13:41:19+00:00",
-      "count": 1
-    },
-    {
-      "signature": "8ce00a4e070c6b48c5a9be3d37b3cea29259cd3f",
-      "title": "쿠바 공습치고, 나스닥 선물 지수 썩 나쁘지 않음",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/goldilbong/17880"
-      ],
-      "materiality": 2,
-      "sentiment": 0,
-      "first_seen": "2026-12-28T13:39:06+00:00",
-      "last_seen": "2026-12-28T13:39:06+00:00",
-      "count": 1
-    },
-    {
-      "signature": "e1ca7b9d34bb48f0526c4c8c1fe63c955be9bc40",
-      "title": "🔥 비트코인 스트래티지, BTC 매수 없이 우선주 2억4300만달러 재매입",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/dreago_news_ch/338737"
-      ],
-      "materiality": 3,
-      "sentiment": 0,
-      "first_seen": "2026-12-28T13:36:40+00:00",
-      "last_seen": "2026-12-28T13:36:40+00:00",
-      "count": 1
-    },
-    {
-      "signature": "57470ee35927ed201ed5b0240197d94e860d92bf",
-      "title": "쿠바(공습) 관련 기자회견 마라라고에서 오전 9시 30분에 열립니다. -트럼트 대통령- (한국시각으로 1시간뒤인 오후11시30분)",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/goldilbong/17879"
-      ],
-      "materiality": 2,
-      "sentiment": 0,
-      "first_seen": "2026-12-28T13:31:28+00:00",
-      "last_seen": "2026-12-28T13:31:28+00:00",
-      "count": 1
-    },
-    {
-      "signature": "4c421be40a77306dfed73cccaa616a1301bea3fd",
-      "title": "쿠바 관련 기자회견이 오전 9시 30분에 열릴 예정이다. (한국시간 23:30)",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/insidertracking/72616"
-      ],
-      "materiality": 2,
-      "sentiment": 0,
-      "first_seen": "2026-12-28T13:29:59+00:00",
-      "last_seen": "2026-12-28T13:29:59+00:00",
-      "count": 1
-    },
-    {
-      "signature": "b7deb1d40e6a73e99b15cc66559cec1d81494a0b",
-      "title": "스페이스X 특수합금 공급망 에이치브이엠(제조) → 스피어(수주·납품) → 스페이스X(최종 고객)",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "089970.KQ",
-        "295310.KQ",
-        "347700.KQ"
-      ],
-      "source_urls": [
-        "https://t.me/jeilstock/47913"
-      ],
-      "materiality": 18,
-      "sentiment": 3,
-      "first_seen": "2026-12-28T13:29:43+00:00",
-      "last_seen": "2026-12-28T13:29:43+00:00",
-      "count": 1
-    },
-    {
-      "signature": "207f29dc14f8ee86e361cf7c2d02bf81fe8e457e",
-      "title": "[NH투자증권 손세훈] 에이치브이엠(295310)",
-      "sectors": [
-        "AI인프라"
-      ],
-      "keywords": [
-        "데이터센터"
-      ],
-      "tickers": [
-        "005940.KS",
-        "089970.KQ",
-        "205500.KQ",
-        "295310.KQ",
-        "ALC"
-      ],
-      "source_urls": [
-        "https://m.nhsec.com/c/j0g18",
-        "https://t.me/jeilstock/47912"
-      ],
-      "materiality": 9,
-      "sentiment": 1,
-      "first_seen": "2026-12-28T13:29:02+00:00",
-      "last_seen": "2026-12-28T13:29:02+00:00",
-      "count": 1
-    },
-    {
-      "signature": "86c605a5d05b7d32b9f42799ba0bf6bcceb9d014",
-      "title": "📰 쿠바 대통령 \"공격 무기 없어...확전 피하기 위해 모든 노력할 것\" YTN · 22:05 https://n.news.nav…",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "035420.KS",
-        "040300.KQ",
-        "NNBR",
-        "NWS",
-        "NWSA"
-      ],
-      "source_urls": [
-        "https://n.news.naver.com/mnews/article/052/0002453101",
-        "https://t.me/jeilstock/47911"
-      ],
-      "materiality": 7,
-      "sentiment": 0,
-      "first_seen": "2026-12-28T13:26:56+00:00",
-      "last_seen": "2026-12-28T13:26:56+00:00",
-      "count": 1
-    },
-    {
-      "signature": "10ffa8d7037c34c104d1bea76058695932492113",
-      "title": "📰 이란전과 다른 쿠바 공습…글로벌 경제 충격 제한적인 이유는 헤럴드경제 · 22:03 https://n.news.naver.c…",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "035420.KS",
-        "NNBR",
-        "NWS",
-        "NWSA"
-      ],
-      "source_urls": [
-        "https://n.news.naver.com/mnews/article/016/0002742527",
-        "https://t.me/jeilstock/47910"
-      ],
-      "materiality": 6,
-      "sentiment": 0,
-      "first_seen": "2026-12-28T13:26:51+00:00",
-      "last_seen": "2026-12-28T13:26:51+00:00",
-      "count": 1
-    },
-    {
-      "signature": "931fc2ee0755b47e19bf538ab5102ad57245085e",
-      "title": "BitMart, 설립자가 지갑 키 제공 거부하며 청산인들 무단 자산 이체 보고 BitMart의 법원 선임 임시 청산인들은 12월…",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "205500.KQ"
-      ],
-      "source_urls": [
-        "https://t.me/KimchiTerminal/103053",
-        "https://t.me/sharpha/60762"
-      ],
-      "materiality": 3,
-      "sentiment": 0,
-      "first_seen": "2026-12-28T13:05:02+00:00",
-      "last_seen": "2026-12-28T13:05:02+00:00",
-      "count": 1
-    },
-    {
-      "signature": "2b2d71cb6176b283258cef08b32919275fa513d8",
-      "title": "제프리스 “2027년 전력·산업재 섹터에서 가장 중요한 기업은 스페이스X” 스페이스X, 투자의견 매수",
-      "sectors": [
-        "AI인프라",
-        "반도체"
-      ],
-      "keywords": [
-        "ai",
-        "ai 인프라",
-        "gpu",
-        "데이터센터"
-      ],
-      "tickers": [
-        "080530.KQ",
-        "205500.KQ",
-        "ANT",
-        "GEV",
-        "KGS",
-        "SPCX",
-        "WMB"
-      ],
-      "source_urls": [
-        "https://t.me/bornlupin/21788",
-        "https://t.me/sharpha/60761"
-      ],
-      "materiality": 18,
-      "sentiment": 0,
-      "first_seen": "2026-12-28T13:04:01+00:00",
-      "last_seen": "2026-12-28T13:04:01+00:00",
-      "count": 1
-    },
-    {
-      "signature": "d2af824ab03fd432a6fdd9645d2eaa6259ac0a23",
-      "title": "독일 방산 수출 승인액 사상 최대 기록 – dpa-AFX 독일 정부의 올해 방산 수출 승인액이 사상 처음으로 200억 유로를 돌…",
-      "sectors": [
-        "방산/항공",
-        "원전"
-      ],
-      "keywords": [
-        "방산",
-        "체코"
-      ],
-      "tickers": [
-        "001680.KS",
-        "205500.KQ"
-      ],
-      "source_urls": [
-        "https://t.me/bornlupin/21787",
-        "https://t.me/sharpha/60760"
-      ],
-      "materiality": 14,
-      "sentiment": 3,
-      "first_seen": "2026-12-28T13:03:00+00:00",
-      "last_seen": "2026-12-28T13:03:00+00:00",
-      "count": 1
-    },
-    {
-      "signature": "b6a65df6fed70373d530bd5a44316bdf461f38d1",
-      "title": "✔️ STRATEGY, 2026년 12월 21일~27일 기간 중 비트코인(BTC) 매입 없음 (공시)",
-      "sectors": [
-        "bitcoin"
-      ],
-      "keywords": [
-        "btc",
-        "비트코인"
-      ],
-      "tickers": [
-        "ATM",
-        "BTC",
-        "JOE",
-        "SIGN"
-      ],
-      "source_urls": [
-        "https://t.me/Goboclub/24250"
-      ],
-      "materiality": 14,
-      "sentiment": 1,
-      "first_seen": "2026-12-28T13:01:33+00:00",
-      "last_seen": "2026-12-28T13:01:33+00:00",
-      "count": 1
-    },
-    {
-      "signature": "918e4d0a1c52d8dcfad0879a63dec41c4a35fa5c",
-      "title": "원자재시장에 영향을 미치는 사안이 아니어서~~ 딱히 뭐가움직인다볼수가없을건데...",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "205500.KQ"
-      ],
-      "source_urls": [
-        "https://t.me/sharpha/60759"
-      ],
-      "materiality": 3,
-      "sentiment": 0,
-      "first_seen": "2026-12-28T12:53:13+00:00",
-      "last_seen": "2026-12-28T12:53:13+00:00",
-      "count": 1
-    },
-    {
-      "signature": "f121aafc567050780c6a132156373b5049c49ef8",
-      "title": "유전체 차세대 염기서열 분석 기업",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "331920.KQ",
-        "340450.KQ",
-        "389030.KQ",
-        "461030.KQ",
-        "498150.KQ"
-      ],
-      "source_urls": [
-        "https://t.me/corevalue/48195"
-      ],
-      "materiality": 13,
-      "sentiment": 0,
-      "first_seen": "2026-12-28T04:31:41+00:00",
-      "last_seen": "2026-12-28T04:31:41+00:00",
-      "count": 1
-    },
-    {
-      "signature": "64c4bda2331bafa4951bcd82487181baaefce079",
-      "title": "🚀 [KRX 상승률 TOP10] 2026-12-28 13:30 (KST)",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "000910.KS",
-        "0158J0.KQ",
-        "033290.KQ",
-        "038290.KQ",
-        "047400.KS",
-        "086040.KQ",
-        "223310.KQ",
-        "290560.KQ"
-      ],
-      "source_urls": [
-        "https://t.me/moneythemestock/68041"
-      ],
-      "materiality": 7,
-      "sentiment": 1,
-      "first_seen": "2026-12-28T04:30:04+00:00",
-      "last_seen": "2026-12-28T04:30:04+00:00",
-      "count": 1
-    },
-    {
-      "signature": "a8333742177754615e400d8c364082f0ab2428fd",
-      "title": "✅",
-      "sectors": [
-        "바이오"
-      ],
-      "keywords": [
-        "신약"
-      ],
-      "tickers": [
-        "006280.KS",
-        "NWS",
-        "NWSA"
-      ],
-      "source_urls": [
-        "https://it.chosun.com/news/articleView.html?idxno=3000000004249",
-        "https://t.me/c/1208429502/130006"
-      ],
-      "materiality": 15,
-      "sentiment": 0,
-      "first_seen": "2026-12-28T04:27:31+00:00",
-      "last_seen": "2026-12-28T04:27:31+00:00",
-      "count": 1
-    },
-    {
-      "signature": "6a690721b8f495fcbb9ba5670a974d2ee80ba3fe",
-      "title": "제목 : 알코아, 저평가된 알루미늄 투자처 *연합인포맥스* 배런스는 “알루미늄 생산업체 알코아",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "PER"
-      ],
-      "source_urls": [
-        "https://t.me/kwusa/62072"
-      ],
-      "materiality": 3,
-      "sentiment": 0,
-      "first_seen": "2026-12-28T04:24:09+00:00",
-      "last_seen": "2026-12-28T04:24:09+00:00",
-      "count": 1
-    },
-    {
-      "signature": "7fdf9a47c0a138a1a0f06f855efb609f6bceebf6",
-      "title": "[리포트 브리핑]브릴스, '주관사 IPO Update: 뉴페이스 자동화 기업 두둥등장' Not Rated",
-      "sectors": [
-        "로봇"
-      ],
-      "keywords": [
-        "로봇"
-      ],
-      "tickers": [
-        "025900.KQ",
-        "468670.KQ"
-      ],
-      "source_urls": [
-        "http://spot.thinkpool.com/rd/20261228/1001304",
-        "https://t.me/rassiro_channel/315359"
-      ],
-      "materiality": 6,
-      "sentiment": 1,
-      "first_seen": "2026-12-28T04:20:07+00:00",
-      "last_seen": "2026-12-28T04:20:07+00:00",
-      "count": 1
-    },
-    {
-      "signature": "dd90f66e997c1f3fcff12f0fa1d3a665b045efa7",
-      "title": "메쥬 AI 헬스케어 정부과제 수행실적",
-      "sectors": [
-        "AI인프라"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "tickers": [
-        "0088M0.KQ"
-      ],
-      "source_urls": [
-        "https://t.me/corevalue/48193"
-      ],
-      "materiality": 11,
-      "sentiment": 0,
-      "first_seen": "2026-12-28T04:16:06+00:00",
-      "last_seen": "2026-12-28T04:16:06+00:00",
-      "count": 1
-    },
-    {
-      "signature": "6fcd0f94c112685956cc53d5caa6a034356e67a7",
-      "title": "UBS 미국 반도체·반도체 장비 보고서 “2027년 반도체 업황은 올해보다 어려워지겠지만, 단기적으로는 반도체주에 긍정적이다. …",
-      "sectors": [
-        "AI인프라",
-        "거시/정책",
-        "반도체"
-      ],
-      "keywords": [
-        "ai",
-        "amd",
-        "avgo",
-        "mu",
-        "규제",
-        "데이터센터",
-        "메모리",
-        "반도체",
-        "수출규제"
-      ],
-      "tickers": [
-        "001680.KS",
-        "187790.KQ",
-        "205500.KQ",
-        "AVGO",
-        "ENTG",
-        "LPS",
-        "MRVL",
-        "MU"
-      ],
-      "source_urls": [
-        "https://t.me/Yeouido_Lab/39460"
-      ],
-      "materiality": 28,
-      "sentiment": -2,
-      "first_seen": "2026-12-28T04:13:20+00:00",
-      "last_seen": "2026-12-28T04:13:20+00:00",
-      "count": 1
-    },
-    {
-      "signature": "abcb4a33448ba9af88e69a43cc76386ce6235033",
-      "title": "일성건설 수주공시",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "013360.KS",
-        "205500.KQ"
-      ],
-      "source_urls": [
-        "http://spot.thinkpool.com/rd/20261224/1004418",
-        "https://t.me/rassiro_channel/315306",
-        "http://spot.thinkpool.com/rd/20261228/1001300",
-        "https://t.me/rassiro_channel/315358"
-      ],
-      "materiality": 17,
-      "sentiment": 1,
-      "first_seen": "2026-12-24T09:05:14+00:00",
-      "last_seen": "2026-12-28T04:10:06+00:00",
-      "count": 2
-    },
-    {
-      "signature": "32f2bdd0631fac12acd6893fd06e9ee0b21bb3ea",
-      "title": "📊 정규장 테마·대장주 12/28 13:09 기준 · 거래대금(누적) 1. 의료AI | +22.75%",
-      "sectors": [
-        "AI인프라"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "tickers": [
-        "000910.KS",
-        "002630.KS",
-        "003160.KS",
-        "032620.KQ",
-        "033290.KQ",
-        "038290.KQ",
-        "047400.KS",
-        "064550.KQ"
-      ],
-      "source_urls": [
-        "https://t.me/moneythemestock/68040"
-      ],
-      "materiality": 9,
-      "sentiment": 0,
-      "first_seen": "2026-12-28T04:10:03+00:00",
-      "last_seen": "2026-12-28T04:10:03+00:00",
-      "count": 1
-    },
-    {
-      "signature": "9cd7f88e5419fb6bf206afd051e2874d755ca887",
-      "title": "우주항공 매출 13조 돌파…발사체 제작매출 169.9%↑ https://www.edaily.co.kr/News/Read?news…",
-      "sectors": [
-        "AI인프라"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "tickers": [
-        "NWS",
-        "NWSA"
-      ],
-      "source_urls": [
-        "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02758486645683112",
-        "https://t.me/YeouidoStory2/121685"
-      ],
-      "materiality": 6,
-      "sentiment": 1,
-      "first_seen": "2026-12-28T04:05:28+00:00",
-      "last_seen": "2026-12-28T04:05:28+00:00",
-      "count": 1
-    },
-    {
-      "signature": "5c9e0ff4156892a66e37c2e78c8bd40db6e8139b",
-      "title": "🔥 SK하이닉스 [오전시황] 삼전닉스 울고, 희토류株 웃고...美 반도체 수출통제에 코스피 1% 하락",
-      "sectors": [
-        "반도체"
-      ],
-      "keywords": [
-        "sk하이닉스",
-        "반도체"
-      ],
-      "tickers": [
-        "000660.KS",
-        "452400.KQ"
-      ],
-      "source_urls": [
-        "https://t.me/dreago_news_ch/338726"
-      ],
-      "materiality": 6,
-      "sentiment": -1,
-      "first_seen": "2026-12-28T04:04:03+00:00",
-      "last_seen": "2026-12-28T04:04:03+00:00",
-      "count": 1
-    },
-    {
-      "signature": "c589cbbbdd965ce57d0895e6d29db9b50c38248b",
-      "title": "제목 : 알트리아, 임페리얼 브랜즈 인수 추진 *연합인포맥스* 배런스는 “알트리아",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "459550.KQ"
-      ],
-      "source_urls": [
-        "https://t.me/kwusa/62071"
-      ],
-      "materiality": 10,
-      "sentiment": 0,
-      "first_seen": "2026-12-28T04:02:11+00:00",
-      "last_seen": "2026-12-28T04:02:11+00:00",
-      "count": 1
-    },
-    {
-      "signature": "93335ce5920e349bbe685ab8fdc9e8075887d57a",
-      "title": "2027년 초 글로벌 헬스케어 컨퍼런스 OpenAI 사장 Greg Brockman, Microsoft AI CEO Mustafa Suleyman 기조 연설 예정 2027년 헬스케어 산업 주요 테마 중 하나로 AI 선",
-      "sectors": [
-        "AI인프라",
-        "미국빅테크",
-        "바이오",
-        "반도체"
-      ],
-      "keywords": [
-        "ai",
-        "eli lilly",
-        "googl",
-        "mu",
-        "nvidia",
-        "oracle",
-        "신약",
-        "임상",
-        "파운드리"
-      ],
-      "tickers": [
-        "205500.KQ",
-        "228670.KQ",
-        "468530.KQ",
-        "MSFT",
-        "NVDA",
-        "ORCL"
-      ],
-      "source_urls": [
-        "https://bit.ly/4DntxdU",
-        "https://t.me/jeilstock/47903",
-        "https://t.me/bornlupin/21777",
-        "https://t.me/sharpha/60659"
-      ],
-      "materiality": 26,
-      "sentiment": 2,
-      "first_seen": "2026-12-28T00:24:17+00:00",
-      "last_seen": "2026-12-28T03:58:36+00:00",
-      "count": 2
-    },
-    {
-      "signature": "a5a61bf240ccc0b7f1014339336418e7be2e29db",
-      "title": "🔥 비트코인 美 비트코인 현물 ETF, 주간 743만6600달러 순유입",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "FTEC",
-        "ZZZTT"
-      ],
-      "source_urls": [
-        "https://t.me/dreago_news_ch/338725"
-      ],
-      "materiality": 4,
-      "sentiment": 1,
-      "first_seen": "2026-12-28T03:56:30+00:00",
-      "last_seen": "2026-12-28T03:56:30+00:00",
-      "count": 1
-    },
-    {
-      "signature": "d5af68ed4bd668bcb30ae0aefbc76ca0426b5e30",
-      "title": "환자 모니터링 기업 3Q <3분기말 도입병상, 3분기 누적 매출 yoy>",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "0088M0.KQ",
-        "041920.KQ",
-        "458870.KQ"
-      ],
-      "source_urls": [
-        "https://t.me/corevalue/48192"
-      ],
-      "materiality": 5,
-      "sentiment": 0,
-      "first_seen": "2026-12-28T03:55:29+00:00",
-      "last_seen": "2026-12-28T03:55:29+00:00",
-      "count": 1
-    },
-    {
-      "signature": "a479fb5f398e9ab55a4cf38d67dbed33d9d4c5ce",
-      "title": "✅ 中관영지, SK하이닉스 차세대 메모리 양산에 '한중 협력' 요구 https://www.yna.co.kr/view/AKR202…",
-      "sectors": [
-        "AI인프라",
-        "반도체"
-      ],
-      "keywords": [
-        "hbm",
-        "sk하이닉스",
-        "메모리",
-        "반도체"
-      ],
-      "tickers": [
-        "000660.KS",
-        "452400.KQ"
-      ],
-      "source_urls": [
-        "https://t.me/c/1208429502/130005",
-        "https://yna.co.kr/view/AKR20261228083200083"
-      ],
-      "materiality": 8,
-      "sentiment": 1,
-      "first_seen": "2026-12-28T03:52:30+00:00",
-      "last_seen": "2026-12-28T03:52:30+00:00",
-      "count": 1
-    },
-    {
-      "signature": "2e5cd1482ed2d15ecd8cddf0b2efe93a640e0f81",
-      "title": "2026년 12월 28일 트럼프 대통령 일정 08:00 AM",
-      "sectors": [
-        "거시/정책"
-      ],
-      "keywords": [
-        "정책"
-      ],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/insidertracking/72553"
-      ],
-      "materiality": 10,
-      "sentiment": 0,
-      "first_seen": "2026-12-28T03:51:44+00:00",
-      "last_seen": "2026-12-28T03:51:44+00:00",
-      "count": 1
-    },
-    {
-      "signature": "c0d04bc21e6aebb852eaecc3bf79a272a578d0f8",
-      "title": "제목 : 로빈후드 CEO, 테슬라식 초대형 보상안 추진 *연합인포맥스* 배런스는 “로빈후드 마케츠",
-      "sectors": [
-        "미국빅테크"
-      ],
-      "keywords": [
-        "테슬라"
-      ],
-      "tickers": [
-        "205500.KQ",
-        "PSU"
-      ],
-      "source_urls": [
-        "https://t.me/kwusa/62070"
-      ],
-      "materiality": 12,
-      "sentiment": 1,
-      "first_seen": "2026-12-28T03:51:07+00:00",
-      "last_seen": "2026-12-28T03:51:07+00:00",
-      "count": 1
-    },
-    {
-      "signature": "dcfba6c7cacf45a2f7846b071e7b47ae57a76be3",
-      "title": "2027년도 리스크 모음 AI로 인해 역대급 해가 될 것을 전망하네요 다들 #리스크",
-      "sectors": [
-        "AI인프라"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/insidertracking/72552"
-      ],
-      "materiality": 4,
-      "sentiment": 0,
-      "first_seen": "2026-12-28T03:46:48+00:00",
-      "last_seen": "2026-12-28T03:46:48+00:00",
-      "count": 1
-    },
-    {
-      "signature": "e011c119b8bb2ed77f2352e9766e518090ca1121",
-      "title": "쿠바, 12월 29일 관타나모주 마케이시토 상공 비행 제한 공고 쿠바가 관타나모주 마케이시토 상공을 비행 제한 구역으로 지정하는…",
-      "sectors": [
-        "거시/정책"
-      ],
-      "keywords": [
-        "한은"
-      ],
-      "tickers": [
-        "NOTAM"
-      ],
-      "source_urls": [
-        "https://t.me/insidertracking/72551"
-      ],
-      "materiality": 9,
-      "sentiment": 0,
-      "first_seen": "2026-12-28T03:44:39+00:00",
-      "last_seen": "2026-12-28T03:44:39+00:00",
-      "count": 1
-    },
-    {
-      "signature": "5e4e468bffac3de13acadbd430947a576417f047",
-      "title": "제목 : 버핏 자녀들, 버크셔 의결권 30% 보유 *연합인포맥스* CNBC는 “워런 버핏의 세 자녀가 버크셔 해서웨이",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "205500.KQ"
-      ],
-      "source_urls": [
-        "https://t.me/kwusa/62069"
-      ],
-      "materiality": 3,
-      "sentiment": 0,
-      "first_seen": "2026-12-28T03:41:09+00:00",
-      "last_seen": "2026-12-28T03:41:09+00:00",
-      "count": 1
-    },
-    {
-      "signature": "7c918670f2a6cc5cf1ade9df45f0b4a6232de2e6",
-      "title": "[주요주주 지분공시]이한국 대표이사, 코오롱생명과학의 지분율 0.13% 확대\n출처: 씽크풀 | 시각: 2026-12-28T03:40:08+00:00",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "002020.KS",
-        "102940.KQ"
-      ],
-      "source_urls": [
-        "http://spot.thinkpool.com/rd/20261228/1001215",
-        "https://t.me/rassiro_channel/315357"
-      ],
-      "materiality": 10,
-      "sentiment": 1,
-      "first_seen": "2026-12-28T03:40:08+00:00",
-      "last_seen": "2026-12-28T03:40:08+00:00",
-      "count": 1
-    },
-    {
-      "signature": "ce873638a549714cdab7e7a8d8004dbcfdd9a10d",
-      "title": "✅ 트럼프 ″美 최대 적은 中·러시아 아닌 연준…세계 최저금리 돼야″",
-      "sectors": [
-        "거시/정책"
-      ],
-      "keywords": [
-        "금리",
-        "연준"
-      ],
-      "tickers": [
-        "035420.KS",
-        "NNBR",
-        "NWS",
-        "NWSA"
-      ],
-      "source_urls": [
-        "https://n.news.naver.com/article/014/0005625245",
-        "https://t.me/FastStockNewsUSA/25478"
-      ],
-      "materiality": 12,
-      "sentiment": 1,
-      "first_seen": "2026-12-28T03:34:19+00:00",
-      "last_seen": "2026-12-28T03:34:19+00:00",
-      "count": 1
-    },
-    {
-      "signature": "bc8a3094725335f8aa609bdd28c75f4ebfa9238b",
-      "title": "전 세계 실질 주택 가격이 하락하고 있으며, 금융 위기 이후 최악의 상황을 맞고 있습니다.",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/FastStockNewsUSA/25477"
-      ],
-      "materiality": 2,
-      "sentiment": 0,
-      "first_seen": "2026-12-28T03:33:47+00:00",
-      "last_seen": "2026-12-28T03:33:47+00:00",
-      "count": 1
-    },
-    {
-      "signature": "67bb1d4dadf604ed7fe5e9982093172b2c8a8217",
-      "title": "코스피 5,191.61P",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "005380.KS",
-        "402340.KS"
-      ],
-      "source_urls": [
-        "http://spot.thinkpool.com/rd/20261228/1001021",
-        "https://t.me/rassiro_channel/315352"
-      ],
-      "materiality": 4,
-      "sentiment": -1,
-      "first_seen": "2026-12-28T02:30:45+00:00",
-      "last_seen": "2026-12-28T02:30:45+00:00",
-      "count": 1
-    },
-    {
-      "signature": "e4cc707c760ec199e08c20e3b99959007e909e52",
-      "title": "코스닥 743.79P",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "http://spot.thinkpool.com/rd/20261228/1000917",
-        "https://t.me/rassiro_channel/315351"
-      ],
-      "materiality": 2,
-      "sentiment": 1,
-      "first_seen": "2026-12-28T02:30:14+00:00",
-      "last_seen": "2026-12-28T02:30:14+00:00",
-      "count": 1
-    },
-    {
-      "signature": "58a7ed71207a81232c180db462dc23aab8893b7a",
-      "title": "[모멘텀특징주] 오전장 제논(30.0%), 마크로젠(26.4%) 등 강세\n출처: 씽크풀 | 시각: 2026-12-28T02:30:07+00:00",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "0158J0.KQ",
-        "033290.KQ",
-        "038290.KQ"
-      ],
-      "source_urls": [
-        "http://spot.thinkpool.com/rd/20261228/1000901",
-        "https://t.me/rassiro_channel/315350"
-      ],
-      "materiality": 5,
-      "sentiment": 1,
-      "first_seen": "2026-12-28T02:30:07+00:00",
-      "last_seen": "2026-12-28T02:30:07+00:00",
-      "count": 1
-    },
-    {
-      "signature": "dddcdd686dc97a47a561cbb9b59e7f0cffa0e210",
-      "title": "🚀 [KRX 상승률 TOP10] 2026-12-28 11:30 (KST)",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "000910.KS",
-        "0158J0.KQ",
-        "033290.KQ",
-        "038290.KQ",
-        "047400.KS",
-        "086040.KQ",
-        "223310.KQ",
-        "290560.KQ"
-      ],
-      "source_urls": [
-        "https://t.me/moneythemestock/68037"
-      ],
-      "materiality": 7,
-      "sentiment": 1,
-      "first_seen": "2026-12-28T02:30:03+00:00",
-      "last_seen": "2026-12-28T02:30:03+00:00",
-      "count": 1
-    },
-    {
-      "signature": "971f5c5b19407cd1d1431911e010656b95eb03b9",
-      "title": "2차전지도 오늘 소폭 상승중이나, 추세전환된게 없어서 동일함",
-      "sectors": [
-        "2차전지"
-      ],
-      "keywords": [
-        "2차전지"
-      ],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/goldilbong/17872"
-      ],
-      "materiality": 4,
-      "sentiment": 1,
-      "first_seen": "2026-12-28T02:25:51+00:00",
-      "last_seen": "2026-12-28T02:25:51+00:00",
-      "count": 1
-    },
-    {
-      "signature": "f218cd964b40efd902580d35eaab0943d0c95de1",
-      "title": "오늘 태양광도 움직이긴한데 일봉상으로 추세전환된건 없고 가장 빠른건 #OCI홀딩스",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "010060.KS",
-        "053620.KQ"
-      ],
-      "source_urls": [
-        "https://t.me/goldilbong/17871"
-      ],
-      "materiality": 4,
-      "sentiment": 0,
-      "first_seen": "2026-12-28T02:25:13+00:00",
-      "last_seen": "2026-12-28T02:25:13+00:00",
-      "count": 1
-    },
-    {
-      "signature": "cd6710c5e7d66dfb2b8f1eee216494fd17354a84",
-      "title": "[주요주주 지분공시]미리스트래터직이머징마켓츠펀드엘피, 지어소프트의 지분율 0.44% 확대\n출처: 씽크풀 | 시각: 2026-12-28T02:25:09+00:00",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "051160.KQ"
-      ],
-      "source_urls": [
-        "http://spot.thinkpool.com/rd/20261228/1000899",
-        "https://t.me/rassiro_channel/315349"
-      ],
-      "materiality": 9,
-      "sentiment": 1,
-      "first_seen": "2026-12-28T02:25:09+00:00",
-      "last_seen": "2026-12-28T02:25:09+00:00",
-      "count": 1
-    },
-    {
-      "signature": "23eb478a8d543a46ff64a10210006a8d11b6f748",
-      "title": "#한컴 (보안 및 AI활용 지주사 밸류업)",
-      "sectors": [
-        "AI인프라"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "tickers": [
-        "030520.KQ"
-      ],
-      "source_urls": [
-        "https://t.me/goldilbong/17869"
-      ],
-      "materiality": 5,
-      "sentiment": 0,
-      "first_seen": "2026-12-28T02:21:45+00:00",
-      "last_seen": "2026-12-28T02:21:45+00:00",
-      "count": 1
-    },
-    {
-      "signature": "15643bfb7d60ed7b6a13fbbad180088d7ea45f62",
-      "title": "지난주와 이번주 큰 수익 기대하기보단, (약한 순환매)정도로만 돌고있기때문에 27년도 움직일 대상군들을 조금 추려보는게 좋긴함",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "001680.KS"
-      ],
-      "source_urls": [
-        "https://t.me/goldilbong/17866"
-      ],
-      "materiality": 3,
-      "sentiment": 0,
-      "first_seen": "2026-12-28T02:19:42+00:00",
-      "last_seen": "2026-12-28T02:19:42+00:00",
-      "count": 1
-    },
-    {
-      "signature": "42d2ea92b01957f789d2d00f750358ace39176ee",
-      "title": "인트론바이오, 엔비디아 고성능 GPU 기반 AI 신약설계 인프라 'i-WORK' 구축 완료 http://www.newsprime…",
-      "sectors": [
-        "AI인프라",
-        "미국빅테크",
-        "바이오",
-        "반도체"
-      ],
-      "keywords": [
-        "ai",
-        "gpu",
-        "신약",
-        "엔비디아"
-      ],
-      "tickers": [
-        "048530.KQ",
-        "NWS",
-        "NWSA"
-      ],
-      "source_urls": [
-        "http://newsprime.co.kr/news/article.html?no=760896",
-        "https://t.me/YeouidoStory2/121677"
-      ],
-      "materiality": 11,
-      "sentiment": 0,
-      "first_seen": "2026-12-28T02:17:55+00:00",
-      "last_seen": "2026-12-28T02:17:55+00:00",
-      "count": 1
-    },
-    {
-      "signature": "2bf9aa9bcc5ea1d27cae6f60a19d09f8c069720e",
-      "title": "속보: 삼성전자 반도체 사업을 담당하는 디바이스솔루션(DS) 부문의 협력사가 해킹을 당해 임직원 등의 개인정보 1625건이 유출…",
-      "sectors": [
-        "반도체"
-      ],
-      "keywords": [
-        "반도체",
-        "삼성전자"
-      ],
-      "tickers": [
-        "005930.KS",
-        "187870.KQ",
-        "205500.KQ",
-        "DS"
-      ],
-      "source_urls": [
-        "https://t.me/TNBfolio/72530"
-      ],
-      "materiality": 16,
-      "sentiment": 0,
-      "first_seen": "2026-12-28T02:16:27+00:00",
-      "last_seen": "2026-12-28T02:16:27+00:00",
-      "count": 1
-    },
-    {
-      "signature": "6f7c9785f65c90948b1f9245843d5e433bea03cf",
-      "title": "[주요주주 지분공시](주)앤로보틱스, 광무의 지분율 0.89% 확대\n출처: 씽크풀 | 시각: 2026-12-28T02:10:09+00:00",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "029480.KQ",
-        "138360.KQ"
-      ],
-      "source_urls": [
-        "http://spot.thinkpool.com/rd/20261228/1000856",
-        "https://t.me/rassiro_channel/315348"
-      ],
-      "materiality": 10,
-      "sentiment": 1,
-      "first_seen": "2026-12-28T02:10:09+00:00",
-      "last_seen": "2026-12-28T02:10:09+00:00",
-      "count": 1
-    },
-    {
-      "signature": "987b0cbed8d4975615ccb36c17f6554e0bafb731",
-      "title": "📊 정규장 테마·대장주 12/28 11:09 기준 · 거래대금(누적) 1. 정보 보안 | +21.05%",
-      "sectors": [
-        "AI인프라"
-      ],
-      "keywords": [
-        "ai"
-      ],
-      "tickers": [
-        "000910.KS",
-        "0012G0.KQ",
-        "0158J0.KQ",
-        "033290.KQ",
-        "038290.KQ",
-        "047400.KS",
-        "067920.KQ",
-        "170790.KQ"
-      ],
-      "source_urls": [
-        "https://t.me/moneythemestock/68036"
-      ],
-      "materiality": 9,
-      "sentiment": 0,
-      "first_seen": "2026-12-28T02:10:03+00:00",
-      "last_seen": "2026-12-28T02:10:03+00:00",
-      "count": 1
-    },
-    {
-      "signature": "82067a0ec0fd374e3dc03db669e3197928c96020",
-      "title": "✅ 이재용, 새해 첫 주말 사장단 소집…로봇·공조 육성 주문할 듯 https://dealsite.co.kr/articles/17…",
-      "sectors": [
-        "로봇"
-      ],
-      "keywords": [
-        "로봇"
-      ],
-      "tickers": [],
-      "source_urls": [
-        "https://dealsite.co.kr/articles/175383",
-        "https://t.me/c/1208429502/130003"
-      ],
-      "materiality": 4,
-      "sentiment": 1,
-      "first_seen": "2026-12-28T02:06:52+00:00",
-      "last_seen": "2026-12-28T02:06:52+00:00",
-      "count": 1
-    },
-    {
-      "signature": "59dd92c102ff440225ac5b7ccc7f1ff7c73dd945",
-      "title": "트럼프 대통령, 쿠바의 미사일·드론 생산 확대에 “불만” 표명 트럼프 대통령은 쿠바가 미사일을 보유하고 있으며 전국적으로 드론과…",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [],
-      "source_urls": [
-        "https://t.me/insidertracking/72548"
-      ],
-      "materiality": 2,
-      "sentiment": 1,
-      "first_seen": "2026-12-28T02:05:49+00:00",
-      "last_seen": "2026-12-28T02:05:49+00:00",
-      "count": 1
-    },
-    {
-      "signature": "b759c8e2121effb3032801d41711c7512abceb7d",
-      "title": "[주요주주 지분공시]진원홀딩스컴퍼니(주), 서울평가정보의 지분율 0.23% 확대\n출처: 씽크풀 | 시각: 2026-12-28T02:05:12+00:00",
-      "sectors": [],
-      "keywords": [],
-      "tickers": [
-        "036120.KQ",
-        "205500.KQ"
-      ],
-      "source_urls": [
-        "http://spot.thinkpool.com/rd/20261228/1000854",
-        "https://t.me/rassiro_channel/315347"
-      ],
-      "materiality": 10,
-      "sentiment": 1,
-      "first_seen": "2026-12-28T02:05:12+00:00",
-      "last_seen": "2026-12-28T02:05:12+00:00",
       "count": 1
     }
   ]
