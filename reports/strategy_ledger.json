@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T05:00:26+09:00",
+  "updated_at": "2026-12-31T05:24:13+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -32824,6 +32824,114 @@
           "return_pct": 0.046
         }
       },
+      "learned_24h": false
+    },
+    {
+      "id": "4bd8c97e6daa308d",
+      "created_at": "2026-12-31T05:24:13+09:00",
+      "slot": "evening",
+      "ticker": "QQQ",
+      "asset": "나스닥100",
+      "direction": "LONG",
+      "entry_price": 668.875,
+      "entry_zone": [
+        665.530625,
+        672.219375
+      ],
+      "stop_price": 650.325595,
+      "target_price": 705.97381,
+      "score": 3.628,
+      "components": {
+        "momentum": -0.1617085884666753,
+        "regime": 0.0,
+        "news": 3.1121143193179277,
+        "defensive": -1.0
+      },
+      "component_text": "momentum -0.16, regime +0.00, news +3.11, defensive -1.00",
+      "weights": {
+        "momentum": 1.0971,
+        "regime": 0.6979,
+        "news": 1.5,
+        "defensive": 0.8626
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 -0.16, 뉴스 +3.11 / 연결 뉴스: 🌎 글로벌 뉴스 브리핑; >>Amazon AWS, AI 컴퓨팅 임대료 10% 인상…대만 공급망 수혜 기대 •Amazon AWS가 NVIDIA B200 기…",
+      "news_evidence": [
+        {
+          "title": "🌎 글로벌 뉴스 브리핑",
+          "urls": [
+            "https://t.me/insidertracking/72776"
+          ],
+          "last_seen": "2026-12-30T11:59:30+00:00"
+        },
+        {
+          "title": ">>Amazon AWS, AI 컴퓨팅 임대료 10% 인상…대만 공급망 수혜 기대 •Amazon AWS가 NVIDIA B200 기…",
+          "urls": [
+            "https://money.udn.com/money/story/5710/9971596",
+            "https://t.me/HANAchina/74855"
+          ],
+          "last_seen": "2026-12-30T12:06:51+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "e045ea0871dd54f9",
+      "created_at": "2026-12-31T05:24:13+09:00",
+      "slot": "evening",
+      "ticker": "SOXX",
+      "asset": "미국 반도체",
+      "direction": "LONG",
+      "entry_price": 137.7,
+      "entry_zone": [
+        137.0115,
+        138.3885
+      ],
+      "stop_price": 128.909694,
+      "target_price": 155.280611,
+      "score": 3.565,
+      "components": {
+        "momentum": -1.2291602284597702,
+        "regime": 0.0,
+        "news": 3.850872691167603,
+        "defensive": -1.0
+      },
+      "component_text": "momentum -1.23, regime +0.00, news +3.85, defensive -1.00",
+      "weights": {
+        "momentum": 1.0971,
+        "regime": 0.6979,
+        "news": 1.5,
+        "defensive": 0.8626
+      },
+      "reason": "글로벌 레짐 +0.00, 모멘텀 -1.23, 뉴스 +3.85 / 연결 뉴스: 🌎 글로벌 뉴스 브리핑; >>Amazon AWS, AI 컴퓨팅 임대료 10% 인상…대만 공급망 수혜 기대 •Amazon AWS가 NVIDIA B200 기…",
+      "news_evidence": [
+        {
+          "title": "🌎 글로벌 뉴스 브리핑",
+          "urls": [
+            "https://t.me/insidertracking/72776"
+          ],
+          "last_seen": "2026-12-30T11:59:30+00:00"
+        },
+        {
+          "title": ">>Amazon AWS, AI 컴퓨팅 임대료 10% 인상…대만 공급망 수혜 기대 •Amazon AWS가 NVIDIA B200 기…",
+          "urls": [
+            "https://money.udn.com/money/story/5710/9971596",
+            "https://t.me/HANAchina/74855"
+          ],
+          "last_seen": "2026-12-30T12:06:51+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
       "learned_24h": false
     }
   ]
