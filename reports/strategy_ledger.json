@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T05:21:06+09:00",
+  "updated_at": "2027-01-01T05:39:40+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -32904,9 +32904,15 @@
           "evaluated_at": "2026-12-31T11:39:03+09:00",
           "price": 669.4188,
           "return_pct": 0.0813
+        },
+        "24h": {
+          "evaluated_at": "2027-01-01T05:39:40+09:00",
+          "price": 662.5,
+          "return_pct": -0.9531
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2027-01-01T05:39:40+09:00"
     },
     {
       "id": "e045ea0871dd54f9",
@@ -32964,9 +32970,15 @@
           "evaluated_at": "2026-12-31T11:39:03+09:00",
           "price": 137.4664,
           "return_pct": -0.1696
+        },
+        "24h": {
+          "evaluated_at": "2027-01-01T05:39:40+09:00",
+          "price": 135.365,
+          "return_pct": -1.6957
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2027-01-01T05:39:40+09:00"
     },
     {
       "id": "7b162641857e80ea",
@@ -33071,6 +33083,44 @@
           "return_pct": -0.6452
         }
       },
+      "learned_24h": false
+    },
+    {
+      "id": "4bb8b79c5f9331a4",
+      "created_at": "2027-01-01T05:39:40+09:00",
+      "slot": "evening",
+      "ticker": "UUP",
+      "asset": "달러",
+      "direction": "LONG",
+      "entry_price": 30.11,
+      "entry_zone": [
+        29.95945,
+        30.26055
+      ],
+      "stop_price": 29.5078,
+      "target_price": 31.3144,
+      "score": 2.698,
+      "components": {
+        "momentum": 0.4099543520747954,
+        "regime": 2.0,
+        "news": 0.0,
+        "defensive": 1.0
+      },
+      "component_text": "momentum +0.41, regime +2.00, news +0.00, defensive +1.00",
+      "weights": {
+        "momentum": 1.0948,
+        "regime": 0.6945,
+        "news": 1.5,
+        "defensive": 0.8597
+      },
+      "reason": "글로벌 레짐 +2.00, 모멘텀 +0.41, 뉴스 +0.00",
+      "news_evidence": [],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
       "learned_24h": false
     }
   ]
