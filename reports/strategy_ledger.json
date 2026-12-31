@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T05:39:11+09:00",
+  "updated_at": "2026-12-31T11:39:03+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -32550,7 +32550,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-28T22:54:03+09:00",
@@ -32561,10 +32561,18 @@
           "evaluated_at": "2026-12-29T13:40:27+09:00",
           "price": 678.67,
           "return_pct": -0.3187
+        },
+        "72h": {
+          "evaluated_at": "2026-12-31T11:39:03+09:00",
+          "price": 669.4188,
+          "return_pct": -1.6775
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-29T13:40:27+09:00"
+      "learned_at": "2026-12-29T13:40:27+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-31T11:39:03+09:00",
+      "final_return_pct": -1.6775
     },
     {
       "id": "6eb6415a26cc47c0",
@@ -32616,7 +32624,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-28T22:54:03+09:00",
@@ -32627,10 +32635,18 @@
           "evaluated_at": "2026-12-29T13:40:27+09:00",
           "price": 124.96,
           "return_pct": -1.3655
+        },
+        "72h": {
+          "evaluated_at": "2026-12-31T11:39:03+09:00",
+          "price": 123.33,
+          "return_pct": -2.6521
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-29T13:40:27+09:00"
+      "learned_at": "2026-12-29T13:40:27+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2026-12-31T11:39:03+09:00",
+      "final_return_pct": -2.6521
     },
     {
       "id": "1d20cf0cccc9e422",
@@ -32822,9 +32838,15 @@
           "evaluated_at": "2026-12-30T12:17:21+09:00",
           "price": 674.72,
           "return_pct": 0.046
+        },
+        "24h": {
+          "evaluated_at": "2026-12-31T11:39:03+09:00",
+          "price": 669.4188,
+          "return_pct": -0.7401
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2026-12-31T11:39:03+09:00"
     },
     {
       "id": "4bd8c97e6daa308d",
@@ -32877,7 +32899,13 @@
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
       "status": "open",
-      "evaluations": {},
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2026-12-31T11:39:03+09:00",
+          "price": 669.4188,
+          "return_pct": 0.0813
+        }
+      },
       "learned_24h": false
     },
     {
@@ -32927,6 +32955,105 @@
         }
       ],
       "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2026-12-31T11:39:03+09:00",
+          "price": 137.4664,
+          "return_pct": -0.1696
+        }
+      },
+      "learned_24h": false
+    },
+    {
+      "id": "7b162641857e80ea",
+      "created_at": "2026-12-31T11:39:03+09:00",
+      "slot": "morning",
+      "ticker": "UUP",
+      "asset": "달러",
+      "direction": "LONG",
+      "entry_price": 29.96,
+      "entry_zone": [
+        29.8102,
+        30.1098
+      ],
+      "stop_price": 29.3608,
+      "target_price": 31.1584,
+      "score": 2.568,
+      "components": {
+        "momentum": 0.28674140078227944,
+        "regime": 2.0,
+        "news": 0.0,
+        "defensive": 1.0
+      },
+      "component_text": "momentum +0.29, regime +2.00, news +0.00, defensive +1.00",
+      "weights": {
+        "momentum": 1.0959,
+        "regime": 0.6962,
+        "news": 1.5,
+        "defensive": 0.861
+      },
+      "reason": "글로벌 레짐 +2.00, 모멘텀 +0.29, 뉴스 +0.00",
+      "news_evidence": [],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "1d7867d4e8818a09",
+      "created_at": "2026-12-31T11:39:03+09:00",
+      "slot": "morning",
+      "ticker": "QQQ",
+      "asset": "나스닥100",
+      "direction": "LONG",
+      "entry_price": 669.4188,
+      "entry_zone": [
+        666.071706,
+        672.765894
+      ],
+      "stop_price": 650.52169,
+      "target_price": 707.21302,
+      "score": 1.724,
+      "components": {
+        "momentum": 0.16712033762132059,
+        "regime": -2.0,
+        "news": 2.5295750738586333,
+        "defensive": -1.0
+      },
+      "component_text": "momentum +0.17, regime -2.00, news +2.53, defensive -1.00",
+      "weights": {
+        "momentum": 1.0959,
+        "regime": 0.6962,
+        "news": 1.5,
+        "defensive": 0.861
+      },
+      "reason": "글로벌 레짐 -2.00, 모멘텀 +0.17, 뉴스 +2.53 / 연결 뉴스: *특징 종목: 엔비디아, 스페이스X, 메타, 알파벳 하락 Vs. 시스코, 팔란티어, 아이온큐, 테슬라 상승 반도체: 엔비디아, …; 미국 기업 섹터별 소식 정리",
+      "news_evidence": [
+        {
+          "title": "*특징 종목: 엔비디아, 스페이스X, 메타, 알파벳 하락 Vs. 시스코, 팔란티어, 아이온큐, 테슬라 상승 반도체: 엔비디아, …",
+          "urls": [
+            "https://t.me/ehdwl/11450",
+            "https://t.me/sharpha/61336"
+          ],
+          "last_seen": "2026-12-31T00:39:36+00:00"
+        },
+        {
+          "title": "미국 기업 섹터별 소식 정리",
+          "urls": [
+            "https://t.me/insidertracking/72777",
+            "https://t.me/insidertracking/72787"
+          ],
+          "last_seen": "2026-12-30T21:23:28+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
