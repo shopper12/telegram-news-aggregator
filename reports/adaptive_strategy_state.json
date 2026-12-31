@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2027-01-01T05:39:40+09:00",
+  "updated_at": "2027-01-01T05:51:17+09:00",
   "weights": {
     "momentum": 1.0948,
     "regime": 0.6945,
@@ -64,13 +64,11 @@
     }
   },
   "last_run": {
-    "timestamp": "2027-01-01T05:39:40+09:00",
-    "kind": "strategy_evening",
-    "slot": "evening",
+    "timestamp": "2027-01-01T05:51:17+09:00",
+    "kind": "regular",
+    "slot": null,
     "regime": "risk_off",
-    "regime_score": -0.823,
-    "recommendation_ids": [
-      "4bb8b79c5f9331a4"
-    ]
+    "regime_score": -0.943,
+    "recommendation_ids": []
   }
 }
