@@ -1,18 +1,18 @@
 {
   "version": 2,
-  "updated_at": "2027-01-02T05:38:40+09:00",
+  "updated_at": "2027-01-02T05:59:15+09:00",
   "weights": {
-    "momentum": 1.0937,
-    "regime": 0.6932,
+    "momentum": 1.0926,
+    "regime": 0.6919,
     "news": 1.5,
-    "defensive": 0.8587
+    "defensive": 0.8577
   },
   "stats": {
-    "evaluated_24h": 461,
+    "evaluated_24h": 462,
     "wins_24h": 162,
     "losses_24h": 140,
-    "flat_24h": 159,
-    "average_return_24h_pct": 0.077,
+    "flat_24h": 160,
+    "average_return_24h_pct": 0.0769,
     "average_win_24h_pct": 1.8119,
     "average_loss_24h_pct": -1.8425,
     "payoff_ratio_24h": 0.9834,
@@ -53,9 +53,9 @@
       "average_return_pct": 0.3086
     },
     "UUP": {
-      "evaluated": 18,
+      "evaluated": 19,
       "wins": 5,
-      "average_return_pct": -0.0091
+      "average_return_pct": -0.0069
     },
     "TLT": {
       "evaluated": 19,
@@ -64,11 +64,13 @@
     }
   },
   "last_run": {
-    "timestamp": "2027-01-02T05:38:40+09:00",
-    "kind": "regular",
-    "slot": null,
+    "timestamp": "2027-01-02T05:59:15+09:00",
+    "kind": "strategy_evening",
+    "slot": "evening",
     "regime": "risk_off",
     "regime_score": -0.764,
-    "recommendation_ids": []
+    "recommendation_ids": [
+      "c6e9c2dc8172c3bf"
+    ]
   }
 }
