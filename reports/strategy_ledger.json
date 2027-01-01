@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T05:51:17+09:00",
+  "updated_at": "2027-01-01T11:51:41+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -32699,7 +32699,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-29T14:50:18+09:00",
@@ -32710,10 +32710,18 @@
           "evaluated_at": "2026-12-30T12:17:21+09:00",
           "price": 124.86,
           "return_pct": -0.2716
+        },
+        "72h": {
+          "evaluated_at": "2027-01-01T11:51:41+09:00",
+          "price": 123.3,
+          "return_pct": -1.5176
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-30T12:17:21+09:00"
+      "learned_at": "2026-12-30T12:17:21+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2027-01-01T11:51:41+09:00",
+      "final_return_pct": -1.5176
     },
     {
       "id": "eb2c10d2ff3c8066",
@@ -32766,7 +32774,7 @@
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
-      "status": "open",
+      "status": "closed",
       "evaluations": {
         "6h": {
           "evaluated_at": "2026-12-29T14:50:18+09:00",
@@ -32777,10 +32785,18 @@
           "evaluated_at": "2026-12-30T12:17:21+09:00",
           "price": 674.72,
           "return_pct": -0.6552
+        },
+        "72h": {
+          "evaluated_at": "2027-01-01T11:51:41+09:00",
+          "price": 661.9605,
+          "return_pct": -2.5339
         }
       },
       "learned_24h": true,
-      "learned_at": "2026-12-30T12:17:21+09:00"
+      "learned_at": "2026-12-30T12:17:21+09:00",
+      "outcome": "time_exit",
+      "closed_at": "2027-01-01T11:51:41+09:00",
+      "final_return_pct": -2.5339
     },
     {
       "id": "bf6672d379908c9f",
@@ -33020,9 +33036,15 @@
           "evaluated_at": "2026-12-31T21:54:22+09:00",
           "price": 29.99,
           "return_pct": 0.1001
+        },
+        "24h": {
+          "evaluated_at": "2027-01-01T11:51:41+09:00",
+          "price": 30.12,
+          "return_pct": 0.534
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2027-01-01T11:51:41+09:00"
     },
     {
       "id": "1d7867d4e8818a09",
@@ -33081,9 +33103,15 @@
           "evaluated_at": "2026-12-31T21:54:22+09:00",
           "price": 665.1,
           "return_pct": -0.6452
+        },
+        "24h": {
+          "evaluated_at": "2027-01-01T11:51:41+09:00",
+          "price": 661.9605,
+          "return_pct": -1.1141
         }
       },
-      "learned_24h": false
+      "learned_24h": true,
+      "learned_at": "2027-01-01T11:51:41+09:00"
     },
     {
       "id": "4bb8b79c5f9331a4",
@@ -33116,6 +33144,122 @@
       "reason": "글로벌 레짐 +2.00, 모멘텀 +0.41, 뉴스 +0.00",
       "news_evidence": [],
       "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {
+        "6h": {
+          "evaluated_at": "2027-01-01T11:51:41+09:00",
+          "price": 30.12,
+          "return_pct": 0.0332
+        }
+      },
+      "learned_24h": false
+    },
+    {
+      "id": "671f7ce97bf112db",
+      "created_at": "2027-01-01T11:51:41+09:00",
+      "slot": "morning",
+      "ticker": "GLD",
+      "asset": "금",
+      "direction": "LONG",
+      "entry_price": 327.06,
+      "entry_zone": [
+        325.4247,
+        328.6953
+      ],
+      "stop_price": 318.964538,
+      "target_price": 343.250924,
+      "score": 5.325,
+      "components": {
+        "momentum": -0.7796538859241704,
+        "regime": 2.0,
+        "news": 2.6215379336152775,
+        "defensive": 1.0
+      },
+      "component_text": "momentum -0.78, regime +2.00, news +2.62, defensive +1.00",
+      "weights": {
+        "momentum": 1.0937,
+        "regime": 0.6932,
+        "news": 1.5,
+        "defensive": 0.8587
+      },
+      "reason": "글로벌 레짐 +2.00, 모멘텀 -0.78, 뉴스 +2.62 / 연결 뉴스: >>Deutsche Bank : 2027년 글로벌 투자 10대 테마 – AI 투자 확산과 전력 인프라의 구조적 성장, 금의 안전…; *특징 종목: 테슬라, 에너지, 구리, 금 광산 기업 강세 Vs. 그 외 대부분 하락 반도체: 엔비디아, 국채금리 급등과 AI …",
+      "news_evidence": [
+        {
+          "title": ">>Deutsche Bank : 2027년 글로벌 투자 10대 테마 – AI 투자 확산과 전력 인프라의 구조적 성장, 금의 안전…",
+          "urls": [
+            "https://t.me/HANAchina/74907",
+            "https://t.me/sharpha/61392"
+          ],
+          "last_seen": "2027-01-01T00:25:53+00:00"
+        },
+        {
+          "title": "*특징 종목: 테슬라, 에너지, 구리, 금 광산 기업 강세 Vs. 그 외 대부분 하락 반도체: 엔비디아, 국채금리 급등과 AI …",
+          "urls": [
+            "https://t.me/ehdwl/11457",
+            "https://t.me/sharpha/61398"
+          ],
+          "last_seen": "2027-01-01T00:38:05+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "470f8b18f55bf00f",
+      "created_at": "2027-01-01T11:51:41+09:00",
+      "slot": "morning",
+      "ticker": "QQQ",
+      "asset": "나스닥100",
+      "direction": "LONG",
+      "entry_price": 661.9605,
+      "entry_zone": [
+        658.650697,
+        665.270302
+      ],
+      "stop_price": 643.500792,
+      "target_price": 698.879917,
+      "score": 2.315,
+      "components": {
+        "momentum": -0.9238039591294696,
+        "regime": -2.0,
+        "news": 4.0,
+        "defensive": -1.5
+      },
+      "component_text": "momentum -0.92, regime -2.00, news +4.00, defensive -1.50",
+      "weights": {
+        "momentum": 1.0937,
+        "regime": 0.6932,
+        "news": 1.5,
+        "defensive": 0.8587
+      },
+      "reason": "글로벌 레짐 -2.00, 모멘텀 -0.92, 뉴스 +4.00 / 연결 뉴스: 미국 기업 섹터별 소식 정리; >>Deutsche Bank : 2027년 글로벌 투자 10대 테마 – AI 투자 확산과 전력 인프라의 구조적 성장, 금의 안전…",
+      "news_evidence": [
+        {
+          "title": "미국 기업 섹터별 소식 정리",
+          "urls": [
+            "https://t.me/insidertracking/72842",
+            "https://t.me/insidertracking/72859"
+          ],
+          "last_seen": "2026-12-31T23:31:16+00:00"
+        },
+        {
+          "title": ">>Deutsche Bank : 2027년 글로벌 투자 10대 테마 – AI 투자 확산과 전력 인프라의 구조적 성장, 금의 안전…",
+          "urls": [
+            "https://t.me/HANAchina/74907",
+            "https://t.me/sharpha/61392"
+          ],
+          "last_seen": "2027-01-01T00:25:53+00:00"
+        }
+      ],
+      "price_source": "Yahoo Finance extended-hours",
       "price_warning": "",
       "price_is_derivative_proxy": false,
       "proxy_divergence_pct": null,
