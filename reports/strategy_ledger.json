@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T06:14:45+09:00",
+  "updated_at": "2027-01-02T11:43:07+09:00",
   "recommendations": [
     {
       "id": "8674e232bc849df1",
@@ -33297,6 +33297,44 @@
       "id": "c6e9c2dc8172c3bf",
       "created_at": "2027-01-02T05:59:15+09:00",
       "slot": "evening",
+      "ticker": "UUP",
+      "asset": "달러",
+      "direction": "LONG",
+      "entry_price": 30.12,
+      "entry_zone": [
+        29.9694,
+        30.2706
+      ],
+      "stop_price": 29.5176,
+      "target_price": 31.3248,
+      "score": 2.708,
+      "components": {
+        "momentum": 0.42669666596469746,
+        "regime": 2.0,
+        "news": 0.0,
+        "defensive": 1.0
+      },
+      "component_text": "momentum +0.43, regime +2.00, news +0.00, defensive +1.00",
+      "weights": {
+        "momentum": 1.0926,
+        "regime": 0.6919,
+        "news": 1.5,
+        "defensive": 0.8577
+      },
+      "reason": "글로벌 레짐 +2.00, 모멘텀 +0.43, 뉴스 +0.00",
+      "news_evidence": [],
+      "price_source": "Yahoo Finance regular-session snapshot",
+      "price_warning": "",
+      "price_is_derivative_proxy": false,
+      "proxy_divergence_pct": null,
+      "status": "open",
+      "evaluations": {},
+      "learned_24h": false
+    },
+    {
+      "id": "1dd9bbd0958693d1",
+      "created_at": "2027-01-02T11:43:07+09:00",
+      "slot": "morning",
       "ticker": "UUP",
       "asset": "달러",
       "direction": "LONG",
